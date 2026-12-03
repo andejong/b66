@@ -127,6 +127,7 @@ export function createStore(guides) {
       else round.finished ??= Date.now();
       touch(round);
     },
+    fields: () => ({ ...state.fields }),
     field: (name) => state.fields[name] ?? '',
     setField(name, value) {
       state.fields[name] = value;

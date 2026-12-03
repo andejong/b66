@@ -292,6 +292,20 @@ a.quiet {
   color: inherit;
 }
 
+.change + .change {
+  margin-top: 12px;
+}
+
+.change ul {
+  margin: 4px 0 0;
+  padding-left: 22px;
+  font-size: 15px;
+}
+
+.change li + li {
+  margin-top: 3px;
+}
+
 .about {
   margin: 14px 0 0;
   color: var(--muted);
@@ -621,6 +635,16 @@ a.quiet {
 
 .source {
   display: none;
+}
+
+.snapshot .round-foot button,
+.snapshot .round-name {
+  display: none;
+}
+
+.snapshot input,
+.snapshot .item.tick {
+  pointer-events: none;
 }
 
 @media (max-width: 899px) {

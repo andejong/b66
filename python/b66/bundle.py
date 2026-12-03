@@ -23,12 +23,12 @@ def guide_data(guide: Guide) -> dict:
     }
 
 
-def bundle_text(meta: dict[str, str], guides: list[Guide]) -> str:
+def bundle_text(meta: dict[str, str], guides: list[Guide], changes: list[dict] | None = None) -> str:
     body = {"vehicle": meta["vehicle"], "source": meta["source"], "version": meta["version"],
-            "guides": [guide_data(g) for g in guides]}
+            "changes": changes or [], "guides": [guide_data(g) for g in guides]}
     canonical = json.dumps(body, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     digest = hashlib.sha1(canonical.encode("utf-8")).hexdigest()[:10]
-    data = {k: body[k] for k in ("vehicle", "source", "version")} | {"hash": digest, "guides": body["guides"]}
+    data = {k: body[k] for k in ("vehicle", "source", "version", "changes")} | {"hash": digest, "guides": body["guides"]}
     return json.dumps(data, ensure_ascii=False, indent=1) + "\n"
 
 
@@ -55,7 +55,7 @@ def run(check: bool) -> int:
         print(f"{guide.id}: {sum(i.tick for s in guide.sections for i in s.items)} tick lines")
 
     target = config.APP_DIR / "content" / "guides.json"
-    data = bundle_text(meta, guides).encode("utf-8")
+    data = bundle_text(meta, guides, guides_mod.load_changes(config.CONTENT_DIR)).encode("utf-8")
     writes = {target: data} if not target.is_file() or target.read_bytes() != data else {}
 
     sw_path = config.APP_DIR / "sw.js"

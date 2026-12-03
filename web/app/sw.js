@@ -1,4 +1,4 @@
-const VERSION = "882785817b";
+const VERSION = "4f957d25b3";
 const FILES = ["./", "blocks.js", "content/guides.json", "dom.js", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg", "index.html", "main.js", "manifest.webmanifest", "markup.js", "overview.js", "reading.js", "round.js", "store.js", "styles.css", "time.js"];
 const CACHE = `b66-${VERSION}`;
 const KEPT = 'b66-manual';

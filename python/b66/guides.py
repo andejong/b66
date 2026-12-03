@@ -162,6 +162,19 @@ def load_meta(content_dir: Path) -> dict[str, str]:
     return json.loads((content_dir / "meta.json").read_text(encoding="utf-8"))
 
 
+def load_changes(content_dir: Path) -> list[dict]:
+    path = content_dir / "changes.json"
+    if not path.is_file():
+        return []
+    changes = json.loads(path.read_text(encoding="utf-8"))
+    for entry in changes:
+        lines = entry.get("lines") if isinstance(entry, dict) else None
+        if set(entry) != {"date", "lines"} or not isinstance(entry["date"], str) or not isinstance(lines, list) \
+                or not all(isinstance(line, str) for line in lines):
+            raise SystemExit("changes.json: every entry is {\"date\": text, \"lines\": [text, ...]}")
+    return changes
+
+
 def guide_files(content_dir: Path) -> list[Path]:
     files = sorted((content_dir / "guides").glob("*.md"))
     for path in files:

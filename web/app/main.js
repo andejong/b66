@@ -6,6 +6,7 @@ import { refreshRound, renderRound } from './round.js';
 import { createStore, isEmpty, progress } from './store.js';
 
 const MANUAL = 'content/manual.pdf';
+const PRINT = '#/print/';
 const view = document.getElementById('view');
 
 async function hasManual() {
@@ -36,7 +37,34 @@ function app(bundle) {
   let manual = false;
 
   function values(scope, name) {
+    if (shown.kind === 'print') return (scope === 'round' ? shown.round?.fields[name] : shown.shared[name]) ?? '';
     return scope === 'round' && shown.round ? store.roundField(shown.round.id, name) : store.field(name);
+  }
+
+  function snapshot() {
+    const { guide, round } = shown;
+    const kept = round && { name: round.name, started: round.started, finished: round.finished, ticked: round.ticked, fields: round.fields };
+    return { guide: guide.id, round: kept || null, shared: store.fields() };
+  }
+
+  function printed() {
+    try {
+      const data = JSON.parse(decodeURIComponent(location.hash.slice(PRINT.length)));
+      const guide = guides.get(data.guide);
+      if (!guide) return null;
+      const round = data.round && {
+        id: '',
+        guide: guide.id,
+        name: String(data.round.name ?? ''),
+        started: Number(data.round.started) || Date.now(),
+        finished: Number(data.round.finished) || null,
+        ticked: [data.round.ticked].flat().map(String),
+        fields: { ...data.round.fields },
+      };
+      return { kind: 'print', guide, round: round || null, shared: { ...data.shared } };
+    } catch {
+      return null;
+    }
   }
 
   async function syncWakeLock() {
@@ -60,6 +88,7 @@ function app(bundle) {
   }
 
   function route() {
+    if (location.hash.startsWith(PRINT)) return printed() ?? { kind: 'overview' };
     const [, kind, id] = /^#\/(round|read)\/([\w-]+)$/.exec(location.hash) ?? [];
     const round = kind === 'round' ? store.round(id) : null;
     if (round) return { kind, round, guide: guides.get(round.guide) };
@@ -92,9 +121,13 @@ function app(bundle) {
     shown = route();
     if (shown.kind === 'overview' && !['', '#/'].includes(location.hash)) history.replaceState(null, '', '#/');
     shownHash = location.hash;
-    if (shown.kind === 'round') view.replaceChildren(renderRound(shown.guide, shown.round, guides, store, values));
-    else if (shown.kind === 'read') view.replaceChildren(renderReading(shown.guide, values));
+    if (shown.round) view.replaceChildren(renderRound(shown.guide, shown.round, guides, store, values));
+    else if (shown.guide) view.replaceChildren(renderReading(shown.guide, values));
     else showOverview();
+    if (shown.kind === 'print') {
+      view.firstElementChild.classList.add('snapshot');
+      setTimeout(() => window.print(), 400);
+    }
     setBar();
     window.scrollTo(0, shown.kind === 'overview' ? overviewScroll : 0);
     syncWakeLock();
@@ -116,6 +149,7 @@ function app(bundle) {
   }
 
   function toggle(row) {
+    if (shown.kind !== 'round') return;
     store.toggle(shown.round.id, row.dataset.item);
     refreshRound(view.firstElementChild, shown.guide, shown.round, guides, store);
     setBar();
@@ -131,7 +165,9 @@ function app(bundle) {
     } else if (action === 'jump') {
       view.querySelector(`section[data-section="${section}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     } else if (action === 'print') {
-      window.print();
+      const address = `${location.origin}${location.pathname}${PRINT}${encodeURIComponent(JSON.stringify(snapshot()))}`;
+      if (navigator.standalone && shown.kind !== 'print') location.href = `x-safari-${address}`;
+      else window.print();
     } else if (action === 'next') {
       const next = shown.guide.next;
       go(`#/round/${(store.waiting(next) ?? store.create(next, shown.round.name)).id}`, true);
@@ -163,6 +199,7 @@ function app(bundle) {
   });
 
   view.addEventListener('input', (event) => {
+    if (shown.kind === 'print') return;
     const input = event.target;
     if (input.matches('.round-name')) {
       store.rename(shown.round.id, input.value);

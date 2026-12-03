@@ -60,9 +60,13 @@ One guide per file, `content/guides/NN-<id>.md`: the number sets the order, the 
 
 A tick line is identified by its text. Rewording one gives it a new identity, so it shows as unticked in a list that was open on a tablet; moving or inserting lines changes nothing.
 
+## Changes
+
+`content/changes.json` is the list the overview shows under "Wat is er nieuw": newest entry first, each `{"date": "3 december 2026", "lines": ["..."]}`, in Dutch and written for the people who use the app. Add an entry with every change they will notice.
+
 ## On a tablet
 
-`web/app` is a static site. A push to GitHub publishes it with GitHub Pages (`.github/workflows/pages.yml`; in the repository's settings, Pages needs the source "GitHub Actions"); any other HTTPS host works by copying the folder. Open the address once while online, and add it to the home screen: from then on it starts without a connection. Ticks and filled-in fields are stored in that browser, per address. Every list and reference page has a button that opens the print dialog, to print the page or save it as a PDF with the ticks and values it has at that moment.
+`web/app` is a static site. A push to GitHub publishes it with GitHub Pages (`.github/workflows/pages.yml`; in the repository's settings, Pages needs the source "GitHub Actions"); any other HTTPS host works by copying the folder. Open the address once while online, and add it to the home screen: from then on it starts without a connection. Ticks and filled-in fields are stored in that browser, per address. Every list and reference page has a button that opens the print dialog, to print the page or save it as a PDF with the ticks and values it has at that moment. Started from an iPad's home screen, the button first opens the page in Safari, because iPadOS does not print from a home-screen app.
 
 With `web/app/content/manual.pdf` in place the overview offers the manual, to open or to download.
 

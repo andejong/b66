@@ -57,6 +57,19 @@ function listCard(guide, rounds) {
   );
 }
 
+function change(entry) {
+  return el(
+    'div',
+    { class: 'change' },
+    el('strong', {}, entry.date),
+    el(
+      'ul',
+      {},
+      entry.lines.map((line) => el('li', {}, line)),
+    ),
+  );
+}
+
 function readingCard(guide) {
   return el(
     'button',
@@ -108,6 +121,13 @@ export function renderOverview(bundle, guides, store, manual) {
           { class: 'hint' },
           'De gebruiksaanwijzing van Bürstner als pdf. Een verwijzing als p. 97 is het nummer onder aan de bladzijde; de teller van de pdf staat dan op 99.',
         ),
+      ),
+    bundle.changes.length > 0 &&
+      block(
+        'Wat is er nieuw',
+        change(bundle.changes[0]),
+        bundle.changes.length > 1 &&
+          el('details', { class: 'history' }, el('summary', {}, 'Eerdere versies'), bundle.changes.slice(1).map(change)),
       ),
     el('p', { class: 'about' }, `${bundle.vehicle} · ${bundle.version}`),
     el(

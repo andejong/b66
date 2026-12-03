@@ -13,7 +13,7 @@ class ShapeTests(unittest.TestCase):
         self.data = json.loads(bundle.bundle_text(META, [guides.parse(GUIDE, "departure")]))
 
     def test_key_order(self):
-        self.assertEqual(list(self.data), ["vehicle", "source", "version", "hash", "guides"])
+        self.assertEqual(list(self.data), ["vehicle", "source", "version", "changes", "hash", "guides"])
         guide = self.data["guides"][0]
         self.assertEqual(list(guide), ["id", "kind", "title", "lead", "next", "sections"])
         section = guide["sections"][0]
@@ -31,7 +31,7 @@ class ShapeTests(unittest.TestCase):
         text = bundle.bundle_text(META, [guides.parse(GUIDE, "departure")])
         self.assertTrue(text.endswith("}\n"))
         self.assertIn('\n "vehicle": "Van"', text)
-        body = {k: self.data[k] for k in ("vehicle", "source", "version", "guides")}
+        body = {k: self.data[k] for k in ("vehicle", "source", "version", "changes", "guides")}
         canonical = json.dumps(body, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
         self.assertEqual(self.data["hash"], hashlib.sha1(canonical.encode()).hexdigest()[:10])
 
@@ -85,6 +85,17 @@ class BuildTests(RepoCase):
         self.assertEqual((self.app / "content" / "manual.pdf").read_bytes(), b"%PDF manual")
         self.assertEqual(self.cli("build", "--check")[0], 0)
         self.assertNotIn("manual.pdf", (self.app / "sw.js").read_text(encoding="utf-8"))
+
+    def test_changes_reach_the_bundle(self):
+        target = self.app / "content" / "guides.json"
+        self.cli("build")
+        self.assertEqual(json.loads(target.read_text(encoding="utf-8"))["changes"], [])
+        entry = {"date": "1 mei", "lines": ["Nieuw"]}
+        (self.content / "changes.json").write_text(json.dumps([entry]), encoding="utf-8")
+        self.cli("build")
+        self.assertEqual(json.loads(target.read_text(encoding="utf-8"))["changes"], [entry])
+        (self.content / "changes.json").write_text(json.dumps([{"date": "1 mei"}]), encoding="utf-8")
+        self.assertEqual(self.cli("build")[0], 1)
 
     def test_missing_sw(self):
         code, out = self.cli("build")
