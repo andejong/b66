@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>B66</title>
+    <meta name="theme-color" content="#1f4f7a" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="B66" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/icon-180.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="main.js"></script>
+  </head>
+  <body>
+    <header class="bar">
+      <button id="back" class="back" type="button" hidden>‹ Overzicht</button>
+      <h1><span id="title">B66</span> <span id="sub"></span></h1>
+      <button id="update" class="quiet" type="button" hidden>Nieuwe versie, tik om te laden</button>
+      <span id="progress" class="progress"></span>
+      <div id="meter" class="meter" hidden><span></span></div>
+    </header>
+    <main id="view" class="view"></main>
+    <footer id="source" class="source"></footer>
+    <noscript>Deze app heeft JavaScript nodig.</noscript>
+  </body>
+</html>
