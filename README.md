@@ -16,8 +16,10 @@ Run from `python/`. Standard library only. `pdf` needs Chrome, Brave or Edge, pl
 | `python b66.py refs` | Checks every page reference against the evidence files. `--draft GUIDE EVIDENCE` checks one guide file that is not in the repository yet. |
 | `python b66.py refs --sync FILE` | Before checking, drops the evidence rows whose guide line is gone and adds the rows in `FILE`: one per line, `part of the guide line || page || literal phrase on that page`. Without `FILE` it only drops. |
 | `python b66.py manual search REGEX` | Searches the manual's text by printed page number. Also `where`, `pages 38-40 170` and `extract`; `--help` lists the options. |
-| `python b66.py manual copy` | Copies the manual's PDF to `web/app/content/manual.pdf`. The app offers the manual when that file is there. |
+| `python b66.py resources` | Copies the documents in `content/resources.json` from the manual folder to `web/app/resources/`, under their own names; an unchanged copy is left alone. `--extract` also writes the text copies of every document (`refs` checks references against them), `--pages` renders each page the guides cite to `web/app/resources/pages/<id>/<page>.jpg`, and `--index` writes the search text `web/app/resources/text/<id>-<hash>.json`. `--pages` needs poppler's `pdftoppm`: run it from PowerShell, because Git Bash finds xpdf's first. Run `resources --extract --pages --index` before `build`, which fails when a listed document or a cited page image is missing. |
 | `python -m unittest discover -s tests` | Runs the tests. |
+
+From any folder of the repository, `serve` runs `python b66.py serve` as `serve.json` declares, after warning when `build --check` fails; its options pass on, as in `serve --lan` or `serve --port 8799`.
 
 `refs` and `manual` read the manual folder, which is not part of this repository: `B66_MANUAL_DIR`, by default the folder `B66` two levels above the repository.
 
@@ -46,9 +48,11 @@ One guide per file, `content/guides/NN-<id>.md`: the number sets the order, the 
 | `@kind word` | `checklist` (the default): `- ` lines are tick boxes, the app keeps rounds of it, the PDF gives it one A4 side. `reference`: a page to read, such as a card per system or a fault table; `- ` lines are numbered steps, `* ` lines are bullets, and it is not in the PDF. |
 | `@next id` | The guide offered when this one is finished. |
 | `{p. N}` | Page reference: the printed page number in the manual. `(p. N)` in running text is checked by `refs` too. |
+| `{word p. N}` | Page reference to another document, `word` being its `cite` in `content/resources.json`: `{gegevens p. 12}` is page 12 of the 2027 data sheet. `(gegevens p. 12)` in running text is checked too. |
 | `{optional}` | Marks a line "indien aanwezig". |
 | `{=name}`, `{=name:N}` | Fill-in field for a fact about the van, `N` characters wide (6 by default). In the app a name is one value shared by every guide and round that uses it; on paper it is a blank. |
 | `{~name}`, `{~name:N}` | Fill-in field that belongs to the round it is typed in, such as a weighing result. |
+| `{=name\|hint}`, `{=name:N\|hint}` | A field with a grey hint while it is empty, such as the data sheet's value. A hint never counts in a sum and does not change a line's identity; on paper it prints faintly in the blank. |
 | `{calc =a - ~b + 75}` | A sum of fields and numbers, with ` + ` or ` - ` between them. Each field in it needs its own `{=name}` or `{~name}` in the same guide. The app shows the result once every field holds a number (`3.500` is 3500, `82,5` is 82.5) and colours it when it is below zero; on paper it is a blank. |
 | `____`, `[ ]` | A blank and a small box, on paper and in the app. |
 | `**bold**` | Bold. |
@@ -64,10 +68,14 @@ A tick line is identified by its text. Rewording one gives it a new identity, so
 
 `content/changes.json` is the list the overview shows under "Wat is er nieuw": newest entry first, each `{"date": "3 december 2026", "lines": ["..."]}`, in Dutch and written for the people who use the app. Add an entry with every change they will notice.
 
+## Documents
+
+`content/resources.json` lists the PDFs the app offers, in the order of its Documenten page: `id`, `title` and `about` (Dutch, shown in the app), `file` (the name under `web/app/resources/`) and `source` (the name in the manual folder), and optionally `cite` (the word guides cite it by; `""` for the manual, which bare `p. N` cites), `offset` (printed page number = PDF page − offset) and `offline` (kept on the tablet without being opened first). A changed document gets a new `file` name, because a tablet keeps a document it has fetched once.
+
 ## On a tablet
 
-`web/app` is a static site. A push to GitHub publishes it with GitHub Pages (`.github/workflows/pages.yml`; in the repository's settings, Pages needs the source "GitHub Actions"); any other HTTPS host works by copying the folder. Open the address once while online, and add it to the home screen: from then on it starts without a connection. Ticks and filled-in fields are stored in that browser, per address. Every list and reference page has a button that opens the print dialog, to print the page or save it as a PDF with the ticks and values it has at that moment. Started from an iPad's home screen, the button first opens the page in Safari, because iPadOS does not print from a home-screen app.
+`web/app` is a static site. A push to GitHub publishes it with GitHub Pages (`.github/workflows/pages.yml`; in the repository's settings, Pages needs the source "GitHub Actions"); any other HTTPS host works by copying the folder. Open the address once while online, and add it to the home screen: from then on it starts without a connection. Ticks and filled-in fields are stored in that browser, per address. Page references are hidden in the app until Bronnen tonen is switched on, and then name their document as the Documenten page does; tapping a page number shows that page inside the app. Paper and printing always show the references. The overview's search box searches the lists and every document, also offline once the app has started online. Every list and reference page has a button that opens the print dialog, to print the page or save it as a PDF with the ticks and values it has at that moment. Started from an iPad's home screen, the button opens the page in a new window, because iPadOS does not print from a home-screen app.
 
-With `web/app/content/manual.pdf` in place the overview offers the manual, to open or to download.
+The overview links the manual and the Documenten page, where every document can be opened or downloaded.
 
 `python b66.py serve --host ADDRESS`, with this computer's address on the home network, reaches a tablet on the same network over plain http. That is enough to try the app, but a browser only installs it for offline use from HTTPS.

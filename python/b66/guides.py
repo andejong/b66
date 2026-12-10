@@ -7,9 +7,11 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 FILE_NAME = re.compile(r"(\d+)-([a-z0-9-]+)\.md")
-MARKS = re.compile(r"\s*\{(?:p\.\s*\d+|optional)\}")
+MARKS = re.compile(r"\s*\{(?:(?:[a-z]+ )?p\.\s*\d+|optional)\}")
+REF_MARK = re.compile(r"\{(?:([a-z]+) )?p\.\s*(\d+)\}")
+HINT = re.compile(r"(\{[=~][a-z0-9_]+(?::\d+)?)\|[^{}|]*\}")
 SECTION_FLAG = re.compile(r"\s*\{([a-z]+(?: \d+)?)\}")
-FIELD = re.compile(r"\{([=~][a-z0-9_]+)(?::\d+)?\}")
+FIELD = re.compile(r"\{([=~][a-z0-9_]+)(?::\d+)?(?:\|[^{}|]*)?\}")
 CALC = re.compile(r"\{calc ([^{}]*)\}")
 CALC_FIELD = re.compile(r"[=~][a-z0-9_]+")
 CALC_TERM = rf"(?:{CALC_FIELD.pattern}|\d+(?:\.\d+)?)"
@@ -21,7 +23,7 @@ KINDS = ("checklist", "reference")
 @dataclass
 class Note:
     text: str
-    refs: list[int] = field(default_factory=list)
+    refs: list[tuple[str, int]] = field(default_factory=list)
 
 
 @dataclass
@@ -30,7 +32,7 @@ class Item:
     tick: bool
     text: str
     detail: list[str] = field(default_factory=list)
-    refs: list[int] = field(default_factory=list)
+    refs: list[tuple[str, int]] = field(default_factory=list)
     optional: bool = False
 
 
@@ -57,13 +59,20 @@ class Guide:
     sections: list[Section] = field(default_factory=list)
 
 
-def split_marks(text: str) -> tuple[str, list[int], bool]:
-    refs = [int(n) for n in re.findall(r"\{p\.\s*(\d+)\}", text)]
+def split_marks(text: str) -> tuple[str, list[tuple[str, int]], bool]:
+    refs = [(cite, int(n)) for cite, n in REF_MARK.findall(text)]
     return MARKS.sub("", text).strip(), refs, "{optional}" in text
 
 
+def group_refs(refs: list[tuple[str, int]]) -> list[dict]:
+    groups: dict[str, list[int]] = {}
+    for cite, page in refs:
+        groups.setdefault(cite, []).append(page)
+    return [{"cite": cite, "pages": pages} for cite, pages in groups.items()]
+
+
 def derive_id(text: str) -> str:
-    normal = re.sub(r"\s+", " ", MARKS.sub("", text)).strip().casefold()
+    normal = re.sub(r"\s+", " ", HINT.sub(r"\1}", MARKS.sub("", text))).strip().casefold()
     return hashlib.sha1(normal.encode("utf-8")).hexdigest()[:10]
 
 

@@ -12,6 +12,20 @@ class RenderTests(unittest.TestCase):
         self.assertEqual(sheets.inline("______"), sheets.blank(6))
         self.assertEqual(sheets.inline("{calc =a - ~b + 75} kg"), f"{sheets.blank(6)} kg")
 
+    def test_field_hint_renders_inside_the_blank(self):
+        self.assertEqual(sheets.inline("{=x:4|2,75}"), sheets.blank(4, "2,75"))
+        self.assertEqual(sheets.inline("{~x|ca. 3}"),
+                         '<span class="blank" style="width:11.4mm"><span class="hint">ca. 3</span></span>')
+
+    def test_running_text_references_look_like_trailing_ones(self):
+        self.assertEqual(sheets.inline("Zie dit (p. 18)."), 'Zie dit <span class="ref">p.&nbsp;18</span>.')
+        self.assertEqual(sheets.inline("(gegevens p. 12) en"), ' <span class="ref">gegevens p.&nbsp;12</span> en')
+        self.assertEqual(sheets.inline("zoals op p. 153"), "zoals op p.&nbsp;153")
+
+    def test_ref_groups(self):
+        refs = [("", 23), ("gegevens", 12), ("", 24)]
+        self.assertEqual(sheets.ref_span(refs), '<span class="ref">p.&nbsp;23, 24 · gegevens p.&nbsp;12</span>')
+
     def test_document(self):
         page = sheets.render_document(META, [guides.parse(GUIDE, "departure")])
         self.assertIn("checklist 1 van 1", page)

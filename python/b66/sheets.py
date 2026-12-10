@@ -18,23 +18,29 @@ BLANK_MM = 1.9
 FONT_MIN, FONT_MAX, FONT_STEP = 8.0, 12.0, 0.1
 
 
-def blank(width: float) -> str:
-    return f'<span class="blank" style="width:{width * BLANK_MM:.1f}mm"></span>'
+def blank(width: float, hint: str = "") -> str:
+    inner = f'<span class="hint">{hint}</span>' if hint else ""
+    return f'<span class="blank" style="width:{width * BLANK_MM:.1f}mm">{inner}</span>'
 
 
 def inline(text: str) -> str:
     out = html.escape(text, quote=False)
-    out = re.sub(r"\{[=~][a-z0-9_]+(?::(\d+))?\}", lambda m: blank(int(m.group(1) or 6)), out)
+    out = re.sub(r"\{[=~][a-z0-9_]+(?::(\d+))?(?:\|([^{}|]*))?\}",
+                 lambda m: blank(int(m.group(1) or 6), m.group(2) or ""), out)
     out = guides_mod.CALC.sub(lambda _: blank(6), out)
     out = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", out)
     out = re.sub(r"_{3,}", lambda m: blank(len(m.group())), out)
     out = out.replace("[ ]", '<span class="tick"></span>')
+    out = re.sub(r" ?\((?:([a-z]+) )?p\. (\d+)\)",
+                 lambda m: f' <span class="ref">{m.group(1) + " " if m.group(1) else ""}p.&nbsp;{m.group(2)}</span>', out)
     out = re.sub(r"\bp\. (\d)", "p.&nbsp;\\1", out)
     return out
 
 
-def ref_span(refs: list[int]) -> str:
-    return f'<span class="ref">p.&nbsp;{", ".join(map(str, refs))}</span>'
+def ref_span(refs: list[tuple[str, int]]) -> str:
+    groups = [f'{g["cite"] + " " if g["cite"] else ""}p.&nbsp;{", ".join(map(str, g["pages"]))}'
+              for g in guides_mod.group_refs(refs)]
+    return f'<span class="ref">{" · ".join(groups)}</span>'
 
 
 def render_item(item: Item) -> str:
@@ -118,6 +124,8 @@ h2 { display: flex; align-items: center; gap: 2mm; font-size: 1.16em; font-weigh
 .tag { font-size: 0.66em; letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap; color: #222;
        border: 0.25mm solid #555; border-radius: 1.1mm; padding: 0.1mm 1.3mm 0.2mm; position: relative; top: -0.12em; }
 .blank { display: inline-block; height: 0.9em; border-bottom: 0.3mm solid #000; margin: 0 0.6mm; }
+.blank:has(.hint) { overflow: hidden; }
+.hint { display: block; line-height: 1.15; color: #9a9a9a; font-size: 0.75em; padding-left: 0.6mm; white-space: nowrap; }
 .tick { display: inline-block; width: 3.1mm; height: 3.1mm; border: 0.3mm solid #000; border-radius: 0.4mm;
         margin: 0 0.9mm 0 1.2mm; position: relative; top: 0.45mm; background: #fff; }
 

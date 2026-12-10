@@ -1,6 +1,6 @@
 import unittest
 
-from tests.support import RepoCase
+from tests.support import RepoCase, add_resource
 
 MANUAL = "=== PAGE 17 ===\nHet   Hoogte staat\nop het bord\n\n=== PAGE 18 ===\nBanden vervangen\n"
 
@@ -79,3 +79,43 @@ class EvidenceTests(RepoCase):
         code, out = self.cli("refs")
         self.assertEqual(code, 1)
         self.assertIn("expected 3 cells", out)
+
+
+class CitedEvidenceTests(RepoCase):
+    def setUp(self):
+        super().setUp()
+        (self.manual_dir / "work").mkdir(parents=True)
+        (self.manual_dir / "evidence").mkdir()
+        (self.manual_dir / "work" / "manual.txt").write_text(MANUAL, encoding="utf-8")
+        add_resource(self)
+        (self.manual_dir / "work" / "data.txt").write_text("=== PAGE 12 ===\nMax  weight 3.500 kg\n", encoding="utf-8")
+        (self.content / "guides" / "01-departure.md").write_text(
+            "# T\n## S\n- First item {p. 17}\n- Weight {gegevens p. 12}\n- Stop op p. 18\n", encoding="utf-8")
+
+    def evidence(self, rows: str) -> None:
+        (self.manual_dir / "evidence" / "departure.tsv").write_text(rows, encoding="utf-8")
+
+    def test_cited_row(self):
+        self.evidence("- First item {p. 17}\t17\thoogte staat\n- Weight {gegevens p. 12}\tgegevens 12\tmax weight\n"
+                      "- Stop op p. 18\t18\tbanden\n")
+        code, out = self.cli("refs", "--show")
+        self.assertEqual(code, 0)
+        self.assertIn("ok   gegevens p12:", out)
+        self.assertIn("references: 3, rows: 3, problems: 0", out)
+
+    def test_cited_miss_and_missing_text(self):
+        self.evidence("- Weight {gegevens p. 12}\tgegevens 12\tnot there\n")
+        self.assertIn("MISS gegevens p12", self.cli("refs")[1])
+        (self.manual_dir / "work" / "data.txt").unlink()
+        code, _ = self.cli("refs")
+        self.assertEqual(code, 1)
+
+    def test_sync_with_a_cited_addition(self):
+        self.evidence("- First item {p. 17}\t17\thoogte staat\n")
+        extra = self.repo / "add.txt"
+        extra.write_text("Weight || gegevens 12 || max weight\nStop || 18 || banden\n", encoding="utf-8")
+        code, out = self.cli("refs", "--sync", str(extra))
+        self.assertEqual(code, 0)
+        rows = (self.manual_dir / "evidence" / "departure.tsv").read_text(encoding="utf-8")
+        self.assertIn("- Weight {gegevens p. 12}\tgegevens 12\tmax weight\n", rows)
+        self.assertIn("- Stop op p. 18\t18\tbanden\n", rows)

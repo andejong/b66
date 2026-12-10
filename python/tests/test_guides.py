@@ -18,7 +18,7 @@ class ParseTests(unittest.TestCase):
     def test_items_marks_and_small_print(self):
         section = guides.parse(GUIDE, "departure").sections[0]
         first, second, bullet = section.items
-        self.assertEqual((first.text, first.refs, first.detail), ("First item", [17, 18], ["small one", "small two"]))
+        self.assertEqual((first.text, first.refs, first.detail), ("First item", [("", 17), ("", 18)], ["small one", "small two"]))
         self.assertTrue(first.tick)
         self.assertTrue(second.optional)
         self.assertEqual(second.text, "Second item")
@@ -26,12 +26,13 @@ class ParseTests(unittest.TestCase):
 
     def test_notes_with_references(self):
         note = guides.parse(GUIDE, "departure").sections[0].notes[0]
-        self.assertEqual((note.text, note.refs), ("A note", [142]))
+        self.assertEqual((note.text, note.refs), ("A note", [("", 142)]))
 
     def test_fields_stay_in_text(self):
         info = guides.parse(GUIDE, "departure").sections[1]
         self.assertEqual(info.items[0].text, "Height {=height:4} m and ____ kg")
-        self.assertEqual(guides.split_marks("a {=x} {p. 5} {optional}"), ("a {=x}", [5], True))
+        self.assertEqual(guides.split_marks("a {=x} {p. 5} {optional}"), ("a {=x}", [("", 5)], True))
+        self.assertEqual(guides.split_marks("a {=x|3,5} {p. 5} {optional}"), ("a {=x|3,5}", [("", 5)], True))
 
     def test_calc_stays_in_text(self):
         line = "{=a} and {~b:4} leave {calc =a - ~b + 7.5}"
@@ -84,3 +85,22 @@ class IdTests(unittest.TestCase):
     def test_section_flags_do_not_change_id(self):
         guide = guides.parse("# T\n## S {wide}\n", "t")
         self.assertEqual(guide.sections[0].id, guides.derive_id("S"))
+
+
+class CiteAndHintTests(unittest.TestCase):
+    def test_cite_marks(self):
+        item = guides.parse("# T\n## S\n- Weight {gegevens p. 12} {p. 3} {gegevens p. 13}\n", "t").sections[0].items[0]
+        self.assertEqual(item.text, "Weight")
+        self.assertEqual(item.refs, [("gegevens", 12), ("", 3), ("gegevens", 13)])
+        self.assertEqual(item.id, guides.derive_id("Weight"))
+
+    def test_field_hints_parse(self):
+        line = "{=a|2,75} {=b:8|ca. 3.040} {~c|x} {calc =a + =b - ~c}"
+        item = guides.parse(f"# T\n## S\n* {line}\n", "t").sections[0].items[0]
+        self.assertEqual(item.text, line)
+
+    def test_hint_does_not_change_the_id(self):
+        plain = guides.derive_id("Hoogte {=height_m} m")
+        self.assertEqual(guides.derive_id("Hoogte {=height_m|2,75} m"), plain)
+        self.assertEqual(guides.derive_id("Hoogte {=height_m:8|ca. 3} m"), guides.derive_id("Hoogte {=height_m:8} m"))
+        self.assertNotEqual(guides.derive_id("Hoogte {=height_m:8} m"), plain)

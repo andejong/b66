@@ -44,6 +44,14 @@ def load_cli():
     return module
 
 
+def add_resource(case, **extra) -> None:
+    entry = {"id": "data", "title": "Data", "about": "About", "file": "data.pdf", "source": "data source.pdf",
+             "cite": "gegevens"} | extra
+    (case.content / "resources.json").write_text(json.dumps([entry]), encoding="utf-8")
+    case.manual_dir.mkdir(exist_ok=True)
+    (case.manual_dir / "data source.pdf").write_bytes(b"%PDF data")
+
+
 class RepoCase(unittest.TestCase):
     def setUp(self) -> None:
         tmp = tempfile.TemporaryDirectory()

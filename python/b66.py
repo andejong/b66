@@ -4,7 +4,7 @@ import argparse
 import sys
 from pathlib import Path
 
-from b66 import bundle, evidence, manual, server, sheets
+from b66 import bundle, evidence, manual, resources, server, sheets
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -29,6 +29,11 @@ def main(argv: list[str] | None = None) -> int:
 
     manual.add_arguments(sub.add_parser("manual", help="look up text in the manual"))
 
+    copy = sub.add_parser("resources", help="copy the listed documents into the app")
+    copy.add_argument("--extract", action="store_true", help="also write the text copies used by refs")
+    copy.add_argument("--pages", action="store_true", help="also render the pages the guides cite to images")
+    copy.add_argument("--index", action="store_true", help="also write the text indexes for the in-app search")
+
     serve = sub.add_parser("serve", help="serve the web app")
     reach = serve.add_mutually_exclusive_group()
     reach.add_argument("--lan", action="store_true", help="listen on all interfaces")
@@ -49,6 +54,8 @@ def main(argv: list[str] | None = None) -> int:
             return evidence.run(args.show)
         if args.command == "manual":
             return manual.run(args)
+        if args.command == "resources":
+            return resources.run(args.extract, args.pages, args.index)
         return server.run(args.host or ("0.0.0.0" if args.lan else "127.0.0.1"), args.port)
     except SystemExit as error:
         if isinstance(error.code, str):
