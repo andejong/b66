@@ -1,8 +1,23 @@
 {
  "vehicle": "Bürstner B66 C 600",
- "source": "Bron: gebruiksaanwijzing Bürstner B66 C, modeljaar 26/27. **p.** = paginanummer onderaan de bladzijde in die handleiding, daar staat meer uitleg. Regels zonder p. zijn algemene camperpraktijk. De boekjes van het basisvoertuig en de apparaten blijven leidend.",
- "version": "Versie 3 december 2026",
+ "source": "Bronnen: **p.** = Gebruiksaanwijzing Bürstner B66 C, nummer onderaan de bladzijde; **gegevens p.** = Prijslijst en technische gegevens B66, 2027. Regels zonder p. zijn algemene camperpraktijk. De boekjes van basisvoertuig en apparaten blijven leidend.",
+ "version": "Versie 10 december 2026",
  "changes": [
+  {
+   "date": "10 december 2026",
+   "lines": [
+    "Zoeken: één zoekvak voor alle lijsten en documenten, ook zonder internet.",
+    "Tik op een bladzijdenummer in een bron: die bladzijde verschijnt in de app, met een knop om de pdf te openen.",
+    "Nieuw onder Naslag: Fiat Ducato (ouder model) en Tips van anderen.",
+    "Alle bronnen zien er hetzelfde uit, in de app en op papier.",
+    "Nieuw onder Naslag: Onze camper, met alle maten, gewichten en tanks op één plek.",
+    "Documenten op het overzicht: alle documenten, ook de gebruiksaanwijzing, om te openen of te downloaden.",
+    "Bronnen staan niet meer bij elke regel. Met de knop Bronnen tonen zie je per regel het document en de bladzijde; op papier staan ze er altijd.",
+    "Een grijs getal in een leeg vak komt uit de technische gegevens; wat jullie invullen, gaat voor.",
+    "De lijsten kennen nu deze camper: dieselverwarming, geen reservewiel maar een reparatieset, dieseltank van 60 liter.",
+    "Op de A4-lijsten staat 'gegevens p. 12' voor de technische gegevens en gewoon 'p. 97' voor de gebruiksaanwijzing."
+   ]
+  },
   {
    "date": "3 december 2026",
    "lines": [
@@ -22,7 +37,235 @@
    ]
   }
  ],
- "hash": "dc980377d4",
+ "resources": [
+  {
+   "id": "manual",
+   "title": "Gebruiksaanwijzing Bürstner B66 C",
+   "about": "Modeljaar 26/27. Een bladzijde in de bronnen is het nummer onder aan de bladzijde; p. 97 is in de pdf bladzijde 99.",
+   "file": "resources/buerstner-b66-manual-26-27.pdf",
+   "size": 4472085,
+   "cite": "",
+   "offset": 2,
+   "offline": true,
+   "pages": [
+    8,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    45,
+    46,
+    49,
+    51,
+    52,
+    53,
+    55,
+    56,
+    58,
+    68,
+    70,
+    71,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    86,
+    87,
+    88,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    104,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    116,
+    117,
+    118,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    132,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    149,
+    150,
+    151,
+    152,
+    153,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    163,
+    164,
+    168,
+    169,
+    171,
+    172,
+    173
+   ],
+   "text": "resources/text/manual-ac9a1bbf46.json"
+  },
+  {
+   "id": "data-2027",
+   "title": "Prijslijst en technische gegevens B66, 2027",
+   "about": "Bürstner, uitgave augustus 2026: maten, gewichten, standaarduitrusting en opties. Op de A4-lijsten staat hij als 'gegevens'.",
+   "file": "resources/buerstner-b66-data-2027.pdf",
+   "size": 1480421,
+   "cite": "gegevens",
+   "offset": 0,
+   "offline": true,
+   "pages": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "text": "resources/text/data-2027-633d3bafd9.json"
+  },
+  {
+   "id": "data-2026",
+   "title": "Technische gegevens B66 C 600, 2026",
+   "about": "Bürstner, uitgave januari 2026. Oudere uitgave: waar hij afwijkt, geldt die van 2027.",
+   "file": "resources/buerstner-b66-c600-data-2026.pdf",
+   "size": 216100,
+   "cite": null,
+   "offset": 0,
+   "offline": false,
+   "pages": [],
+   "text": "resources/text/data-2026-c9ab89efca.json"
+  },
+  {
+   "id": "fiat-2015",
+   "title": "Gebruikershandleiding Fiat Ducato, 2015",
+   "about": "Van een ouder model Ducato, met andere motoren en zonder de automaat van deze camper. Alleen ter oriëntatie: het boekje van het basisvoertuig in de camper gaat voor.",
+   "file": "resources/fiat-ducato-manual-2015.pdf",
+   "size": 21628032,
+   "cite": "fiat",
+   "offset": 4,
+   "offline": false,
+   "pages": [
+    88,
+    89,
+    107,
+    111,
+    113,
+    116,
+    135,
+    138,
+    149,
+    152,
+    153,
+    161,
+    162,
+    206,
+    213,
+    214,
+    215,
+    216,
+    239,
+    240
+   ],
+   "text": "resources/text/fiat-2015-cdc44ada31.json"
+  },
+  {
+   "id": "autodoc",
+   "title": "Fiat Ducato: veelvoorkomende problemen",
+   "about": "Artikel van Autodoc, een webwinkel in auto-onderdelen. Gaat deels over oudere motoren; de onderhoudstermijnen erin zijn niet die van Fiat.",
+   "file": "resources/fiat-ducato-common-problems-autodoc.pdf",
+   "size": 1377153,
+   "cite": "autodoc",
+   "offset": 0,
+   "offline": false,
+   "pages": [
+    2,
+    3,
+    4
+   ],
+   "text": "resources/text/autodoc-ff2d78c82d.json"
+  },
+  {
+   "id": "fuel-tank-blog",
+   "title": "Fiat Ducato: brandstoftank aanpassen",
+   "about": "Blog van een andere camperaar over aanpassingen aan zijn eigen camper, zoals de tank van 60 naar 90 liter. Geen advies van Fiat of Bürstner.",
+   "file": "resources/fiat-ducato-fuel-tank-blog.pdf",
+   "size": 21291468,
+   "cite": "blog",
+   "offset": 0,
+   "offline": false,
+   "pages": [
+    1
+   ],
+   "text": "resources/text/fuel-tank-blog-cbd787e118.json"
+  }
+ ],
+ "hash": "0a416305d1",
  "guides": [
   {
    "id": "packing",
@@ -47,11 +290,16 @@
       {
        "id": "fc9acf22bf",
        "tick": false,
-       "text": "Maximaal gewicht {=max_mass_kg:8} kg, van het kentekenbewijs of het typeplaatje. Nooit zwaarder, ook vooras en achteras niet; te zwaar kost boete of dekking",
+       "text": "Maximaal gewicht {=max_mass_kg:8|3.500} kg, van het kentekenbewijs of het typeplaatje. Nooit zwaarder, ook vooras en achteras niet; te zwaar kost boete of dekking",
        "detail": [],
        "refs": [
-        23,
-        24
+        {
+         "cite": "",
+         "pages": [
+          23,
+          24
+         ]
+        }
        ],
        "optional": false
       },
@@ -61,8 +309,13 @@
        "text": "Gewicht van de camper {=actual_mass_kg:8} kg: de feitelijke massa, gewogen in de fabriek; de dealer geeft hem door",
        "detail": [],
        "refs": [
-        25,
-        26
+        {
+         "cite": "",
+         "pages": [
+          25,
+          26
+         ]
+        }
        ],
        "optional": false
       },
@@ -72,7 +325,12 @@
        "text": "Daarin zit al: bestuurder van 75 kg, 20 liter water, volle gasfles, 90 % diesel",
        "detail": [],
        "refs": [
-        173
+        {
+         "cite": "",
+         "pages": [
+          173
+         ]
+        }
        ],
        "optional": false
       },
@@ -82,7 +340,12 @@
        "text": "Iedereen die meegaat weegt samen {=people_kg:6} kg",
        "detail": [],
        "refs": [
-        28
+        {
+         "cite": "",
+         "pages": [
+          28
+         ]
+        }
        ],
        "optional": false
       },
@@ -92,19 +355,29 @@
        "text": "**Ruimte voor bagage: {calc =max_mass_kg - =actual_mass_kg - =people_kg + 75} kg** = maximaal − camper − personen + 75. Die 75 kg is de bestuurder, die al in het gewicht van de camper zit",
        "detail": [],
        "refs": [
-        25
+        {
+         "cite": "",
+         "pages": [
+          25
+         ]
+        }
        ],
        "optional": false
       },
       {
-       "id": "c892287b0f",
+       "id": "543607f9c5",
        "tick": false,
-       "text": "Daar gaat nog af: wat na de fabriek is gemonteerd, zoals een luifel of fietsenrek van de dealer, en water boven de 20 liter: een volle tank van ca. 91 liter is ruim 70 kg extra",
+       "text": "Daar gaat nog af: wat na de fabriek is gemonteerd, zoals een fietsenrek of trekhaak van de dealer, en water boven de 20 liter: een volle tank van ca. 91 liter is ruim 70 kg extra",
        "detail": [],
        "refs": [
-        25,
-        122,
-        123
+        {
+         "cite": "",
+         "pages": [
+          25,
+          122,
+          123
+         ]
+        }
        ],
        "optional": false
       },
@@ -114,8 +387,13 @@
        "text": "Het blijft een schatting: zeker weet je het pas op de weegbrug. Zware spullen laag en bij de assen, links en rechts even zwaar",
        "detail": [],
        "refs": [
-        28,
-        29
+        {
+         "cite": "",
+         "pages": [
+          28,
+          29
+         ]
+        }
        ],
        "optional": false
       }
@@ -137,7 +415,12 @@
         "Een lade draagt hoogstens 10 kg (p. 29)."
        ],
        "refs": [
-        29
+        {
+         "cite": "",
+         "pages": [
+          29
+         ]
+        }
        ],
        "optional": false
       },
@@ -213,7 +496,12 @@
        "text": "Kleding voor het weer; lichte spullen in de bovenkastjes",
        "detail": [],
        "refs": [
-        29
+        {
+         "cite": "",
+         "pages": [
+          29
+         ]
+        }
        ],
        "optional": false
       },
@@ -303,7 +591,12 @@
         "Rubberkabel H07RN-F, minstens 2,5 mm², hoogstens 25 m (p. 97)."
        ],
        "refs": [
-        97
+        {
+         "cite": "",
+         "pages": [
+          97
+         ]
+        }
        ],
        "optional": false
       },
@@ -313,7 +606,12 @@
        "text": "Waterslang en gieter of jerrycan met trechter",
        "detail": [],
        "refs": [
-        124
+        {
+         "cite": "",
+         "pages": [
+          124
+         ]
+        }
        ],
        "optional": false
       },
@@ -323,7 +621,12 @@
        "text": "Toiletvloeistof en snel oplosbaar toiletpapier",
        "detail": [],
        "refs": [
-        128
+        {
+         "cite": "",
+         "pages": [
+          128
+         ]
+        }
        ],
        "optional": false
       },
@@ -333,7 +636,12 @@
        "text": "Reservegasfles alleen in de gaskast, rechtop, vastgebonden, met beschermkap",
        "detail": [],
        "refs": [
-        20
+        {
+         "cite": "",
+         "pages": [
+          20
+         ]
+        }
        ],
        "optional": false
       },
@@ -343,8 +651,13 @@
        "text": "Gasflessleutel en lekzoekspray voor het wisselen",
        "detail": [],
        "refs": [
-        20,
-        83
+        {
+         "cite": "",
+         "pages": [
+          20,
+          83
+         ]
+        }
        ],
        "optional": false
       },
@@ -374,7 +687,12 @@
         "Fietsen tellen mee als persoonlijke spullen, ook op het rek (p. 27)."
        ],
        "refs": [
-        34
+        {
+         "cite": "",
+         "pages": [
+          34
+         ]
+        }
        ],
        "optional": true
       },
@@ -441,7 +759,12 @@
        "text": "Reservesleutel bewaard buiten de camper, sleutelnummer genoteerd",
        "detail": [],
        "refs": [
-        23
+        {
+         "cite": "",
+         "pages": [
+          23
+         ]
+        }
        ],
        "optional": false
       },
@@ -480,7 +803,7 @@
       {
        "id": "b9cd0c22e2",
        "tick": false,
-       "text": "Hoogte {=height_m} m   ·   breedte {=width_m} m   ·   lengte {=length_m} m   ·   pechhulp tel. {=roadside_phone:16}",
+       "text": "Hoogte {=height_m|2,75} m   ·   breedte {=width_m|2,05} m   ·   lengte {=length_m|5,99} m   ·   pechhulp tel. {=roadside_phone:16}",
        "detail": [],
        "refs": [],
        "optional": false
@@ -488,7 +811,7 @@
       {
        "id": "b84d4a8088",
        "tick": false,
-       "text": "Maximaal gewicht {=max_mass_kg:8} kg   ·   vooras {=front_axle_kg:8} kg   ·   achteras {=rear_axle_kg:8} kg",
+       "text": "Maximaal gewicht {=max_mass_kg:8|3.500} kg   ·   vooras {=front_axle_kg:8} kg   ·   achteras {=rear_axle_kg:8} kg",
        "detail": [],
        "refs": [],
        "optional": false
@@ -521,11 +844,17 @@
        "tick": true,
        "text": "Bandenspanning gemeten met koude banden, ook van het reservewiel als dat er is",
        "detail": [
-        "Kijk meteen naar scheurtjes, bulten en profiel. Banden ouder dan 6 jaar vervangen (p. 18)."
+        "Kijk meteen naar scheurtjes, bulten en profiel. Banden ouder dan 6 jaar vervangen (p. 18).",
+        "Er is geen reservewiel, wel een bandenreparatieset en sensoren voor de bandenspanning (gegevens p. 12)."
        ],
        "refs": [
-        152,
-        142
+        {
+         "cite": "",
+         "pages": [
+          152,
+          142
+         ]
+        }
        ],
        "optional": false
       },
@@ -537,7 +866,12 @@
         "Ook remvloeistof en ruitenwissers (boekje van het basisvoertuig)."
        ],
        "refs": [
-        38
+        {
+         "cite": "",
+         "pages": [
+          38
+         ]
+        }
        ],
        "optional": false
       },
@@ -546,10 +880,16 @@
        "tick": true,
        "text": "Diesel getankt en AdBlue bijgevuld",
        "detail": [
-        "Met een lege AdBlue-tank start de motor niet meer."
+        "Met een lege AdBlue-tank start de motor niet meer.",
+        "De dieseltank is 60 liter (gegevens p. 12)."
        ],
        "refs": [
-        46
+        {
+         "cite": "",
+         "pages": [
+          46
+         ]
+        }
        ],
        "optional": false
       },
@@ -559,7 +899,12 @@
        "text": "Verlichting werkt, ook rem- en achteruitrijlicht",
        "detail": [],
        "refs": [
-        38
+        {
+         "cite": "",
+         "pages": [
+          38
+         ]
+        }
        ],
        "optional": false
       },
@@ -571,8 +916,13 @@
         "Vóór de reis minstens 20 uur aan de walstroom laden."
        ],
        "refs": [
-        87,
-        40
+        {
+         "cite": "",
+         "pages": [
+          87,
+          40
+         ]
+        }
        ],
        "optional": false
       },
@@ -590,7 +940,12 @@
        "text": "Aanbouwdelen zitten vast: luifel, slaapdak, dakluiken, fietsenrek",
        "detail": [],
        "refs": [
-        38
+        {
+         "cite": "",
+         "pages": [
+          38
+         ]
+        }
        ],
        "optional": false
       },
@@ -600,7 +955,12 @@
        "text": "Wiel gewisseld? Wielbouten na 50 km natrekken",
        "detail": [],
        "refs": [
-        150
+        {
+         "cite": "",
+         "pages": [
+          150
+         ]
+        }
        ],
        "optional": false
       }
@@ -616,7 +976,12 @@
       {
        "text": "Alleen als de camper weken of maanden heeft stilgestaan.",
        "refs": [
-        142
+        {
+         "cite": "",
+         "pages": [
+          142
+         ]
+        }
        ]
       }
      ],
@@ -643,7 +1008,12 @@
        "text": "Accuscheidingsschakelaar weer aan",
        "detail": [],
        "refs": [
-        92
+        {
+         "cite": "",
+         "pages": [
+          92
+         ]
+        }
        ],
        "optional": false
       },
@@ -663,7 +1033,12 @@
         "Ontsmetten hoort al na meer dan een week stilstand (p. 121)."
        ],
        "refs": [
-        137
+        {
+         "cite": "",
+         "pages": [
+          137
+         ]
+        }
        ],
        "optional": false
       },
@@ -689,7 +1064,12 @@
        "text": "Slaapdak open gehad: gelucht en droog",
        "detail": [],
        "refs": [
-        80
+        {
+         "cite": "",
+         "pages": [
+          80
+         ]
+        }
        ],
        "optional": false
       }
@@ -711,7 +1091,12 @@
         "Na het wisselen de aansluiting met lekzoekspray controleren (p. 83). Buitenland: verloopset voor andere flessen mee (p. 168)."
        ],
        "refs": [
-        82
+        {
+         "cite": "",
+         "pages": [
+          82
+         ]
+        }
        ],
        "optional": false
       },
@@ -723,7 +1108,12 @@
         "Onder 6 °C kan het boilerventiel niet dicht (p. 123). Een volle tank is ca. 91 liter, dus 91 kg (p. 122)."
        ],
        "refs": [
-        123
+        {
+         "cite": "",
+         "pages": [
+          123
+         ]
+        }
        ],
        "optional": false
       },
@@ -735,9 +1125,14 @@
         "Ook snel oplosbaar toiletpapier mee."
        ],
        "refs": [
-        127,
-        128,
-        129
+        {
+         "cite": "",
+         "pages": [
+          127,
+          128,
+          129
+         ]
+        }
        ],
        "optional": false
       },
@@ -749,7 +1144,12 @@
         "Werkt altijd op 12 volt. Staat de camper stil zonder walstroom, dan raakt de woonaccu leeg (p. 116)."
        ],
        "refs": [
-        117
+        {
+         "cite": "",
+         "pages": [
+          117
+         ]
+        }
        ],
        "optional": false
       },
@@ -761,8 +1161,13 @@
         "Kabel hoogstens 25 m. De handleiding staat geen Schuko-stekker of verloopstekker toe."
        ],
        "refs": [
-        97,
-        123
+        {
+         "cite": "",
+         "pages": [
+          97,
+          123
+         ]
+        }
        ],
        "optional": false
       }
@@ -784,7 +1189,12 @@
         "Een lade mag hoogstens 10 kg dragen."
        ],
        "refs": [
-        29
+        {
+         "cite": "",
+         "pages": [
+          29
+         ]
+        }
        ],
        "optional": false
       },
@@ -794,7 +1204,12 @@
        "text": "Alles ligt vast; scheidingswand tussen de bedkasten geplaatst",
        "detail": [],
        "refs": [
-        36
+        {
+         "cite": "",
+         "pages": [
+          36
+         ]
+        }
        ],
        "optional": false
       },
@@ -814,7 +1229,12 @@
         "Zwaarste fiets tegen de camper; kenteken en lichten zichtbaar. Zwenkarmdrager: zie zijn eigen boekje."
        ],
        "refs": [
-        34
+        {
+         "cite": "",
+         "pages": [
+          34
+         ]
+        }
        ],
        "optional": true
       },
@@ -824,7 +1244,12 @@
        "text": "Aanhanger of trekhaakdrager: kogeldruk en achteraslast binnen de grens",
        "detail": [],
        "refs": [
-        33
+        {
+         "cite": "",
+         "pages": [
+          33
+         ]
+        }
        ],
        "optional": true
       },
@@ -837,8 +1262,13 @@
         "Nog over (maximum − gewogen): {calc =max_mass_kg - ~weighed_total_kg} · {calc =front_axle_kg - ~weighed_front_kg} · {calc =rear_axle_kg - ~weighed_rear_kg} kg. Onder nul is te zwaar: minder water of bagage mee."
        ],
        "refs": [
-        23,
-        31
+        {
+         "cite": "",
+         "pages": [
+          23,
+          31
+         ]
+        }
        ],
        "optional": false
       },
@@ -848,7 +1278,12 @@
        "text": "Totale hoogte op een kaartje in de cabine",
        "detail": [],
        "refs": [
-        39
+        {
+         "cite": "",
+         "pages": [
+          39
+         ]
+        }
        ],
        "optional": false
       }
@@ -868,7 +1303,12 @@
        "text": "Rijbewijs, kentekenbewijs, verzekeringsbewijs, paspoort of ID",
        "detail": [],
        "refs": [
-        172
+        {
+         "cite": "",
+         "pages": [
+          172
+         ]
+        }
        ],
        "optional": false
       },
@@ -888,7 +1328,12 @@
         "Ook de milieusticker waar die verplicht is."
        ],
        "refs": [
-        168
+        {
+         "cite": "",
+         "pages": [
+          168
+         ]
+        }
        ],
        "optional": false
       },
@@ -898,7 +1343,12 @@
        "text": "Gevarendriehoek, veiligheidshesjes en verbanddoos aan boord",
        "detail": [],
        "refs": [
-        171
+        {
+         "cite": "",
+         "pages": [
+          171
+         ]
+        }
        ],
        "optional": false
       },
@@ -908,7 +1358,12 @@
        "text": "Poederblusser bij de hand en niet verlopen, blusdeken bij de kookplaat",
        "detail": [],
        "refs": [
-        15
+        {
+         "cite": "",
+         "pages": [
+          15
+         ]
+        }
        ],
        "optional": false
       },
@@ -918,7 +1373,12 @@
        "text": "In de winter: winterbanden, sneeuwkettingen en propaangas",
        "detail": [],
        "refs": [
-        169
+        {
+         "cite": "",
+         "pages": [
+          169
+         ]
+        }
        ],
        "optional": false
       }
@@ -947,7 +1407,12 @@
        "text": "Losse spullen opgeborgen of vastgezet; aanrecht, tafel en open vakken leeg",
        "detail": [],
        "refs": [
-        17
+        {
+         "cite": "",
+         "pages": [
+          17
+         ]
+        }
        ],
        "optional": false
       },
@@ -957,7 +1422,12 @@
        "text": "Scheidingswand tussen de bedkasten geplaatst",
        "detail": [],
        "refs": [
-        36
+        {
+         "cite": "",
+         "pages": [
+          36
+         ]
+        }
        ],
        "optional": false
       },
@@ -967,7 +1437,12 @@
        "text": "Achterbed opgeklapt? Dan bedbodem en kussens met de riemen vast, vrij van de wand",
        "detail": [],
        "refs": [
-        71
+        {
+         "cite": "",
+         "pages": [
+          71
+         ]
+        }
        ],
        "optional": false
       },
@@ -979,8 +1454,13 @@
         "Eerst een raam of de deur open (p. 75). Dan ritsen en klittenband dicht, lamp in de transportstand en het doek naar binnen (p. 79)."
        ],
        "refs": [
-        79,
-        80
+        {
+         "cite": "",
+         "pages": [
+          79,
+          80
+         ]
+        }
        ],
        "optional": false
       },
@@ -990,7 +1470,12 @@
        "text": "Bedladder ingeschoven en opgeborgen",
        "detail": [],
        "refs": [
-        77
+        {
+         "cite": "",
+         "pages": [
+          77
+         ]
+        }
        ],
        "optional": false
       },
@@ -1000,9 +1485,14 @@
        "text": "Ramen en dakluiken dicht en vergrendeld; ramen niet op de ventilatiestand",
        "detail": [],
        "refs": [
-        53,
-        55,
-        58
+        {
+         "cite": "",
+         "pages": [
+          53,
+          55,
+          58
+         ]
+        }
        ],
        "optional": false
       },
@@ -1014,7 +1504,12 @@
         "Schuif van het toilet dicht."
        ],
        "refs": [
-        17
+        {
+         "cite": "",
+         "pages": [
+          17
+         ]
+        }
        ],
        "optional": false
       },
@@ -1026,8 +1521,13 @@
         "Afdekking open laten zolang de branders nog warm zijn."
        ],
        "refs": [
-        113,
-        39
+        {
+         "cite": "",
+         "pages": [
+          113,
+          39
+         ]
+        }
        ],
        "optional": false
       },
@@ -1037,7 +1537,12 @@
        "text": "Koelkastdeur dicht en vergrendeld",
        "detail": [],
        "refs": [
-        118
+        {
+         "cite": "",
+         "pages": [
+          118
+         ]
+        }
        ],
        "optional": false
       },
@@ -1047,7 +1552,12 @@
        "text": "Alle kastjes, lades en luikjes dicht",
        "detail": [],
        "refs": [
-        17
+        {
+         "cite": "",
+         "pages": [
+          17
+         ]
+        }
        ],
        "optional": false
       },
@@ -1057,7 +1567,12 @@
        "text": "Mobiele lampen in een lade",
        "detail": [],
        "refs": [
-        68
+        {
+         "cite": "",
+         "pages": [
+          68
+         ]
+        }
        ],
        "optional": false
       },
@@ -1067,9 +1582,14 @@
        "text": "Tv in de rijstand of opgeborgen, antenne ingetrokken",
        "detail": [],
        "refs": [
-        36,
-        39,
-        70
+        {
+         "cite": "",
+         "pages": [
+          36,
+          39,
+          70
+         ]
+        }
        ],
        "optional": true
       },
@@ -1087,7 +1607,12 @@
        "text": "Hor van de schuifdeur helemaal open voordat de schuifdeur dichtgaat",
        "detail": [],
        "refs": [
-        51
+        {
+         "cite": "",
+         "pages": [
+          51
+         ]
+        }
        ],
        "optional": false
       }
@@ -1109,8 +1634,13 @@
         "Open laten mag alleen met een gasdrukregelaar met crashbeveiliging. Heeft onze camper die? {=gas_crash_protection:5}"
        ],
        "refs": [
-        18,
-        37
+        {
+         "cite": "",
+         "pages": [
+          18,
+          37
+         ]
+        }
        ],
        "optional": false
       },
@@ -1120,7 +1650,12 @@
        "text": "Gasfles vast, losse fles met beschermkap",
        "detail": [],
        "refs": [
-        39
+        {
+         "cite": "",
+         "pages": [
+          39
+         ]
+        }
        ],
        "optional": false
       },
@@ -1132,7 +1667,12 @@
         "Met de draaigreep op de tank zakt hij tot ca. 20 liter."
        ],
        "refs": [
-        124
+        {
+         "cite": "",
+         "pages": [
+          124
+         ]
+        }
        ],
        "optional": false
       },
@@ -1142,8 +1682,13 @@
        "text": "Paneel: woon- en startaccu voldoende geladen",
        "detail": [],
        "refs": [
-        40,
-        94
+        {
+         "cite": "",
+         "pages": [
+          40,
+          94
+         ]
+        }
        ],
        "optional": false
       }
@@ -1170,7 +1715,12 @@
         "Zwenkarm van de fietsendrager dicht en geborgd."
        ],
        "refs": [
-        34
+        {
+         "cite": "",
+         "pages": [
+          34
+         ]
+        }
        ],
        "optional": true
       },
@@ -1182,7 +1732,12 @@
         "Breekkabel en stekker vast, verlichting getest."
        ],
        "refs": [
-        33
+        {
+         "cite": "",
+         "pages": [
+          33
+         ]
+        }
        ],
        "optional": true
       },
@@ -1192,7 +1747,12 @@
        "text": "Achterdeuren dicht en vergrendeld",
        "detail": [],
        "refs": [
-        39
+        {
+         "cite": "",
+         "pages": [
+          39
+         ]
+        }
        ],
        "optional": false
       },
@@ -1204,7 +1764,12 @@
         "Eerst de beveiligingsautomaat in de zekeringenkast uit, dan de stekker uit de stroompaal, dan uit de camper; klepje dicht (p. 98)."
        ],
        "refs": [
-        39
+        {
+         "cite": "",
+         "pages": [
+          39
+         ]
+        }
        ],
        "optional": false
       },
@@ -1216,7 +1781,12 @@
         "Zo mogelijk eerst lozen en legen op een servicepunt (p. 8)."
        ],
        "refs": [
-        127
+        {
+         "cite": "",
+         "pages": [
+          127
+         ]
+        }
        ],
        "optional": false
       },
@@ -1226,8 +1796,13 @@
        "text": "Serviceluiken en vuldoppen dicht en op slot",
        "detail": [],
        "refs": [
-        52,
-        124
+        {
+         "cite": "",
+         "pages": [
+          52,
+          124
+         ]
+        }
        ],
        "optional": false
       },
@@ -1237,8 +1812,13 @@
        "text": "Oprijblokken, wielkeggen en steunen weg en opgeborgen",
        "detail": [],
        "refs": [
-        18,
-        39
+        {
+         "cite": "",
+         "pages": [
+          18,
+          39
+         ]
+        }
        ],
        "optional": false
       },
@@ -1256,7 +1836,12 @@
        "text": "In de winter: dak vrij van sneeuw en ijs",
        "detail": [],
        "refs": [
-        39
+        {
+         "cite": "",
+         "pages": [
+          39
+         ]
+        }
        ],
        "optional": false
       },
@@ -1282,7 +1867,12 @@
        "text": "Luifel helemaal ingedraaid, zwengel opgeborgen, voortentlamp uit",
        "detail": [],
        "refs": [
-        39
+        {
+         "cite": "",
+         "pages": [
+          39
+         ]
+        }
        ],
        "optional": false
       },
@@ -1292,7 +1882,12 @@
        "text": "Schuifdeur dicht en vergrendeld",
        "detail": [],
        "refs": [
-        39
+        {
+         "cite": "",
+         "pages": [
+          39
+         ]
+        }
        ],
        "optional": false
       },
@@ -1302,7 +1897,12 @@
        "text": "Opstap ingeklapt",
        "detail": [],
        "refs": [
-        35
+        {
+         "cite": "",
+         "pages": [
+          35
+         ]
+        }
        ],
        "optional": false
       }
@@ -1322,7 +1922,12 @@
        "text": "Stoelen in de rijrichting gedraaid en vergrendeld",
        "detail": [],
        "refs": [
-        45
+        {
+         "cite": "",
+         "pages": [
+          45
+         ]
+        }
        ],
        "optional": false
       },
@@ -1332,7 +1937,12 @@
        "text": "Ventilatieroosters uit de zijramen, opgeborgen",
        "detail": [],
        "refs": [
-        71
+        {
+         "cite": "",
+         "pages": [
+          71
+         ]
+        }
        ],
        "optional": false
       },
@@ -1342,7 +1952,12 @@
        "text": "Verduistering van voorruit en zijramen helemaal open en vast",
        "detail": [],
        "refs": [
-        56
+        {
+         "cite": "",
+         "pages": [
+          56
+         ]
+        }
        ],
        "optional": false
       },
@@ -1362,17 +1977,27 @@
         "Kinderzitje: naar voren gericht, driepuntsgordel."
        ],
        "refs": [
-        43
+        {
+         "cite": "",
+         "pages": [
+          43
+         ]
+        }
        ],
        "optional": false
       },
       {
        "id": "58b4168d2b",
        "tick": true,
-       "text": "Hoogte van de camper: {=height_m} m",
+       "text": "Hoogte van de camper: {=height_m|2,75} m",
        "detail": [],
        "refs": [
-        17
+        {
+         "cite": "",
+         "pages": [
+          17
+         ]
+        }
        ],
        "optional": false
       },
@@ -1384,9 +2009,14 @@
         "Bij kou piept de opstap soms pas na 15 seconden."
        ],
        "refs": [
-        41,
-        45,
-        80
+        {
+         "cite": "",
+         "pages": [
+          41,
+          45,
+          80
+         ]
+        }
        ],
        "optional": false
       },
@@ -1396,7 +2026,12 @@
        "text": "Bij het wegrijden even proefremmen: remt hij, gelijkmatig en recht?",
        "detail": [],
        "refs": [
-        42
+        {
+         "cite": "",
+         "pages": [
+          42
+         ]
+        }
        ],
        "optional": false
       }
@@ -1416,7 +2051,12 @@
        "text": "Na elke stop: is de opstap ingeklapt?",
        "detail": [],
        "refs": [
-        41
+        {
+         "cite": "",
+         "pages": [
+          41
+         ]
+        }
        ],
        "optional": false
       },
@@ -1426,7 +2066,12 @@
        "text": "Tunnel, viaduct, slagboom: denk aan de hoogte",
        "detail": [],
        "refs": [
-        17
+        {
+         "cite": "",
+         "pages": [
+          17
+         ]
+        }
        ],
        "optional": false
       },
@@ -1436,7 +2081,12 @@
        "text": "Fietsen: na de eerste 10 km en bij elke pauze de bevestiging controleren",
        "detail": [],
        "refs": [
-        34
+        {
+         "cite": "",
+         "pages": [
+          34
+         ]
+        }
        ],
        "optional": false
       },
@@ -1446,7 +2096,12 @@
        "text": "Tanken, veerboot of garage: verwarming en kookplaat uit",
        "detail": [],
        "refs": [
-        46
+        {
+         "cite": "",
+         "pages": [
+          46
+         ]
+        }
        ],
        "optional": false
       },
@@ -1456,7 +2111,12 @@
        "text": "Na 2 weken: bandenspanning opnieuw meten",
        "detail": [],
        "refs": [
-        152
+        {
+         "cite": "",
+         "pages": [
+          152
+         ]
+        }
        ],
        "optional": false
       }
@@ -1487,7 +2147,12 @@
         "Anders loopt het water in de douchebak niet goed weg."
        ],
        "refs": [
-        49
+        {
+         "cite": "",
+         "pages": [
+          49
+         ]
+        }
        ],
        "optional": false
       },
@@ -1507,7 +2172,12 @@
         "Op een helling ook wielkeggen. Bij vorst de handrem na het neerzetten weer los (p. 169)."
        ],
        "refs": [
-        49
+        {
+         "cite": "",
+         "pages": [
+          49
+         ]
+        }
        ],
        "optional": false
       },
@@ -1517,7 +2187,12 @@
        "text": "Opstap helemaal uitgeklapt vóór het uitstappen",
        "detail": [],
        "refs": [
-        49
+        {
+         "cite": "",
+         "pages": [
+          49
+         ]
+        }
        ],
        "optional": false
       }
@@ -1537,8 +2212,13 @@
        "text": "Kabel en stekkers zonder schade, kabel helemaal afgerold",
        "detail": [],
        "refs": [
-        97,
-        98
+        {
+         "cite": "",
+         "pages": [
+          97,
+          98
+         ]
+        }
        ],
        "optional": false
       },
@@ -1550,7 +2230,12 @@
         "De zekeringenkast zit in de zitkist achter de bestuurdersstoel (p. 101)."
        ],
        "refs": [
-        98
+        {
+         "cite": "",
+         "pages": [
+          98
+         ]
+        }
        ],
        "optional": false
       },
@@ -1560,7 +2245,12 @@
        "text": "Stekker eerst in de camper, dan in de stroompaal, tot de klik",
        "detail": [],
        "refs": [
-        98
+        {
+         "cite": "",
+         "pages": [
+          98
+         ]
+        }
        ],
        "optional": false
       },
@@ -1570,8 +2260,13 @@
        "text": "Beveiligingsautomaat weer aan; op het paneel brandt de gele led",
        "detail": [],
        "refs": [
-        98,
-        94
+        {
+         "cite": "",
+         "pages": [
+          98,
+          94
+         ]
+        }
        ],
        "optional": false
       },
@@ -1583,7 +2278,12 @@
         "Bij elke aansluiting doen, en minstens elk half jaar (p. 101)."
        ],
        "refs": [
-        98
+        {
+         "cite": "",
+         "pages": [
+          98
+         ]
+        }
        ],
        "optional": false
       }
@@ -1605,7 +2305,12 @@
         "Ruik je gas: kraan op de fles dicht, ramen open, geen vlam en geen schakelaars (p. 81)."
        ],
        "refs": [
-        82
+        {
+         "cite": "",
+         "pages": [
+          82
+         ]
+        }
        ],
        "optional": false
       },
@@ -1617,7 +2322,12 @@
         "Slang eerst doorspoelen met drinkwater (p. 121)."
        ],
        "refs": [
-        123
+        {
+         "cite": "",
+         "pages": [
+          123
+         ]
+        }
        ],
        "optional": false
       },
@@ -1629,7 +2339,12 @@
         "Afvalwater nooit op de grond, in de goot of in de natuur (p. 8)."
        ],
        "refs": [
-        127
+        {
+         "cite": "",
+         "pages": [
+          127
+         ]
+        }
        ],
        "optional": false
       },
@@ -1675,7 +2390,12 @@
        "text": "Cabinestoelen gedraaid; nooit helemaal rond",
        "detail": [],
        "refs": [
-        45
+        {
+         "cite": "",
+         "pages": [
+          45
+         ]
+        }
        ],
        "optional": false
       },
@@ -1685,8 +2405,13 @@
        "text": "Paneel: 12 volt aan (groene led), woonaccu gecontroleerd",
        "detail": [],
        "refs": [
-        94,
-        49
+        {
+         "cite": "",
+         "pages": [
+          94,
+          49
+         ]
+        }
        ],
        "optional": false
       },
@@ -1698,7 +2423,12 @@
         "Werkt alleen op 12 volt. Zonder walstroom raakt de woonaccu leeg (p. 116)."
        ],
        "refs": [
-        117
+        {
+         "cite": "",
+         "pages": [
+          117
+         ]
+        }
        ],
        "optional": false
       },
@@ -1710,7 +2440,12 @@
         "De pomp mag nooit drooglopen."
        ],
        "refs": [
-        123
+        {
+         "cite": "",
+         "pages": [
+          123
+         ]
+        }
        ],
        "optional": false
       },
@@ -1720,7 +2455,12 @@
        "text": "Warm water nodig? Boiler pas aan als hij gevuld is",
        "detail": [],
        "refs": [
-        104
+        {
+         "cite": "",
+         "pages": [
+          104
+         ]
+        }
        ],
        "optional": false
       },
@@ -1730,8 +2470,13 @@
        "text": "Toilet: vloeistof in de cassette; schuif dicht na gebruik",
        "detail": [],
        "refs": [
-        128,
-        129
+        {
+         "cite": "",
+         "pages": [
+          128,
+          129
+         ]
+        }
        ],
        "optional": false
       },
@@ -1751,7 +2496,12 @@
        "text": "Een raam of dakluik op een kier voor frisse lucht",
        "detail": [],
        "refs": [
-        53
+        {
+         "cite": "",
+         "pages": [
+          53
+         ]
+        }
        ],
        "optional": false
       }
@@ -1771,7 +2521,12 @@
        "text": "Eerst een raam of de deur open",
        "detail": [],
        "refs": [
-        75
+        {
+         "cite": "",
+         "pages": [
+          75
+         ]
+        }
        ],
        "optional": false
       },
@@ -1781,8 +2536,13 @@
        "text": "Contact uit, beide gespen los, knop minstens 2 seconden indrukken",
        "detail": [],
        "refs": [
-        75,
-        76
+        {
+         "cite": "",
+         "pages": [
+          75,
+          76
+         ]
+        }
        ],
        "optional": false
       },
@@ -1794,7 +2554,12 @@
         "Links en rechts gelijk, anders kunnen de gasveren losraken (p. 75)."
        ],
        "refs": [
-        76
+        {
+         "cite": "",
+         "pages": [
+          76
+         ]
+        }
        ],
        "optional": false
       },
@@ -1806,7 +2571,12 @@
         "Het slaapdak draagt hoogstens 200 kg."
        ],
        "refs": [
-        77
+        {
+         "cite": "",
+         "pages": [
+          77
+         ]
+        }
        ],
        "optional": false
       },
@@ -1816,7 +2586,12 @@
        "text": "Bij harde wind: beide veiligheidsriemen kruislings vast, licht gespannen",
        "detail": [],
        "refs": [
-        78
+        {
+         "cite": "",
+         "pages": [
+          78
+         ]
+        }
        ],
        "optional": false
       },
@@ -1826,7 +2601,12 @@
        "text": "Achterbed: bedbodem neer en kussens op hun plek",
        "detail": [],
        "refs": [
-        71
+        {
+         "cite": "",
+         "pages": [
+          71
+         ]
+        }
        ],
        "optional": false
       },
@@ -1836,7 +2616,12 @@
        "text": "Slapen met het slaapdak dicht? Roosters in de zijramen van de cabine",
        "detail": [],
        "refs": [
-        71
+        {
+         "cite": "",
+         "pages": [
+          71
+         ]
+        }
        ],
        "optional": false
       }
@@ -1856,7 +2641,12 @@
        "text": "Slapen in het slaapdak: veiligheidsnet over de opening gehaakt",
        "detail": [],
        "refs": [
-        78
+        {
+         "cite": "",
+         "pages": [
+          78
+         ]
+        }
        ],
        "optional": false
       },
@@ -1866,7 +2656,12 @@
        "text": "Kookplaat aan? Eerst een raam of dakluik open",
        "detail": [],
        "refs": [
-        112
+        {
+         "cite": "",
+         "pages": [
+          112
+         ]
+        }
        ],
        "optional": false
       },
@@ -1876,8 +2671,13 @@
        "text": "Weg van de camper: ramen dicht en gas dicht",
        "detail": [],
        "refs": [
-        53,
-        81
+        {
+         "cite": "",
+         "pages": [
+          53,
+          81
+         ]
+        }
        ],
        "optional": false
       },
@@ -1887,7 +2687,12 @@
        "text": "Slaapdak elke dag één keer dicht, alleen met droog doek",
        "detail": [],
        "refs": [
-        75
+        {
+         "cite": "",
+         "pages": [
+          75
+         ]
+        }
        ],
        "optional": false
       },
@@ -1897,7 +2702,12 @@
        "text": "Bij onweer niemand in het slaapdak",
        "detail": [],
        "refs": [
-        75
+        {
+         "cite": "",
+         "pages": [
+          75
+         ]
+        }
        ],
        "optional": false
       },
@@ -1907,7 +2717,12 @@
        "text": "Afvalwater en toilet alleen legen op een servicepunt",
        "detail": [],
        "refs": [
-        8
+        {
+         "cite": "",
+         "pages": [
+          8
+         ]
+        }
        ],
        "optional": false
       }
@@ -1938,7 +2753,12 @@
         "In de winter ook de onderkant grondig reinigen en conserveren (p. 141)."
        ],
        "refs": [
-        132
+        {
+         "cite": "",
+         "pages": [
+          132
+         ]
+        }
        ],
        "optional": false
       },
@@ -1948,7 +2768,12 @@
        "text": "Binnen schoon; koelkast schoon, deur en vriesvak op een kier",
        "detail": [],
        "refs": [
-        140
+        {
+         "cite": "",
+         "pages": [
+          140
+         ]
+        }
        ],
        "optional": false
       },
@@ -1960,7 +2785,12 @@
         "Kussens zo neergelegd dat ze luchten (p. 140); in de winter eruit en droog bewaard (p. 141)."
        ],
        "refs": [
-        141
+        {
+         "cite": "",
+         "pages": [
+          141
+         ]
+        }
        ],
        "optional": false
       },
@@ -1970,7 +2800,12 @@
        "text": "Luchtontvochtiger (granulaat) neergezet",
        "detail": [],
        "refs": [
-        141
+        {
+         "cite": "",
+         "pages": [
+          141
+         ]
+        }
        ],
        "optional": false
       },
@@ -1982,7 +2817,12 @@
         "Een vuile, natte vouwbalg niet lang gevouwen bewaren (p. 137)."
        ],
        "refs": [
-        137
+        {
+         "cite": "",
+         "pages": [
+          137
+         ]
+        }
        ],
        "optional": false
       }
@@ -2009,7 +2849,12 @@
         "Tot de weerstand blijft er nog ca. 20 liter staan (p. 124)."
        ],
        "refs": [
-        125
+        {
+         "cite": "",
+         "pages": [
+          125
+         ]
+        }
        ],
        "optional": false
       },
@@ -2021,7 +2866,12 @@
         "De pomp mag hoogstens een minuut droog draaien (p. 130)."
        ],
        "refs": [
-        130
+        {
+         "cite": "",
+         "pages": [
+          130
+         ]
+        }
        ],
        "optional": false
       },
@@ -2033,7 +2883,12 @@
         "Geen antivries in het toilet (p. 130)."
        ],
        "refs": [
-        130
+        {
+         "cite": "",
+         "pages": [
+          130
+         ]
+        }
        ],
        "optional": false
       },
@@ -2043,7 +2898,12 @@
        "text": "Afvalwatertank leeg en gespoeld",
        "detail": [],
        "refs": [
-        137
+        {
+         "cite": "",
+         "pages": [
+          137
+         ]
+        }
        ],
        "optional": false
       }
@@ -2068,7 +2928,12 @@
        "text": "Camper horizontaal gezet",
        "detail": [],
        "refs": [
-        125
+        {
+         "cite": "",
+         "pages": [
+          125
+         ]
+        }
        ],
        "optional": false
       },
@@ -2078,8 +2943,13 @@
        "text": "Beveiligingsautomaat (230 V) uit; kabel mag blijven voor de accu",
        "detail": [],
        "refs": [
-        125,
-        101
+        {
+         "cite": "",
+         "pages": [
+          125,
+          101
+         ]
+        }
        ],
        "optional": false
       },
@@ -2089,7 +2959,12 @@
        "text": "12 V op het paneel uit en warm water uit",
        "detail": [],
        "refs": [
-        125
+        {
+         "cite": "",
+         "pages": [
+          125
+         ]
+        }
        ],
        "optional": false
       },
@@ -2101,7 +2976,12 @@
         "Het zit in de zitkist achter de bestuurdersstoel (p. 126)."
        ],
        "refs": [
-        126
+        {
+         "cite": "",
+         "pages": [
+          126
+         ]
+        }
        ],
        "optional": false
       },
@@ -2111,8 +2991,13 @@
        "text": "Alle kranen open in de middelste stand; aftapkranen ook open",
        "detail": [],
        "refs": [
-        126,
-        125
+        {
+         "cite": "",
+         "pages": [
+          126,
+          125
+         ]
+        }
        ],
        "optional": false
       },
@@ -2122,7 +3007,12 @@
        "text": "Handsproeier omhoog in douchestand gehangen",
        "detail": [],
        "refs": [
-        126
+        {
+         "cite": "",
+         "pages": [
+          126
+         ]
+        }
        ],
        "optional": false
       },
@@ -2132,7 +3022,12 @@
        "text": "Waterpomp omhooggehouden tot de leidingen helemaal leeg zijn",
        "detail": [],
        "refs": [
-        126
+        {
+         "cite": "",
+         "pages": [
+          126
+         ]
+        }
        ],
        "optional": false
       },
@@ -2142,7 +3037,12 @@
        "text": "Gecontroleerd dat de watertank helemaal leeg is",
        "detail": [],
        "refs": [
-        126
+        {
+         "cite": "",
+         "pages": [
+          126
+         ]
+        }
        ],
        "optional": false
       },
@@ -2154,7 +3054,12 @@
         "Slang van de pomp trekken en erin blazen (p. 126)."
        ],
        "refs": [
-        126
+        {
+         "cite": "",
+         "pages": [
+          126
+         ]
+        }
        ],
        "optional": false
       },
@@ -2164,7 +3069,12 @@
        "text": "Watertank schoon en doorgespoeld; installatie laten drogen",
        "detail": [],
        "refs": [
-        126
+        {
+         "cite": "",
+         "pages": [
+          126
+         ]
+        }
        ],
        "optional": false
       },
@@ -2174,7 +3084,12 @@
        "text": "Kranen in de middelste stand en boilerventiel open laten staan",
        "detail": [],
        "refs": [
-        126
+        {
+         "cite": "",
+         "pages": [
+          126
+         ]
+        }
        ],
        "optional": false
       }
@@ -2194,8 +3109,13 @@
        "text": "Woonaccu en startaccu minstens 20 uur geladen",
        "detail": [],
        "refs": [
-        87,
-        140
+        {
+         "cite": "",
+         "pages": [
+          87,
+          140
+         ]
+        }
        ],
        "optional": false
       },
@@ -2207,8 +3127,13 @@
         "Het elektroblok zit onder de linkerstoel en laadt ook met de schakelaar uit (p. 92)."
        ],
        "refs": [
-        92,
-        140
+        {
+         "cite": "",
+         "pages": [
+          92,
+          140
+         ]
+        }
        ],
        "optional": false
       },
@@ -2220,7 +3145,12 @@
         "Uitbouwen alleen door een vakman (p. 87); eerst de zekeringen van de woonaccu eruit (p. 141)."
        ],
        "refs": [
-        141
+        {
+         "cite": "",
+         "pages": [
+          141
+         ]
+        }
        ],
        "optional": false
       },
@@ -2230,8 +3160,13 @@
        "text": "Tv van het net; bij vorst eruit",
        "detail": [],
        "refs": [
-        140,
-        141
+        {
+         "cite": "",
+         "pages": [
+          140,
+          141
+         ]
+        }
        ],
        "optional": true
       }
@@ -2251,7 +3186,12 @@
        "text": "Kraan op de gasfles en alle gasafsluitkranen dicht",
        "detail": [],
        "refs": [
-        140
+        {
+         "cite": "",
+         "pages": [
+          140
+         ]
+        }
        ],
        "optional": false
       },
@@ -2261,8 +3201,13 @@
        "text": "Gasflessen uit de gaskast, ook lege; kraan dicht, kap erop",
        "detail": [],
        "refs": [
-        140,
-        82
+        {
+         "cite": "",
+         "pages": [
+          140,
+          82
+         ]
+        }
        ],
        "optional": false
       }
@@ -2284,7 +3229,12 @@
         "In de winter winterdiesel, vorstbeveiliging koelwater en ruitenvloeistof nakijken (p. 141)."
        ],
        "refs": [
-        139
+        {
+         "cite": "",
+         "pages": [
+          139
+         ]
+        }
        ],
        "optional": false
       },
@@ -2294,7 +3244,12 @@
        "text": "Banden op de maximale aanbevolen druk, uit de zon",
        "detail": [],
        "refs": [
-        139
+        {
+         "cite": "",
+         "pages": [
+          139
+         ]
+        }
        ],
        "optional": false
       },
@@ -2304,8 +3259,13 @@
        "text": "Wielen ontlast opgebokt, of elke 4 weken verplaatst",
        "detail": [],
        "refs": [
-        139,
-        150
+        {
+         "cite": "",
+         "pages": [
+          139,
+          150
+         ]
+        }
        ],
        "optional": false
       },
@@ -2315,7 +3275,12 @@
        "text": "Onderkant kan luchten: geen plastic hoes eroverheen",
        "detail": [],
        "refs": [
-        139
+        {
+         "cite": "",
+         "pages": [
+          139
+         ]
+        }
        ],
        "optional": false
       },
@@ -2327,7 +3292,12 @@
         "Ventilatieopeningen open laten, ook onder een dekzeil (p. 141)."
        ],
        "refs": [
-        139
+        {
+         "cite": "",
+         "pages": [
+          139
+         ]
+        }
        ],
        "optional": false
       },
@@ -2337,7 +3307,12 @@
        "text": "Winter: scharnieren, steunen, rubbers en sloten verzorgd",
        "detail": [],
        "refs": [
-        141
+        {
+         "cite": "",
+         "pages": [
+          141
+         ]
+        }
        ],
        "optional": false
       }
@@ -2357,8 +3332,13 @@
        "text": "Elke 3 weken binnen en opbergruimtes luchten; slaapdak daarvoor open",
        "detail": [],
        "refs": [
-        139,
-        80
+        {
+         "cite": "",
+         "pages": [
+          139,
+          80
+         ]
+        }
        ],
        "optional": false
       },
@@ -2368,7 +3348,12 @@
        "text": "Ca. 24 uur na het parkeren en daarna regelmatig op dierensporen kijken",
        "detail": [],
        "refs": [
-        139
+        {
+         "cite": "",
+         "pages": [
+          139
+         ]
+        }
        ],
        "optional": false
       },
@@ -2378,7 +3363,12 @@
        "text": "Accu: elke 6 tot 8 weken een volledige laadcyclus van 24 tot 48 uur",
        "detail": [],
        "refs": [
-        87
+        {
+         "cite": "",
+         "pages": [
+          87
+         ]
+        }
        ],
        "optional": false
       },
@@ -2388,7 +3378,12 @@
        "text": "Bandenspanning regelmatig meten: ca. 0,1 bar verlies in twee maanden",
        "detail": [],
        "refs": [
-        152
+        {
+         "cite": "",
+         "pages": [
+          152
+         ]
+        }
        ],
        "optional": false
       },
@@ -2398,8 +3393,516 @@
        "text": "Na ca. 10 maanden stilstand rem- en gasinstallatie laten controleren",
        "detail": [],
        "refs": [
-        139
+        {
+         "cite": "",
+         "pages": [
+          139
+         ]
+        }
        ],
+       "optional": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "van",
+   "kind": "reference",
+   "title": "Onze camper",
+   "lead": "Alle maten en getallen op één plek. De vaste getallen komen uit de technische gegevens van Bürstner voor 2027. Een grijs getal in een leeg vak is dat van de folder; wat jullie invullen, gaat voor en staat ook in de lijsten.",
+   "next": null,
+   "sections": [
+    {
+     "id": "bbc6e9be77",
+     "title": "Maten",
+     "number": 1,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "d94b2dc678",
+       "tick": false,
+       "text": "Lengte 5,99 m en breedte 2,05 m",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          11
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "23c654819e",
+       "tick": false,
+       "text": "Hoogte 2,65 m; met het slaapdak ca. 2,75 m",
+       "detail": [
+        "Wat er later op het dak komt, zoals een schotel, maakt hem hoger (gegevens p. 18)."
+       ],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          11
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "b090f362db",
+       "tick": false,
+       "text": "Van het kentekenbewijs of zelf gemeten: hoogte {=height_m|2,75} m, breedte {=width_m|2,05} m, lengte {=length_m|5,99} m",
+       "detail": [],
+       "refs": [],
+       "optional": false
+      },
+      {
+       "id": "ba0b2ced2d",
+       "tick": false,
+       "text": "Stahoogte binnen 1,90 m; wielbasis ruim 4 m",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          11
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "d4459b484e",
+     "title": "Gewicht",
+     "number": 2,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "d03a0d3a77",
+       "tick": false,
+       "text": "Hoogstens 3.500 kg; op het kentekenbewijs: {=max_mass_kg:8|3.500} kg",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          11
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "7bbbea1bda",
+       "tick": false,
+       "text": "Vooras {=front_axle_kg:8} kg en achteras {=rear_axle_kg:8} kg, van het kentekenbewijs",
+       "detail": [],
+       "refs": [],
+       "optional": false
+      },
+      {
+       "id": "0dba8db8a4",
+       "tick": false,
+       "text": "Rijklaar volgens de folder 2.890 kg; de echte camper mag 2.746 tot 3.035 kg wegen",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          11
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "4ed7287a87",
+       "tick": false,
+       "text": "Opties van deze camper: slaapdak 150 kg, dieselverwarming 1 kg, leer 0 kg",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          17
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "cd505d3d6b",
+       "tick": false,
+       "text": "Rijklaar plus opties, in de fabriek gewogen; de dealer geeft het door: {=actual_mass_kg:8} kg",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          26
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "e805f7188d",
+       "tick": false,
+       "text": "Aanhanger hoogstens 2.500 kg; camper en aanhanger samen hoogstens 6.000 kg",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          11
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "652e4740ac",
+       "tick": false,
+       "text": "4 zitplaatsen, de bestuurder meegeteld",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          11
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "ebcbdbcd31",
+     "title": "Tanks en gas",
+     "number": 3,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "f98bbf1dea",
+       "tick": false,
+       "text": "Diesel 60 liter",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          12
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "68f5f5816c",
+       "tick": false,
+       "text": "De dieselverwarming stookt uit dezelfde tank als de motor",
+       "detail": [],
+       "refs": [],
+       "optional": false
+      },
+      {
+       "id": "2c36427a96",
+       "tick": false,
+       "text": "Drinkwater ca. 91 liter; om mee te rijden ca. 20 liter",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          11,
+          12
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "935c155049",
+       "tick": false,
+       "text": "Afvalwater ca. 90 liter; de tank is geïsoleerd en verwarmd",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          12,
+          15
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "3d4f0b34d5",
+       "tick": false,
+       "text": "Gaskast voor 2 flessen van 11 kg",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          12
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "aa31c85987",
+       "tick": false,
+       "text": "Met de dieselverwarming en de compressorkoelkast is gas er alleen voor de kookplaat",
+       "detail": [],
+       "refs": [],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "6cae4bc0a1",
+     "title": "Stroom, verwarming en koelkast",
+     "number": 4,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "c5c0ea6507",
+       "tick": false,
+       "text": "Woonaccu 95 Ah; onderweg laadt een laadbooster van 25 A hem via de dynamo",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          13,
+          16
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "5d23e0b356",
+       "tick": false,
+       "text": "Verwarming en warm water: Truma Combi 6 D E, op diesel of elektrisch op walstroom",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          17
+         ]
+        },
+        {
+         "cite": "",
+         "pages": [
+          110
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "2af4568c5f",
+       "tick": false,
+       "text": "Koelkast met compressor, 84 liter met een vriesvak van 6 liter",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          15
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "9eb25ccb62",
+     "title": "Banden",
+     "number": 5,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "1ca8a0dc49",
+       "tick": false,
+       "text": "All-season banden op lichtmetalen velgen van 16 inch",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          12
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "7033e9b186",
+       "tick": false,
+       "text": "Geen reservewiel: een bandenreparatieset en sensoren voor de bandenspanning",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          12
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "8425a67415",
+       "tick": false,
+       "text": "Spanning, koud en beladen: voor {=tyre_front_bar} bar, achter {=tyre_rear_bar} bar",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          153
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "8d6f5e0730",
+     "title": "Basisvoertuig",
+     "number": 6,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "52e05c9326",
+       "tick": false,
+       "text": "Fiat Ducato, 2,2 liter Multijet 3, 140 pk, Euro 6e, automaat",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          12
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "79c2236bb0",
+       "tick": false,
+       "text": "Cruise control, ESP met Hill Holder, Traction Plus en start-stop",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          12,
+          13
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "e0cb404e0a",
+       "tick": false,
+       "text": "Hulp bij het rijden: snelheidsassistent, noodremassistent, rijstrookassistent, verkeersbordherkenning en vermoeidheidsdetectie",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          12,
+          13
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "23eba052bf",
+       "tick": false,
+       "text": "Het boekje van de Fiat bij de camper gaat voor; de Fiat-handleiding van 2015 bij Documenten is van een ouder model",
+       "detail": [],
+       "refs": [],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "085d1e8e34",
+     "title": "Opbouw",
+     "number": 7,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "5ebb80b38a",
+       "tick": false,
+       "text": "Elektrische opstap die uitschuift, en een luifel van 3,75 m",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          14
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "e90be0a778",
+     "title": "Nummers",
+     "number": 8,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "7113c3795b",
+       "tick": false,
+       "text": "Pechhulp tel. {=roadside_phone:16}",
+       "detail": [],
+       "refs": [],
+       "optional": false
+      },
+      {
+       "id": "0a34ac1d1a",
+       "tick": false,
+       "text": "Garantie vanaf {=warranty_start:10}",
+       "detail": [],
+       "refs": [],
        "optional": false
       }
      ]
@@ -2410,7 +3913,7 @@
    "id": "systems",
    "kind": "reference",
    "title": "Spiekbriefjes",
-   "lead": "Per apparaat: hoe het werkt en hoe je het bedient. Paginanummers zijn die van de handleiding.",
+   "lead": "Per apparaat: hoe het werkt en hoe je het bedient. Met Bronnen tonen zie je uit welk document en van welke bladzijde het komt.",
    "next": null,
    "sections": [
     {
@@ -2423,7 +3926,12 @@
       {
        "text": "Dit is voor één flesaansluiting. Met een omschakelregelaar wissel je anders",
        "refs": [
-        83
+        {
+         "cite": "",
+         "pages": [
+          83
+         ]
+        }
        ]
       }
      ],
@@ -2434,8 +3942,13 @@
        "text": "Niet roken, geen vuur. Luik open, kraan op de fles dicht (let op de pijl)",
        "detail": [],
        "refs": [
-        83,
-        84
+        {
+         "cite": "",
+         "pages": [
+          83,
+          84
+         ]
+        }
        ],
        "optional": false
       },
@@ -2445,7 +3958,12 @@
        "text": "Regelaar vasthouden, kartelmoer los (meestal linkse draad), regelaar met slang eraf",
        "detail": [],
        "refs": [
-        84
+        {
+         "cite": "",
+         "pages": [
+          84
+         ]
+        }
        ],
        "optional": false
       },
@@ -2455,7 +3973,12 @@
        "text": "Riemen los, lege fles eruit, volle fles erin en met de riemen vast",
        "detail": [],
        "refs": [
-        84
+        {
+         "cite": "",
+         "pages": [
+          84
+         ]
+        }
        ],
        "optional": false
       },
@@ -2465,7 +3988,12 @@
        "text": "Regelaar terug op de fles, kartelmoer met de hand vast, niet te strak",
        "detail": [],
        "refs": [
-        84
+        {
+         "cite": "",
+         "pages": [
+          84
+         ]
+        }
        ],
        "optional": false
       },
@@ -2477,8 +4005,13 @@
         "Zet daarvoor de kraan op de fles open: zonder gasdruk zie je geen lek."
        ],
        "refs": [
-        83,
-        84
+        {
+         "cite": "",
+         "pages": [
+          83,
+          84
+         ]
+        }
        ],
        "optional": false
       },
@@ -2488,7 +4021,12 @@
        "text": "Afsluitkranen links achterin, één per toestel: verwarming/warm water en kookplaat",
        "detail": [],
        "refs": [
-        84
+        {
+         "cite": "",
+         "pages": [
+          84
+         ]
+        }
        ],
        "optional": false
       },
@@ -2498,7 +4036,12 @@
        "text": "Open = kraan in de richting van de gasleiding, dicht = dwars op de leiding",
        "detail": [],
        "refs": [
-        84
+        {
+         "cite": "",
+         "pages": [
+          84
+         ]
+        }
        ],
        "optional": false
       },
@@ -2510,7 +4053,12 @@
         "Niet roken, geen open vuur, geen lichtschakelaar of ander elektrisch apparaat bedienen (p. 81)."
        ],
        "refs": [
-        81
+        {
+         "cite": "",
+         "pages": [
+          81
+         ]
+        }
        ],
        "optional": false
       },
@@ -2520,7 +4068,12 @@
        "text": "Tanken, veerboot of garage: alle gastoestellen uit (verwarming, kookplaat)",
        "detail": [],
        "refs": [
-        81
+        {
+         "cite": "",
+         "pages": [
+          81
+         ]
+        }
        ],
        "optional": false
       },
@@ -2530,7 +4083,12 @@
        "text": "Onderweg kranen dicht, tenzij de regelaar crashbeveiliging (CPU) en slangbreukbeveiliging heeft",
        "detail": [],
        "refs": [
-        37
+        {
+         "cite": "",
+         "pages": [
+          37
+         ]
+        }
        ],
        "optional": false
       }
@@ -2550,8 +4108,13 @@
        "text": "Kabel helemaal afrollen; kabel en stekkers zonder zichtbare schade",
        "detail": [],
        "refs": [
-        97,
-        98
+        {
+         "cite": "",
+         "pages": [
+          97,
+          98
+         ]
+        }
        ],
        "optional": false
       },
@@ -2561,7 +4124,12 @@
        "text": "Beveiligingsautomaat in de zekeringenkast uit",
        "detail": [],
        "refs": [
-        98
+        {
+         "cite": "",
+         "pages": [
+          98
+         ]
+        }
        ],
        "optional": false
       },
@@ -2571,7 +4139,12 @@
        "text": "Stekker eerst in de camper, dan in de paal; de nok van elk klepje vergrendeld",
        "detail": [],
        "refs": [
-        98
+        {
+         "cite": "",
+         "pages": [
+          98
+         ]
+        }
        ],
        "optional": false
       },
@@ -2581,7 +4154,12 @@
        "text": "Beveiligingsautomaat weer aan",
        "detail": [],
        "refs": [
-        98
+        {
+         "cite": "",
+         "pages": [
+          98
+         ]
+        }
        ],
        "optional": false
       },
@@ -2591,7 +4169,12 @@
        "text": "Testknop van de aardlekschakelaar in: hij moet uitslaan; dan weer inschakelen",
        "detail": [],
        "refs": [
-        98
+        {
+         "cite": "",
+         "pages": [
+          98
+         ]
+        }
        ],
        "optional": false
       },
@@ -2601,7 +4184,12 @@
        "text": "Losmaken: automaat uit, stekker uit de paal, dan uit de camper, klepje dicht",
        "detail": [],
        "refs": [
-        98
+        {
+         "cite": "",
+         "pages": [
+          98
+         ]
+        }
        ],
        "optional": false
       },
@@ -2611,7 +4199,12 @@
        "text": "Kabel CEE blauw, hoogstens 25 m; geen Schuko-stekker en geen adapter",
        "detail": [],
        "refs": [
-        97
+        {
+         "cite": "",
+         "pages": [
+          97
+         ]
+        }
        ],
        "optional": false
       },
@@ -2623,7 +4216,12 @@
         "10 A is ongeveer 2300 watt; de stroompaal van een camping geeft soms minder."
        ],
        "refs": [
-        97
+        {
+         "cite": "",
+         "pages": [
+          97
+         ]
+        }
        ],
        "optional": false
       },
@@ -2633,7 +4231,12 @@
        "text": "Zekeringenkast: in de zitkist achter de bestuurdersstoel",
        "detail": [],
        "refs": [
-        101
+        {
+         "cite": "",
+         "pages": [
+          101
+         ]
+        }
        ],
        "optional": false
       },
@@ -2643,7 +4246,12 @@
        "text": "Aardlekschakelaar testen: bij elke aansluiting, minstens elke 6 maanden",
        "detail": [],
        "refs": [
-        101
+        {
+         "cite": "",
+         "pages": [
+          101
+         ]
+        }
        ],
        "optional": false
       },
@@ -2653,7 +4261,12 @@
        "text": "Kapotte zekering pas vervangen als de oorzaak weg is, stroom uit, zelfde waarde",
        "detail": [],
        "refs": [
-        99
+        {
+         "cite": "",
+         "pages": [
+          99
+         ]
+        }
        ],
        "optional": false
       }
@@ -2673,8 +4286,13 @@
        "text": "Startaccu onder een afdekking tussen de stoelen; woonaccu onder de rechterstoel",
        "detail": [],
        "refs": [
-        100,
-        88
+        {
+         "cite": "",
+         "pages": [
+          100,
+          88
+         ]
+        }
        ],
        "optional": false
       },
@@ -2684,7 +4302,12 @@
        "text": "Accu-scheidingsschakelaar op het elektroblok (onder de linkerstoel): omhoog = aan",
        "detail": [],
        "refs": [
-        92
+        {
+         "cite": "",
+         "pages": [
+          92
+         ]
+        }
        ],
        "optional": false
       },
@@ -2694,8 +4317,13 @@
        "text": "Stilstand vanaf 4 weken: scheidingsschakelaar uit; weer aan: 12 V kort aan",
        "detail": [],
        "refs": [
-        87,
-        92
+        {
+         "cite": "",
+         "pages": [
+          87,
+          92
+         ]
+        }
        ],
        "optional": false
       },
@@ -2707,8 +4335,13 @@
         "Koelkast, verwarming en opstap krijgen dan nog stroom (p. 86)."
        ],
        "refs": [
-        94,
-        95
+        {
+         "cite": "",
+         "pages": [
+          94,
+          95
+         ]
+        }
        ],
        "optional": false
       },
@@ -2718,7 +4351,12 @@
        "text": "Gele led bij het stekkersymbool: walstroom aangesloten, ook als het paneel uit is",
        "detail": [],
        "refs": [
-        94
+        {
+         "cite": "",
+         "pages": [
+          94
+         ]
+        }
        ],
        "optional": false
       },
@@ -2728,8 +4366,13 @@
        "text": "Toets accuspanning, dan ledschaal: alle leds = voldoende geladen, geel+groen = deels leeg",
        "detail": [],
        "refs": [
-        94,
-        95
+        {
+         "cite": "",
+         "pages": [
+          94,
+          95
+         ]
+        }
        ],
        "optional": false
       },
@@ -2739,8 +4382,13 @@
        "text": "Alleen rood = leeg; rood knippert = diep ontladen: verbruikers uit en laden",
        "detail": [],
        "refs": [
-        95,
-        96
+        {
+         "cite": "",
+         "pages": [
+          95,
+          96
+         ]
+        }
        ],
        "optional": false
       },
@@ -2750,7 +4398,12 @@
        "text": "Onder 10,5 V schakelt het elektroblok alle 12 V uit; weer aan kan pas boven 11 V",
        "detail": [],
        "refs": [
-        93
+        {
+         "cite": "",
+         "pages": [
+          93
+         ]
+        }
        ],
        "optional": false
       },
@@ -2760,7 +4413,12 @@
        "text": "Accu-keuzeschakelaar op het elektroblok: de fabrieksinstelling niet veranderen, explosiegevaar",
        "detail": [],
        "refs": [
-        93
+        {
+         "cite": "",
+         "pages": [
+          93
+         ]
+        }
        ],
        "optional": false
       },
@@ -2770,7 +4428,12 @@
        "text": "Woonaccu loskoppelen, aansluiten of vervangen: alleen door een vakman",
        "detail": [],
        "refs": [
-        87
+        {
+         "cite": "",
+         "pages": [
+          87
+         ]
+        }
        ],
        "optional": false
       }
@@ -2790,7 +4453,12 @@
        "text": "Camper vlak, 12 V op het paneel aan",
        "detail": [],
        "refs": [
-        123
+        {
+         "cite": "",
+         "pages": [
+          123
+         ]
+        }
        ],
        "optional": false
       },
@@ -2802,7 +4470,12 @@
         "Ventiel dicht = draaiknop dwars en drukknop in; onder 6 °C lukt dat niet (p. 123)."
        ],
        "refs": [
-        123
+        {
+         "cite": "",
+         "pages": [
+          123
+         ]
+        }
        ],
        "optional": false
       },
@@ -2812,8 +4485,13 @@
        "text": "Vulopening open (sleutel van de serviceluiken), tank vullen met drinkwater",
        "detail": [],
        "refs": [
-        122,
-        123
+        {
+         "cite": "",
+         "pages": [
+          122,
+          123
+         ]
+        }
        ],
        "optional": false
       },
@@ -2823,8 +4501,13 @@
        "text": "Kranen op warm open tot geen lucht meer komt; dan op koud; alle dicht",
        "detail": [],
        "refs": [
-        123,
-        124
+        {
+         "cite": "",
+         "pages": [
+          123,
+          124
+         ]
+        }
        ],
        "optional": false
       },
@@ -2834,7 +4517,12 @@
        "text": "Vulopening dicht, deksel vast",
        "detail": [],
        "refs": [
-        124
+        {
+         "cite": "",
+         "pages": [
+          124
+         ]
+        }
        ],
        "optional": false
       },
@@ -2844,7 +4532,12 @@
        "text": "Watertank: rechts achterin, achter 2 luiken, ca. 91 liter",
        "detail": [],
        "refs": [
-        122
+        {
+         "cite": "",
+         "pages": [
+          122
+         ]
+        }
        ],
        "optional": false
       },
@@ -2854,7 +4547,12 @@
        "text": "Pomp slaat aan bij een kraan; nooit zonder water: na 1 minuut kan hij kapot",
        "detail": [],
        "refs": [
-        121
+        {
+         "cite": "",
+         "pages": [
+          121
+         ]
+        }
        ],
        "optional": false
       },
@@ -2864,7 +4562,12 @@
        "text": "Minder water mee: draaigreep op de tank tot de weerstand open; er blijft ca. 20 liter",
        "detail": [],
        "refs": [
-        124
+        {
+         "cite": "",
+         "pages": [
+          124
+         ]
+        }
        ],
        "optional": false
       },
@@ -2874,7 +4577,12 @@
        "text": "Tank leeg: draaigreep tegen de klok in over de weerstand heen tot de aanslag",
        "detail": [],
        "refs": [
-        125
+        {
+         "cite": "",
+         "pages": [
+          125
+         ]
+        }
        ],
        "optional": false
       },
@@ -2886,7 +4594,12 @@
         "Hoe dat gaat, staat in de lijst **Stalling en winter**."
        ],
        "refs": [
-        125
+        {
+         "cite": "",
+         "pages": [
+          125
+         ]
+        }
        ],
        "optional": false
       },
@@ -2896,7 +4609,12 @@
        "text": "Afvalwatertank: 90 liter; alleen legen op een sanitairstation",
        "detail": [],
        "refs": [
-        126
+        {
+         "cite": "",
+         "pages": [
+          126
+         ]
+        }
        ],
        "optional": false
       },
@@ -2906,7 +4624,12 @@
        "text": "Paneel: toets voor schoon- of afvalwater; alle leds = vol, onderste knippert = leeg",
        "detail": [],
        "refs": [
-        96
+        {
+         "cite": "",
+         "pages": [
+          96
+         ]
+        }
        ],
        "optional": false
       }
@@ -2922,8 +4645,30 @@
       {
        "text": "Eén apparaat voor lucht en boiler, bediend met de draai-/drukknop",
        "refs": [
-        104,
-        108
+        {
+         "cite": "",
+         "pages": [
+          104,
+          108
+         ]
+        }
+       ]
+      },
+      {
+       "text": "Deze camper heeft de dieselverwarming Combi 6 D E: hij stookt op diesel, of elektrisch op walstroom",
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          17
+         ]
+        },
+        {
+         "cite": "",
+         "pages": [
+          110
+         ]
+        }
        ]
       }
      ],
@@ -2936,20 +4681,23 @@
         "Warm water nooit aanzetten met een lege boiler (p. 104)."
        ],
        "refs": [
-        109
+        {
+         "cite": "",
+         "pages": [
+          109
+         ]
+        }
        ],
        "optional": false
       },
       {
-       "id": "54692e24cb",
+       "id": "03a7f20b5c",
        "tick": true,
-       "text": "Hoofdkraan op de fles en gaskraan Verwarming/Boiler open",
+       "text": "Genoeg diesel in de tank: de verwarming stookt uit dezelfde tank als de motor",
        "detail": [
-        "Heeft de camper een dieselverwarming, dan is de gaskraan niet nodig."
+        "De handleiding noemt hier de gaskraan; die hoort bij de gasverwarming (p. 108)."
        ],
-       "refs": [
-        108
-       ],
+       "refs": [],
        "optional": false
       },
       {
@@ -2958,7 +4706,12 @@
        "text": "Draai-/drukknop ca. 3 seconden indrukken",
        "detail": [],
        "refs": [
-        107
+        {
+         "cite": "",
+         "pages": [
+          107
+         ]
+        }
        ],
        "optional": false
       },
@@ -2968,7 +4721,12 @@
        "text": "Verwarming: draai tot het symbool knippert, indrukken, waarde draaien, indrukken",
        "detail": [],
        "refs": [
-        108
+        {
+         "cite": "",
+         "pages": [
+          108
+         ]
+        }
        ],
        "optional": false
       },
@@ -2978,7 +4736,12 @@
        "text": "Warm water: zo met het symbool Warmwater: OFF, 40°, 60° of BOOST (max. 40 min.)",
        "detail": [],
        "refs": [
-        108
+        {
+         "cite": "",
+         "pages": [
+          108
+         ]
+        }
        ],
        "optional": false
       },
@@ -2988,7 +4751,12 @@
        "text": "Uit: waarde op OFF draaien en indrukken om op te slaan",
        "detail": [],
        "refs": [
-        108
+        {
+         "cite": "",
+         "pages": [
+          108
+         ]
+        }
        ],
        "optional": false
       },
@@ -2998,7 +4766,27 @@
        "text": "De ventilator loopt continu; zonder walstroom trekt dat de woonaccu zwaar leeg",
        "detail": [],
        "refs": [
-        104
+        {
+         "cite": "",
+         "pages": [
+          104
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "f08cc4095a",
+       "tick": false,
+       "text": "Op walstroom kan hij ook elektrisch: 900 W vraagt een campingzekering van 3,9 A, 1800 W een van 7,8 A",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          110
+         ]
+        }
        ],
        "optional": false
       },
@@ -3008,7 +4796,12 @@
        "text": "Tanken, veerboot of garage: verwarming uit",
        "detail": [],
        "refs": [
-        104
+        {
+         "cite": "",
+         "pages": [
+          104
+         ]
+        }
        ],
        "optional": false
       },
@@ -3018,7 +4811,12 @@
        "text": "Foutcode op het paneel: de verwarming gaat uit; zoek de code op de **Storingenkaart**",
        "detail": [],
        "refs": [
-        111
+        {
+         "cite": "",
+         "pages": [
+          111
+         ]
+        }
        ],
        "optional": false
       },
@@ -3028,8 +4826,13 @@
        "text": "Wandschoorsteen (linkerzijwand) altijd vrij, nooit afdekken; in de winter sneeuw en ijs weg",
        "detail": [],
        "refs": [
-        111,
-        112
+        {
+         "cite": "",
+         "pages": [
+          111,
+          112
+         ]
+        }
        ],
        "optional": false
       },
@@ -3039,7 +4842,12 @@
        "text": "Boilerventiel (zitkist achter de bestuurdersstoel) gaat onder 2 °C vanzelf open; dichtzetten kan pas weer boven 6 °C",
        "detail": [],
        "refs": [
-        109
+        {
+         "cite": "",
+         "pages": [
+          109
+         ]
+        }
        ],
        "optional": false
       },
@@ -3049,7 +4857,12 @@
        "text": "Boilerwater wordt tot 65 °C warm: pas op voor brandwonden; niet drinken",
        "detail": [],
        "refs": [
-        104
+        {
+         "cite": "",
+         "pages": [
+          104
+         ]
+        }
        ],
        "optional": false
       }
@@ -3065,7 +4878,12 @@
       {
        "text": "Gaskooktoestel met twee branders; de bediening zit op het toestel zelf",
        "refs": [
-        113
+        {
+         "cite": "",
+         "pages": [
+          113
+         ]
+        }
        ]
       }
      ],
@@ -3076,8 +4894,13 @@
        "text": "Raam of dakluik open; hoofdkraan op de fles en gaskraan Kookplaat open",
        "detail": [],
        "refs": [
-        112,
-        113
+        {
+         "cite": "",
+         "pages": [
+          112,
+          113
+         ]
+        }
        ],
        "optional": false
       },
@@ -3087,7 +4910,12 @@
        "text": "Afdekking van het kooktoestel open",
        "detail": [],
        "refs": [
-        113
+        {
+         "cite": "",
+         "pages": [
+          113
+         ]
+        }
        ],
        "optional": false
       },
@@ -3097,7 +4925,12 @@
        "text": "Draairegelaar van de brander in de ontstekingsstand (grote vlam)",
        "detail": [],
        "refs": [
-        113
+        {
+         "cite": "",
+         "pages": [
+          113
+         ]
+        }
        ],
        "optional": false
       },
@@ -3107,7 +4940,12 @@
        "text": "Regelaar ingedrukt houden en op de drukknop drukken voor de vonk",
        "detail": [],
        "refs": [
-        114
+        {
+         "cite": "",
+         "pages": [
+          114
+         ]
+        }
        ],
        "optional": false
       },
@@ -3117,7 +4955,12 @@
        "text": "Brandt de vlam, nog 10 tot 15 seconden ingedrukt houden, loslaten en instellen",
        "detail": [],
        "refs": [
-        114
+        {
+         "cite": "",
+         "pages": [
+          114
+         ]
+        }
        ],
        "optional": false
       },
@@ -3127,7 +4970,12 @@
        "text": "Uit: regelaar op 0, dan gaskraan Kookplaat en kraan op de fles dicht",
        "detail": [],
        "refs": [
-        114
+        {
+         "cite": "",
+         "pages": [
+          114
+         ]
+        }
        ],
        "optional": false
       },
@@ -3137,7 +4985,12 @@
        "text": "Niet zonder toezicht, ook niet even; geen doeken of gordijnen in de buurt",
        "detail": [],
        "refs": [
-        112
+        {
+         "cite": "",
+         "pages": [
+          112
+         ]
+        }
        ],
        "optional": false
       },
@@ -3147,7 +5000,12 @@
        "text": "Afdekking open laten zolang de branders warm zijn; niet sluiten tijdens het koken",
        "detail": [],
        "refs": [
-        113
+        {
+         "cite": "",
+         "pages": [
+          113
+         ]
+        }
        ],
        "optional": false
       },
@@ -3157,7 +5015,12 @@
        "text": "Koken tijdens het rijden is verboden",
        "detail": [],
        "refs": [
-        81
+        {
+         "cite": "",
+         "pages": [
+          81
+         ]
+        }
        ],
        "optional": false
       }
@@ -3173,7 +5036,12 @@
       {
        "text": "Thetford T2000 compressorkoelkast, werkt alleen op 12 volt",
        "refs": [
-        116
+        {
+         "cite": "",
+         "pages": [
+          116
+         ]
+        }
        ]
       }
      ],
@@ -3184,7 +5052,12 @@
        "text": "Toets Aan/Uit enkele seconden ingedrukt houden; blauw lampje = koelkast werkt",
        "detail": [],
        "refs": [
-        117
+        {
+         "cite": "",
+         "pages": [
+          117
+         ]
+        }
        ],
        "optional": false
       },
@@ -3194,7 +5067,12 @@
        "text": "Koelniveau kiezen: het niveau van koelkast of vriesvak indrukken",
        "detail": [],
        "refs": [
-        117
+        {
+         "cite": "",
+         "pages": [
+          117
+         ]
+        }
        ],
        "optional": false
       },
@@ -3204,7 +5082,12 @@
        "text": "Nachtmodus (stiller): toets voor nachtwerking; blauw lampje brandt",
        "detail": [],
        "refs": [
-        117
+        {
+         "cite": "",
+         "pages": [
+          117
+         ]
+        }
        ],
        "optional": false
       },
@@ -3214,7 +5097,12 @@
        "text": "Uit: toets Aan/Uit enkele seconden ingedrukt houden; blauw lampje gaat uit",
        "detail": [],
        "refs": [
-        117
+        {
+         "cite": "",
+         "pages": [
+          117
+         ]
+        }
        ],
        "optional": false
       },
@@ -3224,7 +5112,12 @@
        "text": "Stroom: onderweg van de dynamo, stilstaand van de woonaccu of de walstroom",
        "detail": [],
        "refs": [
-        116
+        {
+         "cite": "",
+         "pages": [
+          116
+         ]
+        }
        ],
        "optional": false
       },
@@ -3234,7 +5127,12 @@
        "text": "Zonder walstroom niet lang aan laten: de woonaccu loopt leeg",
        "detail": [],
        "refs": [
-        116
+        {
+         "cite": "",
+         "pages": [
+          116
+         ]
+        }
        ],
        "optional": false
       },
@@ -3244,8 +5142,13 @@
        "text": "Ventilatieopeningen vrij; condensbak onder het vriesvak regelmatig legen",
        "detail": [],
        "refs": [
-        116,
-        117
+        {
+         "cite": "",
+         "pages": [
+          116,
+          117
+         ]
+        }
        ],
        "optional": false
       },
@@ -3255,7 +5158,12 @@
        "text": "Onderweg en in gebruik: deur dicht en vast. Uit: sluiting omhoog = deur op een kier",
        "detail": [],
        "refs": [
-        118
+        {
+         "cite": "",
+         "pages": [
+          118
+         ]
+        }
        ],
        "optional": false
       },
@@ -3265,7 +5173,12 @@
        "text": "Sluiting weer omlaag om de deur helemaal te sluiten",
        "detail": [],
        "refs": [
-        118
+        {
+         "cite": "",
+         "pages": [
+          118
+         ]
+        }
        ],
        "optional": false
       }
@@ -3281,7 +5194,12 @@
       {
        "text": "Zwenkbaar toilet met cassette; het spoelt met het water van de camper",
        "refs": [
-        129
+        {
+         "cite": "",
+         "pages": [
+          129
+         ]
+        }
        ]
       }
      ],
@@ -3292,7 +5210,12 @@
        "text": "Voor het spoelen de schuif open: schuifhendel tegen de klok in",
        "detail": [],
        "refs": [
-        129
+        {
+         "cite": "",
+         "pages": [
+          129
+         ]
+        }
        ],
        "optional": false
       },
@@ -3302,7 +5225,12 @@
        "text": "Spoelen met de blauwe knop; daarna de schuif dicht (hendel met de klok mee)",
        "detail": [],
        "refs": [
-        129
+        {
+         "cite": "",
+         "pages": [
+          129
+         ]
+        }
        ],
        "optional": false
       },
@@ -3312,7 +5240,12 @@
        "text": "Cassette leegmaken: eerst de schuif dicht, anders gaat de cassette er niet uit",
        "detail": [],
        "refs": [
-        129
+        {
+         "cite": "",
+         "pages": [
+          129
+         ]
+        }
        ],
        "optional": false
       },
@@ -3322,7 +5255,12 @@
        "text": "Luik buiten: sleutel kwartslag met de klok mee, beide druksloten tegelijk in",
        "detail": [],
        "refs": [
-        130
+        {
+         "cite": "",
+         "pages": [
+          130
+         ]
+        }
        ],
        "optional": false
       },
@@ -3334,7 +5272,12 @@
         "Houd bij het leeggieten de beluchtingsknop ingedrukt: dan loopt hij helemaal leeg (p. 130)."
        ],
        "refs": [
-        130
+        {
+         "cite": "",
+         "pages": [
+          130
+         ]
+        }
        ],
        "optional": false
       },
@@ -3344,7 +5287,12 @@
        "text": "Gebruik een chemisch toiletmiddel dat voor het toilet geschikt is",
        "detail": [],
        "refs": [
-        128
+        {
+         "cite": "",
+         "pages": [
+          128
+         ]
+        }
        ],
        "optional": false
       },
@@ -3354,8 +5302,13 @@
        "text": "Alleen legen op een sanitairstation; niveau van groen naar rood = legen",
        "detail": [],
        "refs": [
-        128,
-        129
+        {
+         "cite": "",
+         "pages": [
+          128,
+          129
+         ]
+        }
        ],
        "optional": false
       },
@@ -3365,7 +5318,12 @@
        "text": "Maximaal 120 kg; niet op het deksel zitten, het kan breken",
        "detail": [],
        "refs": [
-        128
+        {
+         "cite": "",
+         "pages": [
+          128
+         ]
+        }
        ],
        "optional": false
       },
@@ -3375,7 +5333,12 @@
        "text": "De ventilatie van de toiletruimte gaat aan met de lichtschakelaar",
        "detail": [],
        "refs": [
-        127
+        {
+         "cite": "",
+         "pages": [
+          127
+         ]
+        }
        ],
        "optional": false
       },
@@ -3385,8 +5348,13 @@
        "text": "Vorst en de camper niet verwarmd: cassette leegmaken; geen antivries in het toilet",
        "detail": [],
        "refs": [
-        128,
-        130
+        {
+         "cite": "",
+         "pages": [
+          128,
+          130
+         ]
+        }
        ],
        "optional": false
       }
@@ -3406,8 +5374,13 @@
        "text": "Raam of deur open, contact uit, beide gordelsloten open",
        "detail": [],
        "refs": [
-        75,
-        76
+        {
+         "cite": "",
+         "pages": [
+          75,
+          76
+         ]
+        }
        ],
        "optional": false
       },
@@ -3417,8 +5390,13 @@
        "text": "Drukknop minstens 2 seconden in; na 5 seconden vergrendelt het dak weer",
        "detail": [],
        "refs": [
-        75,
-        76
+        {
+         "cite": "",
+         "pages": [
+          75,
+          76
+         ]
+        }
        ],
        "optional": false
       },
@@ -3428,7 +5406,12 @@
        "text": "Bij beide beugelgrepen gelijk duwen tot het dak vanzelf omhoog zwenkt",
        "detail": [],
        "refs": [
-        76
+        {
+         "cite": "",
+         "pages": [
+          76
+         ]
+        }
        ],
        "optional": false
       },
@@ -3438,8 +5421,13 @@
        "text": "Sluiten: raam open, ritsen en klittenband dicht, lamp in transportpositie",
        "detail": [],
        "refs": [
-        75,
-        79
+        {
+         "cite": "",
+         "pages": [
+          75,
+          79
+         ]
+        }
        ],
        "optional": false
       },
@@ -3449,7 +5437,12 @@
        "text": "Dak met de riem langzaam tweederde omlaag, zijkanten gelijk, vouwbalg naar binnen",
        "detail": [],
        "refs": [
-        79
+        {
+         "cite": "",
+         "pages": [
+          79
+         ]
+        }
        ],
        "optional": false
       },
@@ -3459,7 +5452,12 @@
        "text": "Tentdoek naar binnen, dak met beide beugelgrepen omlaag tot de sluitingen klikken",
        "detail": [],
        "refs": [
-        79
+        {
+         "cite": "",
+         "pages": [
+          79
+         ]
+        }
        ],
        "optional": false
       },
@@ -3469,7 +5467,12 @@
        "text": "Doek oprollen, beide gordelsloten sluiten en aantrekken",
        "detail": [],
        "refs": [
-        79
+        {
+         "cite": "",
+         "pages": [
+          79
+         ]
+        }
        ],
        "optional": false
       },
@@ -3479,7 +5482,12 @@
        "text": "Alleen sluiten met droog tentdoek; elke dag minstens één keer sluiten",
        "detail": [],
        "refs": [
-        75
+        {
+         "cite": "",
+         "pages": [
+          75
+         ]
+        }
        ],
        "optional": false
       },
@@ -3489,8 +5497,13 @@
        "text": "Niet in het dak bij onweer; kinderen onder 6 niet alleen; hoogstens 200 kg",
        "detail": [],
        "refs": [
-        75,
-        77
+        {
+         "cite": "",
+         "pages": [
+          75,
+          77
+         ]
+        }
        ],
        "optional": false
       }
@@ -3510,7 +5523,12 @@
        "text": "Elektrische opstap met één trede; wipschakelaar rechtsonder bij de schuifdeur",
        "detail": [],
        "refs": [
-        35
+        {
+         "cite": "",
+         "pages": [
+          35
+         ]
+        }
        ],
        "optional": false
       },
@@ -3520,8 +5538,13 @@
        "text": "Pas betreden als hij helemaal uitgeklapt is",
        "detail": [],
        "refs": [
-        35,
-        49
+        {
+         "cite": "",
+         "pages": [
+          35,
+          49
+         ]
+        }
        ],
        "optional": false
       },
@@ -3531,7 +5554,12 @@
        "text": "Nooit mensen of lasten met de opstap optillen of neerlaten",
        "detail": [],
        "refs": [
-        35
+        {
+         "cite": "",
+         "pages": [
+          35
+         ]
+        }
        ],
        "optional": false
       },
@@ -3541,8 +5569,13 @@
        "text": "Voor het rijden en na korte stops: is hij helemaal ingeklapt?",
        "detail": [],
        "refs": [
-        35,
-        41
+        {
+         "cite": "",
+         "pages": [
+          35,
+          41
+         ]
+        }
        ],
        "optional": false
       },
@@ -3552,7 +5585,12 @@
        "text": "Niet ingeklapt en vergrendeld bij contact aan: waarschuwingstoon",
        "detail": [],
        "refs": [
-        35
+        {
+         "cite": "",
+         "pages": [
+          35
+         ]
+        }
        ],
        "optional": false
       },
@@ -3562,7 +5600,12 @@
        "text": "Koude start in de winter: de waarschuwing kan tot 15 seconden duren",
        "detail": [],
        "refs": [
-        41
+        {
+         "cite": "",
+         "pages": [
+          41
+         ]
+        }
        ],
        "optional": false
       }
@@ -3582,7 +5625,12 @@
        "text": "Bij vorstgevaar verwarming minstens op 15 °C; ramen 's nachts afdekken",
        "detail": [],
        "refs": [
-        138
+        {
+         "cite": "",
+         "pages": [
+          138
+         ]
+        }
        ],
        "optional": false
       },
@@ -3592,7 +5640,12 @@
        "text": "'s Ochtends kussens weg, kasten luchten, condens wegvegen",
        "detail": [],
        "refs": [
-        138
+        {
+         "cite": "",
+         "pages": [
+          138
+         ]
+        }
        ],
        "optional": false
       },
@@ -3602,7 +5655,12 @@
        "text": "Alleen propaan: butaan geeft onder 0 °C geen gasdruk meer",
        "detail": [],
        "refs": [
-        82
+        {
+         "cite": "",
+         "pages": [
+          82
+         ]
+        }
        ],
        "optional": false
       },
@@ -3612,7 +5670,12 @@
        "text": "Onder 5 °C de regelaarverwarming (Eis-Ex) van de gasregelaar aan",
        "detail": [],
        "refs": [
-        83
+        {
+         "cite": "",
+         "pages": [
+          83
+         ]
+        }
        ],
        "optional": true
       },
@@ -3622,8 +5685,13 @@
        "text": "Wandschoorsteen en gasafvoer vrij van sneeuw en ijs",
        "detail": [],
        "refs": [
-        111,
-        82
+        {
+         "cite": "",
+         "pages": [
+          111,
+          82
+         ]
+        }
        ],
        "optional": false
       },
@@ -3633,7 +5701,12 @@
        "text": "Boilerventiel gaat onder 2 °C vanzelf open; dichtzetten kan pas weer boven 6 °C",
        "detail": [],
        "refs": [
-        109
+        {
+         "cite": "",
+         "pages": [
+          109
+         ]
+        }
        ],
        "optional": false
       },
@@ -3643,7 +5716,12 @@
        "text": "Afvalwatertank: antivries erbij, bijvoorbeeld keukenzout",
        "detail": [],
        "refs": [
-        126
+        {
+         "cite": "",
+         "pages": [
+          126
+         ]
+        }
        ],
        "optional": false
       },
@@ -3653,7 +5731,12 @@
        "text": "Voor het wegrijden: dak vrij van sneeuw en ijs",
        "detail": [],
        "refs": [
-        39
+        {
+         "cite": "",
+         "pages": [
+          39
+         ]
+        }
        ],
        "optional": false
       },
@@ -3663,7 +5746,1037 @@
        "text": "Camper niet verwarmd bij vorst: water, boiler en toilet leeg, zie **Stalling en winter**",
        "detail": [],
        "refs": [
-        125
+        {
+         "cite": "",
+         "pages": [
+          125
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fiat",
+   "kind": "reference",
+   "title": "Fiat Ducato (ouder model)",
+   "lead": "Dit staat in de handleiding van 2015 van een oudere Ducato. De knoppen, lampjes en plekken in jullie camper kunnen anders zijn. Het Fiat-boekje in de camper gaat altijd voor.",
+   "next": null,
+   "sections": [
+    {
+     "id": "54fec6ee1b",
+     "title": "Bandenreparatiekit (Fix&Go)",
+     "number": 1,
+     "info": false,
+     "wide": false,
+     "notes": [
+      {
+       "text": "Voor een lekke band, zonder reservewiel. De kit zit voorin in de cabine",
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          213
+         ]
+        }
+       ]
+      }
+     ],
+     "items": [
+      {
+       "id": "fa0d11b121",
+       "tick": true,
+       "text": "Handrem aan, ventieldop eraf, slangetje van het busje op het ventiel schroeven",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          214
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "0c11a7846c",
+       "tick": true,
+       "text": "Stekker in het 12 V-stopcontact, motor aan",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          214
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "216906994a",
+       "tick": true,
+       "text": "Schakelaar linksom naar de reparatiestand, compressor aan",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          214
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "d160aeff85",
+       "tick": true,
+       "text": "Oppompen tot de juiste spanning en dan meteen wegrijden",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          214
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "dc1bf2478f",
+       "tick": true,
+       "text": "Na ongeveer 10 minuten rijden stoppen, handrem aan, en de spanning meten",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          215
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "0931a109f9",
+       "tick": true,
+       "text": "Is het minstens 3 bar: de juiste spanning herstellen en voorzichtig verder",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          215
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "5b55bf058e",
+       "tick": true,
+       "text": "Sticker met 80 km/h op het dashboard; niet harder rijden dan 80",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          216
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "a40d9a3b53",
+       "tick": false,
+       "text": "Na 10 minuten pompen nog geen 3 bar: slang los, de camper 10 meter laten rijden en opnieuw pompen",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          214
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "792090a2e1",
+       "tick": false,
+       "text": "Lukt dat niet, dan niet verder rijden: de band is te erg beschadigd",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          214
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "f65c90037d",
+       "tick": false,
+       "text": "De kit is tijdelijk: rij voorzichtig naar de dichtstbijzijnde garage",
+       "detail": [
+        "Een aantal kilometers noemt de handleiding niet (fiat p. 215)."
+       ],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          215
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "e40f164ce0",
+       "tick": false,
+       "text": "Niet gebruiken bij een beschadigde zijkant van de band",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          216
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "189761930e",
+       "tick": false,
+       "text": "De compressor niet langer dan 20 minuten achter elkaar laten draaien",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          216
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "b5ae9bc910",
+       "tick": false,
+       "text": "Geef de folder uit de kit aan de garage die de band repareert",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          216
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "5b10434569",
+     "title": "Bandenspanning",
+     "number": 2,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "9a19dbae81",
+       "tick": false,
+       "text": "Het gele lampje betekent: een band is te zacht of loopt langzaam leeg",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          152
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "c9f1214aa6",
+       "tick": false,
+       "text": "Stoppen, elke band meten en oppompen tot de koude spanning",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          89
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "d25c00ecd6",
+       "tick": false,
+       "text": "Het lampje gaat vanzelf uit; soms na 20 minuten rijden boven 20 km/h",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          89
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "72e5bfd874",
+       "tick": false,
+       "text": "Koud is: na minstens drie uur stilstaan",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          88
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "f5fa3abd75",
+       "tick": false,
+       "text": "Het systeem komt niet in de plaats van zelf meten met een bandenspanningsmeter",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          88
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "7758dbb876",
+       "tick": false,
+       "text": "Knippert het lampje eerst en blijft het dan branden, dan is er een storing: naar de garage",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          89,
+          152
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "132f66e7ba",
+     "title": "Roetfilter (DPF)",
+     "number": 3,
+     "info": false,
+     "wide": false,
+     "notes": [
+      {
+       "text": "Het filter brandt zichzelf af en toe schoon. Dat heet regeneratie.",
+       "refs": []
+      }
+     ],
+     "items": [
+      {
+       "id": "0ad433571c",
+       "tick": false,
+       "text": "Geel lampje blijft branden: het filter wordt schoongebrand",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          149
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "b6883821b0",
+       "tick": false,
+       "text": "Dat is geen storing: een garage is niet nodig",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          149
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "abf9c23b04",
+       "tick": false,
+       "text": "Gewoon doorrijden tot het lampje uit is; dat duurt gemiddeld 15 minuten",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          149
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "b85db133c7",
+       "tick": false,
+       "text": "Het best gaat het bij steeds ongeveer 60 km/h en een hoog toerental",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          149
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "048bc54d04",
+       "tick": false,
+       "text": "Wacht met de motor afzetten tot het lampje uit is",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          153
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "cae0ed44f4",
+       "tick": false,
+       "text": "Het filter laten schoonbranden terwijl de camper stilstaat, wordt sterk afgeraden",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          153
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "4a4119bba5",
+       "tick": false,
+       "text": "Tijdens het schoonbranden is een hoger toerental, meer rook en een hete uitlaat normaal",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          116
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "1036a1c836",
+       "tick": false,
+       "text": "De uitlaat wordt heet: niet parkeren op gras of droge bladeren",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          116
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "bd17cf6d1a",
+     "title": "AdBlue (ureum)",
+     "number": 4,
+     "info": false,
+     "wide": false,
+     "notes": [
+      {
+       "text": "Een vloeistof voor de uitlaat. Zonder AdBlue start de motor straks niet meer.",
+       "refs": []
+      }
+     ],
+     "items": [
+      {
+       "id": "90649d0d91",
+       "tick": false,
+       "text": "Eerste waarschuwing bij nog ongeveer 1.200 km; het lampje blijft tot er minstens 3 liter bij is",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          161
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "5ead99331b",
+       "tick": false,
+       "text": "Daarna volgen waarschuwingen bij 400, 320 en 240 km",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          161
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "d067ac0d9a",
+       "tick": false,
+       "text": "Bij nog 200 km een bericht dat blijft staan, met een geluidssignaal",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          161
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "43fceb156b",
+       "tick": false,
+       "text": "Tank helemaal leeg: de snelheid is beperkt tot 50 km/h en na afzetten start de motor niet meer",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          161
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "13cb7ae754",
+       "tick": false,
+       "text": "Weer starten kan pas met minstens 3 liter erbij",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          161
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "c283e8b60d",
+       "tick": false,
+       "text": "Gebruik alleen AdBlue volgens de norm DIN 70 070 en ISO 22241-1",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          113
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "9684aaf09d",
+       "tick": false,
+       "text": "Geen additieven en geen kraanwater erbij",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          113
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "0a68f48a73",
+       "tick": false,
+       "text": "Niet te vol: AdBlue bevriest bij ongeveer -11 °C en kan de tank beschadigen",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          113
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "9713dce635",
+       "tick": false,
+       "text": "Een klikgeluid onder de camper na het stoppen is normaal",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          107
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "172fa99596",
+       "tick": false,
+       "text": "AdBlue per ongeluk in de dieseltank: de motor niet starten",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          113
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "6bf1146515",
+       "tick": true,
+       "text": "Camper vlak neerzetten, motor uit",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          111
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "e7da40fc36",
+       "tick": true,
+       "text": "Brandstofluik open, dop van de AdBlue-opening losdraaien",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          111
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "add9aae1de",
+       "tick": true,
+       "text": "Bijvullen met de pomp of een fles; klikt de pomp, dan is de tank vol",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          111
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "a10f859386",
+       "tick": true,
+       "text": "Dop terugdraaien tot hij niet verder kan",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          111
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "9d87439abb",
+       "tick": true,
+       "text": "Contact aan en weer uit, en wachten op het signaal op het paneel",
+       "detail": [
+        "Het lampje kan nog enkele seconden tot een halve minuut blijven branden (fiat p. 111)."
+       ],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          111
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "59365d9fa3",
+       "tick": true,
+       "text": "Was de tank helemaal leeg: twee minuten wachten voor je start",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          111
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "3dc4726a6d",
+     "title": "Starten met een hulpaccu",
+     "number": 5,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "fabed7b08c",
+       "tick": false,
+       "text": "Alleen als de accu leeg is; de hulpaccu even groot of iets groter",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          206
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "57dca07fa7",
+       "tick": false,
+       "text": "Plus van de ene accu met plus van de andere, met een startkabel",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          206
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "c504ecd2bc",
+       "tick": false,
+       "text": "Tweede kabel van min van de hulpaccu naar het massapunt, niet naar de min van de lege accu",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          206
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "7039f31188",
+       "tick": false,
+       "text": "Als de motor loopt, de kabels in omgekeerde volgorde verwijderen",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          206
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "887ffeee70",
+       "tick": false,
+       "text": "Nooit starten door duwen, slepen of van een helling af rijden",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          206
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "18a5137f22",
+       "tick": false,
+       "text": "Wil de motor na een paar pogingen niet, blijf dan niet proberen",
+       "detail": [
+        "Waar plus en massapunt zitten, staat in het Fiat-boekje van de camper."
+       ],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          206
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "89e618548c",
+     "title": "Slepen",
+     "number": 6,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "6bfc175847",
+       "tick": false,
+       "text": "Het sleepoog voor zit in de gereedschapstas onder de passagiersstoel",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          239
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "f2055a5620",
+       "tick": false,
+       "text": "Zonder gereedschapstas ligt het bij het boekje in het opbergvak voor de papieren",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          239
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "8c40784c3a",
+       "tick": false,
+       "text": "Eerst een klepje en een dop open, dan het oog stevig op de draadpen schroeven",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          239
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "a5bdff6d31",
+       "tick": false,
+       "text": "Voor het slepen de stuurvergrendeling uit",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          239
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "5a87a85a50",
+       "tick": false,
+       "text": "Remmen en sturen gaan zwaarder, want de bekrachtiging werkt dan niet",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          239
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "4fdb650460",
+       "tick": false,
+       "text": "Geen soepele kabel of touw gebruiken, en niet schokken",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          239
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "9f06c36429",
+       "tick": false,
+       "text": "De motor niet starten tijdens het slepen",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          240
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "d6590018fc",
+       "tick": false,
+       "text": "Slepen alleen over de weg, niet om de camper uit een sloot te trekken",
+       "detail": [
+        "Deze camper heeft een automaat: vraag de pechhulp hoe hij gesleept mag worden."
+       ],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          240
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "d600224f1d",
+     "title": "Lampjes die om actie vragen",
+     "number": 7,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "a7ee9b89ea",
+       "tick": false,
+       "text": "Rood remvloeistof: zet de motor meteen af en bel de garage",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          135
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "61ab9523a4",
+       "tick": false,
+       "text": "Rood te warme motor: stoppen, en pas als hij koud is de dop van het koelvloeistofvat open",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          138
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "321d0e548c",
+       "tick": false,
+       "text": "Rood laadstroom accu: blijft het lampje branden, bel de garage",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          138
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "49c1b90606",
+       "tick": false,
+       "text": "Geel water in het dieselfilter: kort na het tanken motor meteen uit en de garage bellen",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          162
+         ]
+        }
        ],
        "optional": false
       }
@@ -3694,8 +6807,13 @@
         "Ook bij veel gasverbruik. Geen schakelaars. Laat het nakijken door een geautoriseerde werkplaats (p. 158)."
        ],
        "refs": [
-        19,
-        158
+        {
+         "cite": "",
+         "pages": [
+          19,
+          158
+         ]
+        }
        ],
        "optional": false
       },
@@ -3705,7 +6823,12 @@
        "text": "Brand: iedereen naar buiten, stroom uit en van het net, gaskraan op de fles dicht, alarm slaan",
        "detail": [],
        "refs": [
-        15
+        {
+         "cite": "",
+         "pages": [
+          15
+         ]
+        }
        ],
        "optional": false
       },
@@ -3715,8 +6838,13 @@
        "text": "Remmen: een gebrek meteen laten verhelpen door een geautoriseerde werkplaats",
        "detail": [],
        "refs": [
-        155,
-        42
+        {
+         "cite": "",
+         "pages": [
+          155,
+          42
+         ]
+        }
        ],
        "optional": false
       },
@@ -3726,8 +6854,13 @@
        "text": "Defecte zekering: pas vervangen als je weet waardoor; nooit overbruggen of repareren",
        "detail": [],
        "refs": [
-        20,
-        99
+        {
+         "cite": "",
+         "pages": [
+          20,
+          99
+         ]
+        }
        ],
        "optional": false
       },
@@ -3737,8 +6870,13 @@
        "text": "Gasinstallatie en elektrische installatie: alleen een vakman of geautoriseerde werkplaats",
        "detail": [],
        "refs": [
-        18,
-        20
+        {
+         "cite": "",
+         "pages": [
+          18,
+          20
+         ]
+        }
        ],
        "optional": false
       }
@@ -3827,7 +6965,12 @@
         "Beveiligingsautomaat is uitgeslagen of uitgeschakeld: terugzetten (p. 157)"
        ],
        "refs": [
-        94
+        {
+         "cite": "",
+         "pages": [
+          94
+         ]
+        }
        ],
        "optional": false
       },
@@ -3870,7 +7013,12 @@
         "Scheidingsrelais in het elektroblok defect: naar de dealer (p. 156)"
        ],
        "refs": [
-        94
+        {
+         "cite": "",
+         "pages": [
+          94
+         ]
+        }
        ],
        "optional": false
       },
@@ -4016,7 +7164,12 @@
       {
        "text": "Alleen geautoriseerde vaklieden repareren de verwarming",
        "refs": [
-        159
+        {
+         "cite": "",
+         "pages": [
+          159
+         ]
+        }
        ]
       }
      ],
@@ -4082,10 +7235,16 @@
         "#43 spanning te hoog, boven 16,4 V: accuspanning en lader laten nakijken (p. 160)",
         "#45 geen 230 V: externe aansluiting controleren, beveiligingsautomaat inschakelen (p. 160)",
         "#45 blijft komen: oververhittingsbeveiliging. Laten afkoelen; de resetknop zit achter een afdekking, laat de dealer dat doen (p. 160)",
-        "#21, #29, #41, #255: naar de dealer (p. 160)"
+        "#21, #29, #41, #255: naar de dealer (p. 160)",
+        "De codes over gas (#18, #112, #121, #202, #211) gelden voor de gasverwarming; deze camper heeft de dieselverwarming. Een code die hier niet staat: zie het boekje van Truma."
        ],
        "refs": [
-        111
+        {
+         "cite": "",
+         "pages": [
+          111
+         ]
+        }
        ],
        "optional": false
       }
@@ -4101,7 +7260,12 @@
       {
        "text": "De compressorkoelkast Thetford T2000",
        "refs": [
-        116
+        {
+         "cite": "",
+         "pages": [
+          116
+         ]
+        }
        ]
       }
      ],
@@ -4283,8 +7447,13 @@
        "text": "Dichtheidsgarantie: 6 jaar of tot 60.000 km, wat het eerst komt",
        "detail": [],
        "refs": [
-        11,
-        12
+        {
+         "cite": "",
+         "pages": [
+          11,
+          12
+         ]
+        }
        ],
        "optional": false
       },
@@ -4296,7 +7465,12 @@
         "Startdatum bij ons: {=warranty_start:10}"
        ],
        "refs": [
-        12
+        {
+         "cite": "",
+         "pages": [
+          12
+         ]
+        }
        ],
        "optional": false
       },
@@ -4308,7 +7482,12 @@
         "Laatste keer: {=last_leak_inspection:10}"
        ],
        "refs": [
-        12
+        {
+         "cite": "",
+         "pages": [
+          12
+         ]
+        }
        ],
        "optional": false
       },
@@ -4318,7 +7497,12 @@
        "text": "Moment: jaarlijks tussen de 9e en 15e maand na de start van de garantie",
        "detail": [],
        "refs": [
-        12
+        {
+         "cite": "",
+         "pages": [
+          12
+         ]
+        }
        ],
        "optional": false
       },
@@ -4330,7 +7514,12 @@
         "Vraag de dealer bij de aflevering welke data dat voor jullie worden."
        ],
        "refs": [
-        14
+        {
+         "cite": "",
+         "pages": [
+          14
+         ]
+        }
        ],
        "optional": false
       },
@@ -4340,8 +7529,13 @@
        "text": "Zonder de jaarlijkse inspecties vervalt de garantie; bewijs: inspectieboekje",
        "detail": [],
        "refs": [
-        12,
-        13
+        {
+         "cite": "",
+         "pages": [
+          12,
+          13
+         ]
+        }
        ],
        "optional": false
       },
@@ -4353,7 +7547,12 @@
         "Garantiecertificaat bijvoegen; de datum van ontvangst bij de dealer telt (p. 12)."
        ],
        "refs": [
-        12
+        {
+         "cite": "",
+         "pages": [
+          12
+         ]
+        }
        ],
        "optional": false
       },
@@ -4363,7 +7562,12 @@
        "text": "Buitenschade die bij een beurt wordt gevonden: meteen laten herstellen",
        "detail": [],
        "refs": [
-        12
+        {
+         "cite": "",
+         "pages": [
+          12
+         ]
+        }
        ],
        "optional": false
       },
@@ -4375,7 +7579,12 @@
         "Laat fietsenrek, trekhaak en andere aanbouw daarom door de Bürstner-dealer monteren."
        ],
        "refs": [
-        12
+        {
+         "cite": "",
+         "pages": [
+          12
+         ]
+        }
        ],
        "optional": false
       },
@@ -4385,8 +7594,13 @@
        "text": "Ook uitgesloten: condens door slecht ventileren, verkeerde schoonmaakmiddelen",
        "detail": [],
        "refs": [
-        12,
-        13
+        {
+         "cite": "",
+         "pages": [
+          12,
+          13
+         ]
+        }
        ],
        "optional": false
       }
@@ -4406,7 +7620,12 @@
        "text": "Woonaccu volledig opladen, zelf",
        "detail": [],
        "refs": [
-        87
+        {
+         "cite": "",
+         "pages": [
+          87
+         ]
+        }
        ],
        "optional": false
       },
@@ -4418,7 +7637,12 @@
         "Voor het volgende gebruik eerst grondig reinigen (p. 21)."
        ],
        "refs": [
-        121
+        {
+         "cite": "",
+         "pages": [
+          121
+         ]
+        }
        ],
        "optional": false
       },
@@ -4428,7 +7652,12 @@
        "text": "Afvalwatertank reinigen, zelf",
        "detail": [],
        "refs": [
-        137
+        {
+         "cite": "",
+         "pages": [
+          137
+         ]
+        }
        ],
        "optional": false
       }
@@ -4450,7 +7679,12 @@
         "Banden ook om de 14 dagen nakijken op slijtage, profiel en schade (p. 149)."
        ],
        "refs": [
-        152
+        {
+         "cite": "",
+         "pages": [
+          152
+         ]
+        }
        ],
        "optional": false
       }
@@ -4470,7 +7704,12 @@
        "text": "Stilstand: interieur, bergruimtes en stalling elke 3 weken luchten, zelf",
        "detail": [],
        "refs": [
-        139
+        {
+         "cite": "",
+         "pages": [
+          139
+         ]
+        }
        ],
        "optional": false
       },
@@ -4482,7 +7721,12 @@
         "Zo krijgen banden en wiellagers geen drukplekken (p. 139)."
        ],
        "refs": [
-        150
+        {
+         "cite": "",
+         "pages": [
+          150
+         ]
+        }
        ],
        "optional": false
       },
@@ -4494,7 +7738,12 @@
         "Staat de camper 4 weken of langer stil: accu loskoppelen of regelmatig bijladen (p. 87)."
        ],
        "refs": [
-        87
+        {
+         "cite": "",
+         "pages": [
+          87
+         ]
+        }
        ],
        "optional": false
       }
@@ -4514,7 +7763,12 @@
        "text": "Verwarming minstens elke 3 maanden enkele minuten op volle kracht zetten, zelf",
        "detail": [],
        "refs": [
-        104
+        {
+         "cite": "",
+         "pages": [
+          104
+         ]
+        }
        ],
        "optional": false
       }
@@ -4536,7 +7790,12 @@
         "Testknop in; hij moet uitslaan (p. 101)."
        ],
        "refs": [
-        101
+        {
+         "cite": "",
+         "pages": [
+          101
+         ]
+        }
        ],
        "optional": false
       }
@@ -4556,7 +7815,12 @@
        "text": "Slaapdak: doek en vouwbalg luchten tegen een muffe geur, zelf",
        "detail": [],
        "refs": [
-        144
+        {
+         "cite": "",
+         "pages": [
+          144
+         ]
+        }
        ],
        "optional": false
       }
@@ -4572,7 +7836,12 @@
       {
        "text": "Beurten van het basisvoertuig en de inbouwapparaten staan in hun eigen boekjes",
        "refs": [
-        144
+        {
+         "cite": "",
+         "pages": [
+          144
+         ]
+        }
        ]
       }
      ],
@@ -4583,7 +7852,12 @@
        "text": "Vochtdichtheidsinspectie bij de dealer: zie Garantie hierboven",
        "detail": [],
        "refs": [
-        12
+        {
+         "cite": "",
+         "pages": [
+          12
+         ]
+        }
        ],
        "optional": false
       },
@@ -4593,7 +7867,12 @@
        "text": "Elektrische installatie bij veel gebruik: jaarlijkse controle aanbevolen, door een vakman",
        "detail": [],
        "refs": [
-        97
+        {
+         "cite": "",
+         "pages": [
+          97
+         ]
+        }
        ],
        "optional": false
       }
@@ -4616,7 +7895,12 @@
         "Laatste gaskeuring: {=last_gas_inspection:10}"
        ],
        "refs": [
-        143
+        {
+         "cite": "",
+         "pages": [
+          143
+         ]
+        }
        ],
        "optional": false
       },
@@ -4628,7 +7912,12 @@
         "Laatste keer: {=last_electrics_inspection:10}"
        ],
        "refs": [
-        97
+        {
+         "cite": "",
+         "pages": [
+          97
+         ]
+        }
        ],
        "optional": false
       },
@@ -4638,7 +7927,12 @@
        "text": "Gasdrukregelaar en gasslangen vervangen volgens de nationale termijn, hoogstens 10 jaar",
        "detail": [],
        "refs": [
-        19
+        {
+         "cite": "",
+         "pages": [
+          19
+         ]
+        }
        ],
        "optional": false
       },
@@ -4650,8 +7944,13 @@
         "Eerste twee cijfers: week, laatste twee: jaar. Onze banden: {=tyre_dot_code:10}"
        ],
        "refs": [
-        18,
-        149
+        {
+         "cite": "",
+         "pages": [
+          18,
+          149
+         ]
+        }
        ],
        "optional": false
       }
@@ -4673,7 +7972,12 @@
         "In Nederland staat de vervaldatum op het keuringsrapport en bij de RDW."
        ],
        "refs": [
-        143
+        {
+         "cite": "",
+         "pages": [
+          143
+         ]
+        }
        ],
        "optional": false
       },
@@ -4686,7 +7990,12 @@
         "Aandraaimoment 170 Nm (p. 151)."
        ],
        "refs": [
-        150
+        {
+         "cite": "",
+         "pages": [
+          150
+         ]
+        }
        ],
        "optional": false
       },
@@ -4696,7 +8005,12 @@
        "text": "Fietsenrek: bevestiging na de eerste 10 km en bij elke rustpauze nakijken",
        "detail": [],
        "refs": [
-        34
+        {
+         "cite": "",
+         "pages": [
+          34
+         ]
+        }
        ],
        "optional": true
       },
@@ -4706,7 +8020,12 @@
        "text": "Na lange stilstand (ca. 10 maanden): remmen en gasinstallatie door een erkend bedrijf",
        "detail": [],
        "refs": [
-        17
+        {
+         "cite": "",
+         "pages": [
+          17
+         ]
+        }
        ],
        "optional": false
       },
@@ -4716,8 +8035,13 @@
        "text": "Meer dan een week stilgestaan: waterinstallatie ontsmetten vóór gebruik, zelf",
        "detail": [],
        "refs": [
-        21,
-        137
+        {
+         "cite": "",
+         "pages": [
+          21,
+          137
+         ]
+        }
        ],
        "optional": false
       },
@@ -4727,7 +8051,12 @@
        "text": "Na de winter: onderkant en motor grondig wassen tegen strooizout, zelf",
        "detail": [],
        "refs": [
-        138
+        {
+         "cite": "",
+         "pages": [
+          138
+         ]
+        }
        ],
        "optional": false
       }
@@ -4749,7 +8078,12 @@
         "Laatste keuring: {=last_extinguisher_check:10}"
        ],
        "refs": [
-        15
+        {
+         "cite": "",
+         "pages": [
+          15
+         ]
+        }
        ],
        "optional": false
       },
@@ -4759,7 +8093,12 @@
        "text": "Schokdempers regelmatig laten controleren",
        "detail": [],
        "refs": [
-        151
+        {
+         "cite": "",
+         "pages": [
+          151
+         ]
+        }
        ],
        "optional": false
       },
@@ -4769,7 +8108,12 @@
        "text": "Aanbouwdelen: regelmatig en voor lange ritten controleren of ze goed vastzitten, zelf",
        "detail": [],
        "refs": [
-        38
+        {
+         "cite": "",
+         "pages": [
+          38
+         ]
+        }
        ],
        "optional": false
       },
@@ -4781,8 +8125,13 @@
         "Kleine beschadigingen in de vouwbalg: reparatieset. Ander werk: erkende werkplaats (p. 144)."
        ],
        "refs": [
-        137,
-        144
+        {
+         "cite": "",
+         "pages": [
+          137,
+          144
+         ]
+        }
        ],
        "optional": false
       },
@@ -4792,7 +8141,310 @@
        "text": "Opvangbak van de koelkast regelmatig leegmaken, zelf",
        "detail": [],
        "refs": [
-        117
+        {
+         "cite": "",
+         "pages": [
+          117
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tips",
+   "kind": "reference",
+   "title": "Tips van anderen",
+   "lead": "Dit zijn ervaringen en adviezen van anderen, niet van Fiat of Bürstner. Twijfel je, vraag het dan aan de dealer.",
+   "next": null,
+   "sections": [
+    {
+     "id": "275b1a9042",
+     "title": "Motor en onderhoud",
+     "number": 1,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "ba5ea32050",
+       "tick": false,
+       "text": "Het roetfilter raakt verstopt bij vooral korte ritten",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "autodoc",
+         "pages": [
+          2
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "d2a3658509",
+       "tick": false,
+       "text": "Rijd daarom af en toe minstens 20 minuten op de snelweg, ongeveer elke 500 km",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "autodoc",
+         "pages": [
+          2,
+          3
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "ddac08ceb1",
+       "tick": false,
+       "text": "Automaat: het artikel noemt een olieverversing met speciale olie elke 60.000 km",
+       "detail": [
+        "Dat is niet het schema van Fiat. De dealer weet wat voor deze camper geldt."
+       ],
+       "refs": [
+        {
+         "cite": "autodoc",
+         "pages": [
+          2
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "8e81737381",
+       "tick": false,
+       "text": "Remmen slijten sneller bij zware belasting",
+       "detail": [
+        "Een zwaar beladen camper vraagt dus eerder om een controle van de remmen."
+       ],
+       "refs": [
+        {
+         "cite": "autodoc",
+         "pages": [
+          4
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "825239b873",
+     "title": "Veilig staan en rijden",
+     "number": 2,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "a257199806",
+       "tick": false,
+       "text": "Steenmarters bijten graag in kabels onder de motorkap",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "blog",
+         "pages": [
+          1
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "d845dee269",
+       "tick": false,
+       "text": "Tegen marters: een marteralarm onder de auto, dat een hoge toon geeft",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "blog",
+         "pages": [
+          1
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "92e8fce838",
+       "tick": false,
+       "text": "Ook tegen marters: de open ruimte onder de motor afdekken met gaas",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "blog",
+         "pages": [
+          1
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "53a763a6b6",
+       "tick": false,
+       "text": "Het gaas houdt ook mensen tegen die een brandstofslang willen lostrekken",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "blog",
+         "pages": [
+          1
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "b6b657ea99",
+       "tick": false,
+       "text": "Bij dat trucje start de camper 's nachts niet meer; de volgende ochtend staat er een sleepwagen klaar",
+       "detail": [
+        "Wees wantrouwig tegenover hulp die ongevraagd komt. Bel zelf de pechhulp."
+       ],
+       "refs": [
+        {
+         "cite": "blog",
+         "pages": [
+          1
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "ad8b42b962",
+       "tick": false,
+       "text": "Een zware kluis onder de bestuurdersstoel voor laptop en camera",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "blog",
+         "pages": [
+          1
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "e1bc17230e",
+       "tick": false,
+       "text": "Een camper heeft grote dode hoeken: een extra achteruitrijcamera helpt",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "blog",
+         "pages": [
+          1
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "d9e481cf61",
+     "title": "Grotere tank",
+     "number": 3,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "0830837ddc",
+       "tick": false,
+       "text": "Volgens de blog is de Ducato-tank eigenlijk 90 liter en stopt de pomp bij campers al bij 60 liter",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "blog",
+         "pages": [
+          1
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "164846272d",
+       "tick": false,
+       "text": "De schrijver haalde die stop weg met een ingreep onderin de tank, zodat 90 liter past",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "blog",
+         "pages": [
+          1
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "306bac679f",
+       "tick": false,
+       "text": "Daarna wijst de brandstofmeter de eerste 30 liter nog 'vol' aan",
+       "detail": [
+        "Doe dit niet zelf aan een nieuwe camper: het scheelt in gewicht en de garantie kan vervallen. Vraag het de dealer."
+       ],
+       "refs": [
+        {
+         "cite": "blog",
+         "pages": [
+          1
+         ]
+        }
+       ],
+       "optional": false
+      }
+     ]
+    },
+    {
+     "id": "086c337d98",
+     "title": "Zwaarder dan 3.500 kg",
+     "number": 4,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "48fbdf643b",
+       "tick": false,
+       "text": "Voor een camper boven 3.500 kg heb je het rijbewijs C1 nodig",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "blog",
+         "pages": [
+          1
+         ]
+        }
+       ],
+       "optional": false
+      },
+      {
+       "id": "1f704397d9",
+       "tick": false,
+       "text": "De schrijver liet zijn camper verzwaren tot 4.000 kg; daarna keurde de RDW hem opnieuw",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "blog",
+         "pages": [
+          1
+         ]
+        }
        ],
        "optional": false
       }

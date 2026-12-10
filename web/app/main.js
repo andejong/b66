@@ -1,29 +1,21 @@
 import { el } from './dom.js';
-import { inline, refreshCalcs } from './markup.js';
+import { inline, refreshCalcs, useDocuments } from './markup.js';
 import { renderOverview } from './overview.js';
 import { renderReading } from './reading.js';
+import { markKept, renderResources } from './resources.js';
+import { renderSearch } from './search.js';
+import { openPage } from './viewer.js';
 import { refreshRound, renderRound } from './round.js';
 import { createStore, isEmpty, progress } from './store.js';
 
-const MANUAL = 'content/manual.pdf';
 const PRINT = '#/print/';
+const RESOURCES = '#/resources';
+const SOURCES = 'b66.sources';
+const SEARCH = '#/search';
 const view = document.getElementById('view');
 
-async function hasManual() {
-  try {
-    const response = await fetch(MANUAL, { method: 'HEAD' });
-    if (response.ok) return (response.headers.get('content-type') ?? '').includes('pdf');
-  } catch {
-    // offline: the copy the service worker kept still counts
-  }
-  try {
-    return Boolean(await caches.match(MANUAL, { ignoreSearch: true }));
-  } catch {
-    return false;
-  }
-}
-
 function app(bundle) {
+  useDocuments(bundle.resources);
   const guides = new Map(bundle.guides.map((guide) => [guide.id, guide]));
   const store = createStore(guides);
   const bar = Object.fromEntries(
@@ -34,7 +26,20 @@ function app(bundle) {
   let overviewScroll = 0;
   let wakeLock = null;
   let waking = false;
-  let manual = false;
+  let sourcesShown = false;
+  try {
+    sourcesShown = localStorage.getItem(SOURCES) === 'shown';
+  } catch {
+    // no storage: sources stay hidden
+  }
+
+  function showSources() {
+    document.body.classList.toggle('show-sources', sourcesShown);
+    for (const button of view.querySelectorAll('[data-action="sources"]')) {
+      button.textContent = sourcesShown ? 'Bronnen verbergen' : 'Bronnen tonen';
+      button.setAttribute('aria-pressed', String(sourcesShown));
+    }
+  }
 
   function values(scope, name) {
     if (shown.kind === 'print') return (scope === 'round' ? shown.round?.fields[name] : shown.shared[name]) ?? '';
@@ -69,7 +74,7 @@ function app(bundle) {
 
   async function syncWakeLock() {
     if (!('wakeLock' in navigator) || waking) return;
-    const wanted = document.visibilityState === 'visible' && shown.kind !== 'overview';
+    const wanted = document.visibilityState === 'visible' && ['round', 'read'].includes(shown.kind);
     if (wanted === Boolean(wakeLock)) return;
     waking = true;
     try {
@@ -89,6 +94,8 @@ function app(bundle) {
 
   function route() {
     if (location.hash.startsWith(PRINT)) return printed() ?? { kind: 'overview' };
+    if (location.hash === RESOURCES) return { kind: 'resources' };
+    if (location.hash === SEARCH) return { kind: 'search' };
     const [, kind, id] = /^#\/(round|read)\/([\w-]+)$/.exec(location.hash) ?? [];
     const round = kind === 'round' ? store.round(id) : null;
     if (round) return { kind, round, guide: guides.get(round.guide) };
@@ -101,17 +108,16 @@ function app(bundle) {
     const { kind, guide, round } = shown;
     const counted = round ? progress(guide, round) : null;
     bar.back.hidden = kind === 'overview';
-    bar.title.textContent = guide ? guide.title : 'B66';
-    bar.sub.textContent = round ? round.name.trim() : guide ? '' : bundle.vehicle;
+    const named = { resources: 'Documenten', search: 'Zoeken' }[kind];
+    bar.title.textContent = guide ? guide.title : named ?? 'B66';
+    bar.sub.textContent = round ? round.name.trim() : kind === 'overview' ? bundle.vehicle : '';
     bar.progress.textContent = counted ? `${counted.done} / ${counted.total}` : '';
     bar.meter.hidden = !counted;
     if (counted) bar.meter.firstElementChild.style.width = `${counted.total ? (100 * counted.done) / counted.total : 0}%`;
     document.body.classList.toggle('complete', Boolean(round?.finished));
-    document.title = [guide?.title, round?.name.trim(), 'B66'].filter(Boolean).join(' · ');
-  }
-
-  function showOverview() {
-    view.replaceChildren(renderOverview(bundle, guides, store, manual && MANUAL));
+    document.title = [guide?.title ?? named, round?.name.trim(), 'B66']
+      .filter(Boolean)
+      .join(' · ');
   }
 
   function show() {
@@ -123,7 +129,12 @@ function app(bundle) {
     shownHash = location.hash;
     if (shown.round) view.replaceChildren(renderRound(shown.guide, shown.round, guides, store, values));
     else if (shown.guide) view.replaceChildren(renderReading(shown.guide, values));
-    else showOverview();
+    else if (shown.kind === 'resources') view.replaceChildren(renderResources(bundle));
+    else if (shown.kind === 'search') view.replaceChildren(renderSearch(bundle, (guide) => guide.kind === 'reference' || Boolean(store.waiting(guide.id))));
+    else view.replaceChildren(renderOverview(bundle, guides, store));
+    if (shown.kind === 'resources') markKept(view).catch(() => {});
+    showSources();
+    if (shown.kind === 'search') view.querySelector('.search-input').focus();
     if (shown.kind === 'print') {
       view.firstElementChild.classList.add('snapshot');
       setTimeout(() => window.print(), 400);
@@ -155,18 +166,43 @@ function app(bundle) {
     setBar();
   }
 
-  function act({ action, guide, round, section }) {
+  function openHit(guideId, sectionId) {
+    const guide = guides.get(guideId);
+    const round = guide.kind === 'checklist' ? store.waiting(guide.id) : null;
+    if (guide.kind === 'checklist' && !round) return;
+    go(round ? `#/round/${round.id}` : `#/read/${guide.id}`);
+    view.querySelector(`section[data-section="${sectionId}"]`)?.scrollIntoView({ block: 'start' });
+  }
+
+  function act({ action, guide, round, section, doc, page }) {
     if (action === 'open') {
       go(`#/round/${round}`);
     } else if (action === 'new') {
       go(`#/round/${store.create(guide).id}`);
     } else if (action === 'read') {
       go(`#/read/${guide}`);
+    } else if (action === 'documents') {
+      go(RESOURCES);
+    } else if (action === 'search') {
+      go(SEARCH);
+    } else if (action === 'hit') {
+      openHit(guide, section);
+    } else if (action === 'page') {
+      const found = bundle.resources.find((entry) => entry.id === doc);
+      if (found) openPage(found, Number(page));
+    } else if (action === 'sources') {
+      sourcesShown = !sourcesShown;
+      try {
+        localStorage.setItem(SOURCES, sourcesShown ? 'shown' : 'hidden');
+      } catch {
+        // the switch still works for this visit
+      }
+      showSources();
     } else if (action === 'jump') {
       view.querySelector(`section[data-section="${section}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     } else if (action === 'print') {
       const address = `${location.origin}${location.pathname}${PRINT}${encodeURIComponent(JSON.stringify(snapshot()))}`;
-      if (navigator.standalone && shown.kind !== 'print') location.href = `x-safari-${address}`;
+      if (navigator.standalone && shown.kind !== 'print') window.open(address, '_blank');
       else window.print();
     } else if (action === 'next') {
       const next = shown.guide.next;
@@ -225,11 +261,12 @@ function app(bundle) {
     ` · ${bundle.vehicle} · ${bundle.version}`,
   );
   show();
-  hasManual().then((found) => {
-    manual = found;
-    if (found && shown.kind === 'overview') showOverview();
-    if (found && navigator.serviceWorker?.controller) fetch(MANUAL).catch(() => {});
-  });
+  if (navigator.serviceWorker?.controller) {
+    for (const doc of bundle.resources) {
+      if (doc.offline) fetch(doc.file).catch(() => {});
+      if (doc.text) fetch(doc.text).catch(() => {});
+    }
+  }
 }
 
 function registerWorker() {

@@ -49,8 +49,16 @@ export function sectionBlock(section, values, steps = false) {
   );
 }
 
+export function sourcesButton() {
+  return el('button', { class: 'quiet sources', type: 'button', 'aria-pressed': 'false', data: { action: 'sources' } }, 'Bronnen tonen');
+}
+
 export function printButton() {
   return el('button', { class: 'quiet print', type: 'button', data: { action: 'print' } }, 'Print of pdf');
+}
+
+export function pageActions() {
+  return el('div', { class: 'page-actions' }, sourcesButton(), printButton());
 }
 
 export function sectionIndex(guide) {

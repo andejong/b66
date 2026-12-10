@@ -80,7 +80,7 @@ function readingCard(guide) {
   );
 }
 
-export function renderOverview(bundle, guides, store, manual) {
+export function renderOverview(bundle, guides, store) {
   const rounds = store.rounds();
   const running = rounds.filter((round) => !round.finished).sort((a, b) => b.updated - a.updated);
   const lists = bundle.guides.filter((guide) => guide.kind === 'checklist');
@@ -88,6 +88,7 @@ export function renderOverview(bundle, guides, store, manual) {
   return el(
     'div',
     { class: 'overview' },
+    el('button', { class: 'search-open', type: 'button', data: { action: 'search' } }, 'Zoek in lijsten en documenten'),
     running.length > 0 &&
       block(
         'Verder met',
@@ -107,19 +108,22 @@ export function renderOverview(bundle, guides, store, manual) {
       ),
     ),
     pages.length > 0 && block('Naslag', el('div', { class: 'cards' }, pages.map(readingCard))),
-    manual &&
+    bundle.resources.length > 0 &&
       block(
-        'Handleiding',
+        'Documenten',
         el(
           'div',
           { class: 'links' },
-          el('a', { class: 'quiet', href: manual, target: '_blank', rel: 'noopener' }, 'Handleiding openen'),
-          el('a', { class: 'quiet', href: manual, download: `Handleiding ${bundle.vehicle}.pdf` }, 'Downloaden'),
+          el(
+            'button',
+            { class: 'quiet', type: 'button', data: { action: 'documents' } },
+            `Alle documenten (${bundle.resources.length})`,
+          ),
         ),
         el(
           'p',
           { class: 'hint' },
-          'De gebruiksaanwijzing van Bürstner als pdf. Een verwijzing als p. 97 is het nummer onder aan de bladzijde; de teller van de pdf staat dan op 99.',
+          'De gebruiksaanwijzing van Bürstner, de technische gegevens en stukken over de Fiat Ducato, om te openen of te downloaden.',
         ),
       ),
     bundle.changes.length > 0 &&

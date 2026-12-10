@@ -1,8 +1,8 @@
-const VERSION = "4f957d25b3";
-const FILES = ["./", "blocks.js", "content/guides.json", "dom.js", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg", "index.html", "main.js", "manifest.webmanifest", "markup.js", "overview.js", "reading.js", "round.js", "store.js", "styles.css", "time.js"];
+const VERSION = "cbd7be9f4e";
+const FILES = ["./", "blocks.js", "content/guides.json", "dom.js", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg", "index.html", "main.js", "manifest.webmanifest", "markup.js", "overview.js", "reading.js", "resources.js", "round.js", "search.js", "store.js", "styles.css", "time.js", "viewer.js"];
 const CACHE = `b66-${VERSION}`;
-const KEPT = 'b66-manual';
-const MANUAL = '/content/manual.pdf';
+const KEPT = 'b66-resources';
+const KEPT_PATH = '/resources/';
 
 async function kept(event) {
   const cache = await caches.open(KEPT);
@@ -33,7 +33,7 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
-  if (new URL(event.request.url).pathname.endsWith(MANUAL)) {
+  if (new URL(event.request.url).pathname.includes(KEPT_PATH)) {
     event.respondWith(kept(event));
     return;
   }

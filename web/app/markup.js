@@ -1,17 +1,34 @@
 import { el } from './dom.js';
 
-const TOKEN = /\*\*(.+?)\*\*|\{([=~])([a-z0-9_]+)(?::(\d+))?\}|\{calc ([^{}]*)\}|_{3,}|\[ \]/g;
+const TOKEN = /\*\*(.+?)\*\*|\{([=~])([a-z0-9_]+)(?::(\d+))?(?:\|([^{}|]*))?\}|\{calc ([^{}]*)\}|_{3,}|\[ \]|(\s*)\((?:([a-z]+) )?p\. (\d+(?:(?:, |–|-)\d+)*)\)/g;
 const DEFAULT_FIELD_WIDTH = 6;
+let documents = new Map();
+
+export function useDocuments(list) {
+  documents = new Map(list.filter((doc) => doc.cite !== null).map((doc) => [doc.cite, doc]));
+}
+
+function pageLink(doc, page) {
+  if (!doc || !/^\d+$/.test(page)) return page;
+  return el('button', { class: 'page-link', type: 'button', data: { action: 'page', doc: doc.id, page } }, page);
+}
+
+function source(cite, pages) {
+  const doc = documents.get(cite);
+  const label = doc ? `${doc.title}, p.\u00a0` : `${cite ? `${cite} ` : ''}p.\u00a0`;
+  return el('span', { class: 'ref' }, label, pages.flatMap((page, index) => [index ? ', ' : null, pageLink(doc, String(page))]));
+}
 
 function plain(text) {
   return text.replace(/p\. (\d)/g, 'p. $1');
 }
 
-function field(scope, name, width, values) {
+function field(scope, name, width, hint, values) {
   return el('input', {
     class: 'field',
     type: 'text',
     value: values(scope, name),
+    placeholder: hint,
     size: width,
     data: { field: name, scope },
     autocomplete: 'off',
@@ -63,11 +80,13 @@ export function inline(text, values) {
       out.append(el('strong', {}, inline(match[1], values)));
     } else if (match[3] !== undefined) {
       const scope = match[2] === '~' ? 'round' : 'shared';
-      out.append(field(scope, match[3], Number(match[4] ?? DEFAULT_FIELD_WIDTH), values));
-    } else if (match[5] !== undefined) {
-      const node = el('output', { class: 'calc', data: { calc: match[5] } });
+      out.append(field(scope, match[3], Number(match[4] ?? DEFAULT_FIELD_WIDTH), match[5], values));
+    } else if (match[6] !== undefined) {
+      const node = el('output', { class: 'calc', data: { calc: match[6] } });
       showCalc(node, values);
       out.append(node);
+    } else if (match[7] !== undefined) {
+      out.append(el('span', { class: 'ref-inline' }, match[7], source(match[8] ?? '', match[9].split(', '))));
     } else if (match[0].startsWith('_')) {
       out.append(el('span', { class: 'blank' }));
     } else {
@@ -80,9 +99,9 @@ export function inline(text, values) {
 }
 
 export function plainText(text) {
-  return plain(text.replace(TOKEN, (match, bold) => bold ?? (match === '[ ]' ? '' : '…')));
+  return plain(text.replace(TOKEN, (match, bold, ...groups) => bold ?? (groups[5] !== undefined || match === '[ ]' ? '' : '…')));
 }
 
-export function refs(pages) {
-  return pages.length ? el('span', { class: 'ref' }, `p. ${pages.join(', ')}`) : null;
+export function refs(groups) {
+  return groups.length ? el('span', { class: 'refs' }, groups.map(({ cite, pages }) => source(cite, pages))) : null;
 }

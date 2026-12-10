@@ -1,4 +1,4 @@
-import { printButton, sectionBlock, sectionIndex } from './blocks.js';
+import { pageActions, sectionBlock, sectionIndex } from './blocks.js';
 import { el } from './dom.js';
 import { inline } from './markup.js';
 import { progress } from './store.js';
@@ -64,7 +64,7 @@ export function renderRound(guide, round, guides, store, values) {
           'aria-label': 'Naam van deze lijst',
         }),
         el('p', { class: 'when' }),
-        printButton(),
+        pageActions(),
       ),
       guide.lead && el('p', { class: 'lead' }, inline(guide.lead, values)),
       guide.sections.map((section) => sectionBlock(section, values)),
