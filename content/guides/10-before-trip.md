@@ -5,18 +5,20 @@
 
 ## Gegevens van onze camper {wide} {info}
 > Eén keer invullen na de aflevering. De waarden staan op het kentekenbewijs, het typeplaatje en in de tabel op p. 153 (de regel van jullie velgen).
-* Hoogte {=height_m} m   ·   breedte {=width_m} m   ·   lengte {=length_m} m   ·   pechhulp tel. {=roadside_phone:16}
-* Maximaal gewicht {=max_mass_kg:8} kg   ·   vooras {=front_axle_kg:8} kg   ·   achteras {=rear_axle_kg:8} kg
+* Hoogte {=height_m|2,75} m   ·   breedte {=width_m|2,05} m   ·   lengte {=length_m|5,99} m   ·   pechhulp tel. {=roadside_phone:16}
+* Maximaal gewicht {=max_mass_kg:8|3.500} kg   ·   vooras {=front_axle_kg:8} kg   ·   achteras {=rear_axle_kg:8} kg
 * Bandenspanning koud en beladen: voor {=tyre_front_bar} bar   ·   achter {=tyre_rear_bar} bar   ·   gasregelaar met crashbeveiliging: {=gas_crash_protection:5}
 
 ## Techniek
 > Doe dit een paar dagen van tevoren.
 - Bandenspanning gemeten met koude banden, ook van het reservewiel als dat er is {p. 152} {p. 142}
   Kijk meteen naar scheurtjes, bulten en profiel. Banden ouder dan 6 jaar vervangen (p. 18).
+  Er is geen reservewiel, wel een bandenreparatieset en sensoren voor de bandenspanning (gegevens p. 12).
 - Olie, koelvloeistof en ruitenvloeistof op peil {p. 38}
   Ook remvloeistof en ruitenwissers (boekje van het basisvoertuig).
 - Diesel getankt en AdBlue bijgevuld {p. 46}
   Met een lege AdBlue-tank start de motor niet meer.
+  De dieseltank is 60 liter (gegevens p. 12).
 - Verlichting werkt, ook rem- en achteruitrijlicht {p. 38}
 - Woonaccu en startaccu vol {p. 87} {p. 40}
   Vóór de reis minstens 20 uur aan de walstroom laden.

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "manual",
+    "title": "Gebruiksaanwijzing Bürstner B66 C",
+    "about": "Modeljaar 26/27. Een bladzijde in de bronnen is het nummer onder aan de bladzijde; p. 97 is in de pdf bladzijde 99.",
+    "file": "buerstner-b66-manual-26-27.pdf",
+    "source": "Bürstner B66 c, Gebruiksaanwijzing, Handleiding.pdf",
+    "cite": "",
+    "offset": 2,
+    "offline": true
+  },
+  {
+    "id": "data-2027",
+    "title": "Prijslijst en technische gegevens B66, 2027",
+    "about": "Bürstner, uitgave augustus 2026: maten, gewichten, standaarduitrusting en opties. Op de A4-lijsten staat hij als 'gegevens'.",
+    "file": "buerstner-b66-data-2027.pdf",
+    "source": "01_Bürstner B66 c6xx, Technische gegevens 2027.pdf",
+    "cite": "gegevens",
+    "offline": true
+  },
+  {
+    "id": "data-2026",
+    "title": "Technische gegevens B66 C 600, 2026",
+    "about": "Bürstner, uitgave januari 2026. Oudere uitgave: waar hij afwijkt, geldt die van 2027.",
+    "file": "buerstner-b66-c600-data-2026.pdf",
+    "source": "02_Bürstner B66 c600, Technische gegevens 2026.pdf"
+  },
+  {
+    "id": "fiat-2015",
+    "title": "Gebruikershandleiding Fiat Ducato, 2015",
+    "about": "Van een ouder model Ducato, met andere motoren en zonder de automaat van deze camper. Alleen ter oriëntatie: het boekje van het basisvoertuig in de camper gaat voor.",
+    "file": "fiat-ducato-manual-2015.pdf",
+    "source": "03_FIAT Ducato, gebruikershandleiding (2015).pdf",
+    "cite": "fiat",
+    "offset": 4
+  },
+  {
+    "id": "autodoc",
+    "title": "Fiat Ducato: veelvoorkomende problemen",
+    "about": "Artikel van Autodoc, een webwinkel in auto-onderdelen. Gaat deels over oudere motoren; de onderhoudstermijnen erin zijn niet die van Fiat.",
+    "file": "fiat-ducato-common-problems-autodoc.pdf",
+    "source": "04 Fiat Ducato, Meest voorkomende problemen (Autodoc blog).pdf",
+    "cite": "autodoc"
+  },
+  {
+    "id": "fuel-tank-blog",
+    "title": "Fiat Ducato: brandstoftank aanpassen",
+    "about": "Blog van een andere camperaar over aanpassingen aan zijn eigen camper, zoals de tank van 60 naar 90 liter. Geen advies van Fiat of Bürstner.",
+    "file": "fiat-ducato-fuel-tank-blog.pdf",
+    "source": "05_FIAT Ducato, Aanpassing brandstoftank.pdf",
+    "cite": "blog"
+  }
+]

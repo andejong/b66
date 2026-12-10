@@ -120,6 +120,7 @@
   #45 geen 230 V: externe aansluiting controleren, beveiligingsautomaat inschakelen (p. 160)
   #45 blijft komen: oververhittingsbeveiliging. Laten afkoelen; de resetknop zit achter een afdekking, laat de dealer dat doen (p. 160)
   #21, #29, #41, #255: naar de dealer (p. 160)
+  De codes over gas (#18, #112, #121, #202, #211) gelden voor de gasverwarming; deze camper heeft de dieselverwarming. Een code die hier niet staat: zie het boekje van Truma.
 
 ## Koelkast
 > De compressorkoelkast Thetford T2000 {p. 116}

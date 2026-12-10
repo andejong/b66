@@ -60,7 +60,7 @@
 - Hoofdsteunen (p. 45), spiegels en navigatie ingesteld
 - Iedereen op een zitplaats, gordel om {p. 43}
   Kinderzitje: naar voren gericht, driepuntsgordel.
-- Hoogte van de camper: {=height_m} m {p. 17}
+- Hoogte van de camper: {=height_m|2,75} m {p. 17}
 - Geen waarschuwingstoon of lampje van opstap, slaapdak of gordel {p. 41} {p. 45} {p. 80}
   Bij kou piept de opstap soms pas na 15 seconden.
 - Bij het wegrijden even proefremmen: remt hij, gelijkmatig en recht? {p. 42}

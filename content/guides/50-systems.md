@@ -1,5 +1,5 @@
 # Spiekbriefjes
-> Per apparaat: hoe het werkt en hoe je het bedient. Paginanummers zijn die van de handleiding.
+> Per apparaat: hoe het werkt en hoe je het bedient. Met Bronnen tonen zie je uit welk document en van welke bladzijde het komt.
 @kind reference
 
 ## Gas
@@ -62,15 +62,17 @@
 
 ## Verwarming en warm water
 > Eén apparaat voor lucht en boiler, bediend met de draai-/drukknop {p. 104} {p. 108}
+> Deze camper heeft de dieselverwarming Combi 6 D E: hij stookt op diesel, of elektrisch op walstroom {gegevens p. 17} {p. 110}
 - Boiler eerst vullen: kranen op warm open tot er water komt {p. 109}
   Warm water nooit aanzetten met een lege boiler (p. 104).
-- Hoofdkraan op de fles en gaskraan Verwarming/Boiler open {p. 108}
-  Heeft de camper een dieselverwarming, dan is de gaskraan niet nodig.
+- Genoeg diesel in de tank: de verwarming stookt uit dezelfde tank als de motor
+  De handleiding noemt hier de gaskraan; die hoort bij de gasverwarming (p. 108).
 - Draai-/drukknop ca. 3 seconden indrukken {p. 107}
 - Verwarming: draai tot het symbool knippert, indrukken, waarde draaien, indrukken {p. 108}
 - Warm water: zo met het symbool Warmwater: OFF, 40°, 60° of BOOST (max. 40 min.) {p. 108}
 - Uit: waarde op OFF draaien en indrukken om op te slaan {p. 108}
 * De ventilator loopt continu; zonder walstroom trekt dat de woonaccu zwaar leeg {p. 104}
+* Op walstroom kan hij ook elektrisch: 900 W vraagt een campingzekering van 3,9 A, 1800 W een van 7,8 A {p. 110}
 * Tanken, veerboot of garage: verwarming uit {p. 104}
 * Foutcode op het paneel: de verwarming gaat uit; zoek de code op de **Storingenkaart** {p. 111}
 * Wandschoorsteen (linkerzijwand) altijd vrij, nooit afdekken; in de winter sneeuw en ijs weg {p. 111} {p. 112}
