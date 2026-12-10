@@ -137,6 +137,13 @@ function app(bundle) {
     if (shown.kind === 'search') view.querySelector('.search-input').focus();
     if (shown.kind === 'print') {
       view.firstElementChild.classList.add('snapshot');
+      view.prepend(
+        el(
+          'p',
+          { class: 'snapshot-note' },
+          'Afdrukkopie in Safari. Klaar met printen of opslaan? Sluit dit tabblad en ga terug naar de B66-app; daar staat je lijst.',
+        ),
+      );
       setTimeout(() => window.print(), 400);
     }
     setBar();
@@ -202,7 +209,7 @@ function app(bundle) {
       view.querySelector(`section[data-section="${section}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     } else if (action === 'print') {
       const address = `${location.origin}${location.pathname}${PRINT}${encodeURIComponent(JSON.stringify(snapshot()))}`;
-      if (navigator.standalone && shown.kind !== 'print') window.open(address, '_blank');
+      if (navigator.standalone && shown.kind !== 'print') location.href = `x-safari-${address}`;
       else window.print();
     } else if (action === 'next') {
       const next = shown.guide.next;

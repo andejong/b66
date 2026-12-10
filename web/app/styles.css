@@ -808,6 +808,14 @@ a.quiet {
   display: none;
 }
 
+.snapshot-note {
+  margin: 0 0 14px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: var(--info);
+  font-weight: 600;
+}
+
 .snapshot input,
 .snapshot .item.tick {
   pointer-events: none;
@@ -873,6 +881,7 @@ a.quiet {
   .index,
   .print,
   .sources,
+  .snapshot-note,
   .round-name,
   .round-foot button {
     display: none;
