@@ -1,0 +1,13 @@
+{
+  "checks": [
+    { "cwd": "python", "run": "python b66.py build --check", "fix": "python b66.py build" }
+  ],
+  "parts": {
+    "app": {
+      "cwd": "python",
+      "run": "python b66.py serve",
+      "port": 8766,
+      "url": "http://127.0.0.1:8766/"
+    }
+  }
+}
