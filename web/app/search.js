@@ -4,6 +4,7 @@ import { plainText } from './markup.js';
 const MAX_LINE_HITS = 60;
 const MAX_PAGE_HITS = 30;
 const SNIPPET = 90;
+const MAX_RELATED = 6;
 const texts = new Map();
 let query = '';
 
@@ -40,9 +41,11 @@ function marked(text, wanted) {
 }
 
 function snippet(text, wanted) {
-  const at = fold(text).indexOf(wanted[0]);
+  const folded = fold(text);
+  const starts = wanted.map((term) => folded.indexOf(term)).filter((index) => index >= 0);
+  const at = starts.length ? Math.min(...starts) : 0;
   const start = Math.max(0, at - SNIPPET);
-  const end = Math.min(text.length, at + wanted[0].length + SNIPPET);
+  const end = Math.min(text.length, at + SNIPPET * 2);
   return `${start > 0 ? '…' : ''}${text.slice(start, end)}${end < text.length ? '…' : ''}`;
 }
 
@@ -50,11 +53,11 @@ function guideLines(bundle) {
   const lines = [];
   for (const guide of bundle.guides) {
     for (const section of guide.sections) {
-      const add = (text) => lines.push({ guide, section, text: plainText(text) });
+      const add = (text, item) => lines.push({ guide, section, item, text: plainText(text) });
       add(section.title);
       section.notes.forEach((note) => add(note.text));
       for (const item of section.items) {
-        add([item.text, ...item.detail].join(' '));
+        add([item.text, ...item.detail].join(' '), item);
       }
     }
   }
@@ -76,15 +79,33 @@ async function loadTexts(bundle) {
   );
 }
 
+function lineRow({ guide, section, item, text }, wanted, canOpen) {
+  const label = el('span', { class: 'label' }, `${guide.title} · ${section.title}`);
+  const body = el('span', { class: 'hit-text' }, marked(text, wanted));
+  return canOpen(guide)
+    ? el(
+        'button',
+        { class: 'row hit', type: 'button', data: { action: 'hit', guide: guide.id, section: section.id, item: item?.id } },
+        label,
+        body,
+      )
+    : el('div', { class: 'row hit' }, label, body);
+}
+
+function pageRow(doc, page, text, wanted, label) {
+  return el(
+    'button',
+    { class: 'row hit', type: 'button', data: { action: 'page', doc: doc.id, page: String(page) } },
+    el('span', { class: 'label' }, label),
+    el('span', { class: 'hit-text' }, marked(snippet(text, wanted), wanted)),
+  );
+}
+
 function lineHits(lines, wanted, canOpen) {
-  const hits = lines.filter((line) => found(line.text, wanted)).slice(0, MAX_LINE_HITS);
-  return hits.map(({ guide, section, text }) => {
-    const label = el('span', { class: 'label' }, `${guide.title} · ${section.title}`);
-    const body = el('span', { class: 'hit-text' }, marked(text, wanted));
-    return canOpen(guide)
-      ? el('button', { class: 'row hit', type: 'button', data: { action: 'hit', guide: guide.id, section: section.id } }, label, body)
-      : el('div', { class: 'row hit' }, label, body);
-  });
+  return lines
+    .filter((line) => found(line.text, wanted))
+    .slice(0, MAX_LINE_HITS)
+    .map((line) => lineRow(line, wanted, canOpen));
 }
 
 function pageHits(bundle, wanted) {
@@ -106,17 +127,50 @@ function pageHits(bundle, wanted) {
         el(
           'div',
           { class: 'rows' },
-          pages.map(([page, text]) =>
-            el(
-              'button',
-              { class: 'row hit', type: 'button', data: { action: 'page', doc: doc.id, page: String(page) } },
-              el('span', { class: 'label' }, `p. ${page}`),
-              el('span', { class: 'hit-text' }, marked(snippet(text, wanted), wanted)),
-            ),
-          ),
+          pages.map(([page, text]) => pageRow(doc, page, text, wanted, `p.\u00a0${page}`)),
         ),
       ),
     );
+}
+
+function occurrences(text, wanted) {
+  const folded = fold(text);
+  let count = 0;
+  for (const term of wanted) {
+    for (let at = folded.indexOf(term); at >= 0; at = folded.indexOf(term, at + term.length)) {
+      if (at === 0 || !/[a-z0-9]/.test(folded[at - 1])) count += 1;
+    }
+  }
+  return count;
+}
+
+export function related(bundle, words, canOpen, skipGuide) {
+  const wanted = [...new Set(words.map(fold).filter((word) => word.length > 1))];
+  const perGuide = new Map();
+  const lines = guideLines(bundle)
+    .filter((line) => line.guide.id !== skipGuide)
+    .map((line) => ({ line, score: occurrences(line.text, wanted) }))
+    .filter(({ score }) => score > 0)
+    .sort((a, b) => b.score - a.score)
+    .filter(({ line }) => {
+      const taken = perGuide.get(line.guide.id) ?? 0;
+      perGuide.set(line.guide.id, taken + 1);
+      return taken < 2;
+    })
+    .slice(0, MAX_RELATED)
+    .map(({ line }) => lineRow(line, wanted, canOpen));
+  const pages = loadTexts(bundle).then(() =>
+    bundle.resources
+      .filter((doc) => texts.has(doc.id))
+      .flatMap((doc) =>
+        texts.get(doc.id).map(([page, text]) => ({ doc, page, text, score: page >= 1 ? occurrences(text, wanted) : 0 })),
+      )
+      .filter(({ score }) => score > 0)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, MAX_RELATED)
+      .map(({ doc, page, text }) => pageRow(doc, page, text, wanted, `${doc.title}, p.\u00a0${page}`)),
+  );
+  return { lines, pages };
 }
 
 export function renderSearch(bundle, canOpen) {

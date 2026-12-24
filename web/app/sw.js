@@ -1,5 +1,5 @@
-const VERSION = "dd250fb5cb";
-const FILES = ["./", "blocks.js", "content/guides.json", "dom.js", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg", "index.html", "main.js", "manifest.webmanifest", "markup.js", "overview.js", "reading.js", "resources.js", "round.js", "search.js", "store.js", "styles.css", "time.js", "viewer.js"];
+const VERSION = "dd37367dd6";
+const FILES = ["./", "blocks.js", "content/guides.json", "dom.js", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg", "index.html", "main.js", "manifest.webmanifest", "markup.js", "overview.js", "reading.js", "resources.js", "round.js", "search.js", "store.js", "styles.css", "time.js", "van-model.js", "van3d.js", "viewer.js"];
 const CACHE = `b66-${VERSION}`;
 const KEPT = 'b66-resources';
 const KEPT_PATH = '/resources/';

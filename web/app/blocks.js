@@ -1,7 +1,7 @@
 import { el } from './dom.js';
 import { inline, refs } from './markup.js';
 
-function itemRow(item, values, step) {
+function itemRow(item, values, step, number) {
   const body = el(
     'div',
     { class: 'body' },
@@ -15,6 +15,14 @@ function itemRow(item, values, step) {
         item.detail.map((line) => el('div', {}, inline(line, values))),
       ),
   );
+  if (number) {
+    return el(
+      'div',
+      { class: 'item place', role: 'button', tabindex: '0', data: { action: 'locate', item: item.id } },
+      el('span', { class: 'pin', 'aria-hidden': 'true' }, String(number)),
+      body,
+    );
+  }
   if (!item.tick) return el('div', { class: 'item bullet' }, el('span', { class: 'dot', 'aria-hidden': 'true' }), body);
   if (step) return el('div', { class: 'item step' }, el('span', { class: 'step-number' }, String(step)), body);
   return el(
@@ -25,7 +33,7 @@ function itemRow(item, values, step) {
   );
 }
 
-export function sectionBlock(section, values, steps = false) {
+export function sectionBlock(section, values, steps = false, numbers = new Map()) {
   let step = 0;
   return el(
     'section',
@@ -44,7 +52,7 @@ export function sectionBlock(section, values, steps = false) {
     el(
       'div',
       { class: 'items' },
-      section.items.map((item) => itemRow(item, values, steps && item.tick ? ++step : 0)),
+      section.items.map((item) => itemRow(item, values, steps && item.tick ? ++step : 0, numbers.get(item.id))),
     ),
   );
 }

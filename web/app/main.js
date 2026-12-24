@@ -3,7 +3,7 @@ import { inline, refreshCalcs, useDocuments } from './markup.js';
 import { renderOverview } from './overview.js';
 import { renderReading } from './reading.js';
 import { markKept, renderResources } from './resources.js';
-import { renderSearch } from './search.js';
+import { related, renderSearch } from './search.js';
 import { openPage } from './viewer.js';
 import { refreshRound, renderRound } from './round.js';
 import { createStore, isEmpty, progress } from './store.js';
@@ -39,6 +39,14 @@ function app(bundle) {
       button.textContent = sourcesShown ? 'Bronnen verbergen' : 'Bronnen tonen';
       button.setAttribute('aria-pressed', String(sourcesShown));
     }
+  }
+
+  function canOpen(guide) {
+    return guide.kind === 'reference' || Boolean(store.waiting(guide.id));
+  }
+
+  function more(words) {
+    return related(bundle, words, canOpen, shown.guide?.id);
   }
 
   function values(scope, name) {
@@ -128,9 +136,9 @@ function app(bundle) {
     if (shown.kind === 'overview' && !['', '#/'].includes(location.hash)) history.replaceState(null, '', '#/');
     shownHash = location.hash;
     if (shown.round) view.replaceChildren(renderRound(shown.guide, shown.round, guides, store, values));
-    else if (shown.guide) view.replaceChildren(renderReading(shown.guide, values));
+    else if (shown.guide) view.replaceChildren(renderReading(shown.guide, values, more));
     else if (shown.kind === 'resources') view.replaceChildren(renderResources(bundle));
-    else if (shown.kind === 'search') view.replaceChildren(renderSearch(bundle, (guide) => guide.kind === 'reference' || Boolean(store.waiting(guide.id))));
+    else if (shown.kind === 'search') view.replaceChildren(renderSearch(bundle, canOpen));
     else view.replaceChildren(renderOverview(bundle, guides, store));
     if (shown.kind === 'resources') markKept(view).catch(() => {});
     showSources();
@@ -173,15 +181,20 @@ function app(bundle) {
     setBar();
   }
 
-  function openHit(guideId, sectionId) {
+  function openHit(guideId, sectionId, itemId) {
     const guide = guides.get(guideId);
     const round = guide.kind === 'checklist' ? store.waiting(guide.id) : null;
     if (guide.kind === 'checklist' && !round) return;
     go(round ? `#/round/${round.id}` : `#/read/${guide.id}`);
-    view.querySelector(`section[data-section="${sectionId}"]`)?.scrollIntoView({ block: 'start' });
+    const van = view.querySelector('.van3d');
+    if (van && itemId && guide.sections.some((section) => section.items.some((item) => item.id === itemId && item.at))) {
+      van.select(itemId);
+    } else {
+      view.querySelector(`section[data-section="${sectionId}"]`)?.scrollIntoView({ block: 'start' });
+    }
   }
 
-  function act({ action, guide, round, section, doc, page }) {
+  function act({ action, guide, round, section, doc, page, item }) {
     if (action === 'open') {
       go(`#/round/${round}`);
     } else if (action === 'new') {
@@ -193,7 +206,9 @@ function app(bundle) {
     } else if (action === 'search') {
       go(SEARCH);
     } else if (action === 'hit') {
-      openHit(guide, section);
+      openHit(guide, section, item);
+    } else if (action === 'locate') {
+      view.querySelector('.van3d')?.select(item);
     } else if (action === 'page') {
       const found = bundle.resources.find((entry) => entry.id === doc);
       if (found) openPage(found, Number(page));
@@ -238,6 +253,9 @@ function app(bundle) {
     if ((event.key === ' ' || event.key === 'Enter') && event.target.matches('.item.tick')) {
       event.preventDefault();
       toggle(event.target);
+    } else if ((event.key === ' ' || event.key === 'Enter') && event.target.matches('.item.place')) {
+      event.preventDefault();
+      act(event.target.dataset);
     }
   });
 

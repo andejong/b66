@@ -638,6 +638,122 @@ a.quiet {
   overflow: hidden;
 }
 
+.van3d {
+  margin: 14px 0 4px;
+}
+
+.van-views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.van-views .quiet {
+  min-height: 38px;
+  padding: 6px 14px;
+}
+
+.van-canvas {
+  display: block;
+  width: 100%;
+  height: clamp(300px, 60vw, 540px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+  touch-action: none;
+  cursor: grab;
+}
+
+.van3d .hint {
+  margin: 6px 0 0;
+}
+
+.van-info {
+  min-height: 64px;
+  margin-top: 10px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--info);
+}
+
+.van-info p {
+  margin: 0;
+}
+
+.van-section {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.van-text {
+  font-weight: 600;
+}
+
+.van-detail {
+  color: var(--muted);
+  font-size: 14.5px;
+}
+
+.van-sources {
+  margin-top: 6px !important;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.van-info .refs {
+  display: inline;
+}
+
+.van-info .van-sources .ref {
+  margin-left: 0;
+}
+
+.van-more {
+  margin: 14px 0 2px;
+  font-size: 16px;
+}
+
+.van-label {
+  margin: 10px 0 6px !important;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.van-links {
+  gap: 6px;
+}
+
+.van-links .row {
+  padding: 8px 12px;
+  background: var(--panel);
+}
+
+.item.place {
+  cursor: pointer;
+}
+
+.item.place:focus-visible {
+  border-radius: 6px;
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.pin {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  margin-top: -1px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 13px;
+  font-weight: 600;
+}
+
 .viewer {
   width: 100vw;
   max-width: none;
@@ -1051,7 +1167,8 @@ a.quiet {
   }
 
   .search-open,
-  .viewer {
+  .viewer,
+  .van3d {
     display: none;
   }
 

@@ -1,8 +1,18 @@
 {
  "vehicle": "Bürstner B66 C 600",
  "source": "Bronnen: **p.** = Gebruiksaanwijzing Bürstner B66 C, nummer onderaan de bladzijde; **gegevens p.** = Prijslijst en technische gegevens B66, 2027. Regels zonder p. zijn algemene camperpraktijk. De boekjes van basisvoertuig en apparaten blijven leidend.",
- "version": "Versie 10 december 2026",
+ "version": "Versie 24 december 2026",
  "changes": [
+  {
+   "date": "24 december 2026",
+   "lines": [
+    "Nieuw onder Naslag: Waar zit wat?, met de camper in 3D. Tik op een nummer, of op een regel, en je ziet waar het onderdeel zit.",
+    "Tik je een onderdeel aan, dan zie je eronder de bron en Meer over: de regels uit de andere lijsten en de bladzijden in de documenten over dat onderdeel.",
+    "Draaien met je vinger, knijpen om te zoomen, of kies Boven, Links, Rechts of Achter.",
+    "Zoek je bijvoorbeeld de gaskast, dan wijst de zoekfunctie hem ook in de 3D-camper aan.",
+    "De plekken zijn een schatting uit de handleiding en de plattegrond, tot de camper er is."
+   ]
+  },
   {
    "date": "10 december 2026",
    "lines": [
@@ -103,6 +113,8 @@
     86,
     87,
     88,
+    89,
+    90,
     92,
     93,
     94,
@@ -146,6 +158,7 @@
     142,
     143,
     144,
+    145,
     149,
     150,
     151,
@@ -265,7 +278,7 @@
    "text": "resources/text/fuel-tank-blog-cbd787e118.json"
   }
  ],
- "hash": "0a416305d1",
+ "hash": "cdb817c298",
  "guides": [
   {
    "id": "packing",
@@ -301,7 +314,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0adc52113d",
@@ -317,7 +332,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1ed5a131b5",
@@ -332,7 +349,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "cd754ba9a8",
@@ -347,7 +366,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "78692569ee",
@@ -362,7 +383,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "543607f9c5",
@@ -379,7 +402,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "5dae0f6b73",
@@ -395,7 +420,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -422,7 +449,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d051a53d7e",
@@ -430,7 +459,9 @@
        "text": "Servies, bestek, pannen en koffiezetter",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0390ef837b",
@@ -438,7 +469,9 @@
        "text": "Aansteker of lucifers voor de kookplaat",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f51c20fa69",
@@ -446,7 +479,9 @@
        "text": "Afwasspullen, theedoeken en vuilniszakken",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "6bc3485092",
@@ -454,7 +489,9 @@
        "text": "Koeltas of koelelementen voor onderweg",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -472,7 +509,9 @@
        "text": "Beddengoed of slaapzakken, kussens en hoeslakens",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b6b6ab94b3",
@@ -480,7 +519,9 @@
        "text": "Handdoeken en washandjes",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "486eaba55d",
@@ -488,7 +529,9 @@
        "text": "Toiletspullen en medicijnen",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "32e8233829",
@@ -503,7 +546,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "61fc5710dd",
@@ -511,7 +556,9 @@
        "text": "Regenjas, warme trui, slippers en stevige schoenen",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d09146e6ae",
@@ -519,7 +566,9 @@
        "text": "Zonnebrand en muggenmiddel",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -537,7 +586,9 @@
        "text": "Campingstoelen en tafel",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f7ab31b8b1",
@@ -545,7 +596,9 @@
        "text": "Mat voor de deur",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "48c1b55992",
@@ -555,7 +608,9 @@
         "Oprijblokken zitten niet bij de camper (p. 49)."
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "2a583a04b2",
@@ -563,7 +618,9 @@
        "text": "Luifelzwengel, hamer en haringen",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1a2734dec3",
@@ -571,7 +628,9 @@
        "text": "Zaklamp of hoofdlamp",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -598,7 +657,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d0bab8d25f",
@@ -613,7 +674,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9de852335c",
@@ -628,7 +691,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9dea25c170",
@@ -643,7 +708,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c05287acdc",
@@ -659,7 +726,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "fe5d055e9e",
@@ -667,7 +736,9 @@
        "text": "Klein gereedschap, tape en kabelbinders",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -694,7 +765,9 @@
          ]
         }
        ],
-       "optional": true
+       "optional": true,
+       "at": null,
+       "find": null
       },
       {
        "id": "9a930f1361",
@@ -702,7 +775,9 @@
        "text": "Fietspomp, plakset en helmen",
        "detail": [],
        "refs": [],
-       "optional": true
+       "optional": true,
+       "at": null,
+       "find": null
       },
       {
        "id": "0fb23a9ac0",
@@ -712,7 +787,9 @@
         "Alles wat later bijkomt, verlaagt de ruimte voor bagage (p. 25)."
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0998b130f4",
@@ -720,7 +797,9 @@
        "text": "Opladers voor telefoon en tablet, powerbank",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ffad8b7e01",
@@ -728,7 +807,9 @@
        "text": "Tv met kabel",
        "detail": [],
        "refs": [],
-       "optional": true
+       "optional": true,
+       "at": null,
+       "find": null
       },
       {
        "id": "18899ff631",
@@ -736,7 +817,9 @@
        "text": "Boeken en spelletjes",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -766,7 +849,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "a50ca5a9c8",
@@ -774,7 +859,9 @@
        "text": "Bril, zonnebril en pinpas",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     }
@@ -806,7 +893,9 @@
        "text": "Hoogte {=height_m|2,75} m   ·   breedte {=width_m|2,05} m   ·   lengte {=length_m|5,99} m   ·   pechhulp tel. {=roadside_phone:16}",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b84d4a8088",
@@ -814,7 +903,9 @@
        "text": "Maximaal gewicht {=max_mass_kg:8|3.500} kg   ·   vooras {=front_axle_kg:8} kg   ·   achteras {=rear_axle_kg:8} kg",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9b58d30992",
@@ -822,7 +913,9 @@
        "text": "Bandenspanning koud en beladen: voor {=tyre_front_bar} bar   ·   achter {=tyre_rear_bar} bar   ·   gasregelaar met crashbeveiliging: {=gas_crash_protection:5}",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -856,7 +949,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f8939dc1a5",
@@ -873,7 +968,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c80251bedf",
@@ -891,7 +988,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b1ce9c12b0",
@@ -906,7 +1005,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "919625dc30",
@@ -924,7 +1025,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "278b46b844",
@@ -932,7 +1035,9 @@
        "text": "Verwarming en airco werken, naar het seizoen",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "6973d7bee7",
@@ -947,7 +1052,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "07cbdccfc7",
@@ -962,7 +1069,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -992,7 +1101,9 @@
        "text": "Opstap, deuren, ramen, dakluiken en sloten werken",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "5671501b03",
@@ -1000,7 +1111,9 @@
        "text": "Afdekking van de verwarmingsuitlaat eraf",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "25dd5fa21d",
@@ -1015,7 +1128,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "575151a406",
@@ -1023,7 +1138,9 @@
        "text": "Binnenlicht, stopcontacten en apparaten werken",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "28e6f5430b",
@@ -1040,7 +1157,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "da0ec8bc21",
@@ -1048,7 +1167,9 @@
        "text": "Verwarming, boiler, kookplaat, koelkast getest",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "205bfcdeda",
@@ -1056,7 +1177,9 @@
        "text": "Afvalwaterkraan en toilet werken",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "142931c7d4",
@@ -1071,7 +1194,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -1098,7 +1223,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ec3c87fddb",
@@ -1115,7 +1242,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "af954fd3df",
@@ -1134,7 +1263,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "aaa5c51be7",
@@ -1151,7 +1282,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "171779dced",
@@ -1169,7 +1302,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -1196,7 +1331,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ad5c3342b3",
@@ -1211,7 +1348,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "177e363d4c",
@@ -1219,7 +1358,9 @@
        "text": "Oprijblokken, hamer en haringen, zaklamp aan boord",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "8d1379dec0",
@@ -1236,7 +1377,9 @@
          ]
         }
        ],
-       "optional": true
+       "optional": true,
+       "at": null,
+       "find": null
       },
       {
        "id": "53bc885330",
@@ -1251,7 +1394,9 @@
          ]
         }
        ],
-       "optional": true
+       "optional": true,
+       "at": null,
+       "find": null
       },
       {
        "id": "8bf5b09b0b",
@@ -1270,7 +1415,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "783b7e3acd",
@@ -1285,7 +1432,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -1310,7 +1459,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "6a178092ad",
@@ -1318,7 +1469,9 @@
        "text": "Pechhulpnummer en gebruiksaanwijzingen aan boord",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "413424ae53",
@@ -1335,7 +1488,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f126a66f2d",
@@ -1350,7 +1505,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "774021cbfb",
@@ -1365,7 +1522,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "2f8858d1a2",
@@ -1380,7 +1539,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     }
@@ -1414,7 +1575,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f9a5056e7b",
@@ -1429,7 +1592,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "87df5e4e24",
@@ -1444,7 +1609,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "094602cbf6",
@@ -1462,7 +1629,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "861bf51be7",
@@ -1477,7 +1646,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "471d5a5054",
@@ -1494,7 +1665,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c2262eea4b",
@@ -1511,7 +1684,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "63eaf0e1aa",
@@ -1529,7 +1704,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e83ef0dc08",
@@ -1544,7 +1721,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9a4e46d878",
@@ -1559,7 +1738,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "a1777a222b",
@@ -1574,7 +1755,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9768c2e353",
@@ -1591,7 +1774,9 @@
          ]
         }
        ],
-       "optional": true
+       "optional": true,
+       "at": null,
+       "find": null
       },
       {
        "id": "81f0ee96fa",
@@ -1599,7 +1784,9 @@
        "text": "Starlink (schotel en modem) ingepakt en opgeborgen",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c144d80ac8",
@@ -1614,7 +1801,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -1642,7 +1831,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "bff460db2e",
@@ -1657,7 +1848,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0c225c3750",
@@ -1674,7 +1867,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "dce0e033ef",
@@ -1690,7 +1885,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -1722,7 +1919,9 @@
          ]
         }
        ],
-       "optional": true
+       "optional": true,
+       "at": null,
+       "find": null
       },
       {
        "id": "bb47023abe",
@@ -1739,7 +1938,9 @@
          ]
         }
        ],
-       "optional": true
+       "optional": true,
+       "at": null,
+       "find": null
       },
       {
        "id": "3e55d44753",
@@ -1754,7 +1955,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9fd2419b37",
@@ -1771,7 +1974,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "083dcbb313",
@@ -1788,7 +1993,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1bf21137b8",
@@ -1804,7 +2011,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9253850f11",
@@ -1820,7 +2029,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "35d23feb87",
@@ -1828,7 +2039,9 @@
        "text": "Poten van het levelsysteem ingetrokken",
        "detail": [],
        "refs": [],
-       "optional": true
+       "optional": true,
+       "at": null,
+       "find": null
       },
       {
        "id": "cc19e654fd",
@@ -1843,7 +2056,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ada50b52a4",
@@ -1851,7 +2066,9 @@
        "text": "Banden zien er goed uit; niets onder of achter de camper; plek leeg achtergelaten",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "fbe4ea98b3",
@@ -1859,7 +2076,9 @@
        "text": "Campingmeubels en mat binnen en vastgezet",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0d21543a5d",
@@ -1874,7 +2093,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "dfa71d6414",
@@ -1889,7 +2110,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e63b298b40",
@@ -1904,7 +2127,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -1929,7 +2154,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d54a9c01cd",
@@ -1944,7 +2171,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "8d5b79efe0",
@@ -1959,7 +2188,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "7cc30f8ac3",
@@ -1967,7 +2198,9 @@
        "text": "Hoofdsteunen (p. 45), spiegels en navigatie ingesteld",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "3e30b71b46",
@@ -1984,7 +2217,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "58b4168d2b",
@@ -1999,7 +2234,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "a3228941fb",
@@ -2018,7 +2255,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f6369aba0a",
@@ -2033,7 +2272,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -2058,7 +2299,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e954022210",
@@ -2073,7 +2316,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "afdd74fc49",
@@ -2088,7 +2333,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "85254f5d8d",
@@ -2103,7 +2350,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "731cd58c04",
@@ -2118,7 +2367,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     }
@@ -2154,7 +2405,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "13eea96a3c",
@@ -2162,7 +2415,9 @@
        "text": "Poten van het levelsysteem uitgezet",
        "detail": [],
        "refs": [],
-       "optional": true
+       "optional": true,
+       "at": null,
+       "find": null
       },
       {
        "id": "327dbf703e",
@@ -2179,7 +2434,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c8c9b188b8",
@@ -2194,7 +2451,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -2220,7 +2479,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1bdc3c5240",
@@ -2237,7 +2498,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b5b7e1ec9c",
@@ -2252,7 +2515,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "5377f34842",
@@ -2268,7 +2533,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "17a59b3007",
@@ -2285,7 +2552,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -2312,7 +2581,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "7dbecce18f",
@@ -2329,7 +2600,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1862c8a61f",
@@ -2346,7 +2619,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1a159016df",
@@ -2354,7 +2629,9 @@
        "text": "Ruimte boven en naast de luifel vrij van takken",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "8113d3c8d6",
@@ -2364,7 +2641,9 @@
         "Bij wind, regen of weggaan: luifel in. Zie het boekje van de luifel; de handleiding van de camper beschrijft hem niet."
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "26a94e14cd",
@@ -2372,7 +2651,9 @@
        "text": "Starlink neergezet met vrij zicht op de lucht",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -2397,7 +2678,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "bdc35308d7",
@@ -2413,7 +2696,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "228c0da9f8",
@@ -2430,7 +2715,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "471890cae3",
@@ -2447,7 +2734,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "622219a4a8",
@@ -2462,7 +2751,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d4a3d9b3a6",
@@ -2478,7 +2769,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "3b108af58f",
@@ -2488,7 +2781,9 @@
         "Hor helemaal open voordat de schuifdeur dichtgaat (p. 51)."
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e8d4f0a101",
@@ -2503,7 +2798,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -2528,7 +2825,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "7c497cf230",
@@ -2544,7 +2843,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0178816a74",
@@ -2561,7 +2862,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "18b25cbcbb",
@@ -2578,7 +2881,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "2792a48168",
@@ -2593,7 +2898,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c4dc8b3158",
@@ -2608,7 +2915,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1756401e87",
@@ -2623,7 +2932,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -2648,7 +2959,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c919b9df99",
@@ -2663,7 +2976,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b477d14d89",
@@ -2679,7 +2994,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "3893e8c663",
@@ -2694,7 +3011,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "a58f412298",
@@ -2709,7 +3028,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "38fecda334",
@@ -2724,7 +3045,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     }
@@ -2760,7 +3083,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "403cf93fb2",
@@ -2775,7 +3100,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e1018f2088",
@@ -2792,7 +3119,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ca9e65998e",
@@ -2807,7 +3136,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ff1ab965ee",
@@ -2824,7 +3155,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -2856,7 +3189,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "daf42284b0",
@@ -2873,7 +3208,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "82b0c42fd4",
@@ -2890,7 +3227,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e08b536c79",
@@ -2905,7 +3244,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -2935,7 +3276,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "56ac79f821",
@@ -2951,7 +3294,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "652e8308dd",
@@ -2966,7 +3311,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "059bd5f2a8",
@@ -2983,7 +3330,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ba15e9a6fa",
@@ -2999,7 +3348,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ddf92d157a",
@@ -3014,7 +3365,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e1afe9e45c",
@@ -3029,7 +3382,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f7310937e5",
@@ -3044,7 +3399,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "58d983e5bf",
@@ -3061,7 +3418,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "6dc32ed08e",
@@ -3076,7 +3435,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "acad9b8f40",
@@ -3091,7 +3452,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -3117,7 +3480,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "fe80b82333",
@@ -3135,7 +3500,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "03bc38eefe",
@@ -3152,7 +3519,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "91329786f2",
@@ -3168,7 +3537,9 @@
          ]
         }
        ],
-       "optional": true
+       "optional": true,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -3193,7 +3564,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c14135d2c8",
@@ -3209,7 +3582,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -3236,7 +3611,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "5838b4ee84",
@@ -3251,7 +3628,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "815e13ab55",
@@ -3267,7 +3646,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "23cda99148",
@@ -3282,7 +3663,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "54519e3345",
@@ -3299,7 +3682,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b6e1a1e7a5",
@@ -3314,7 +3699,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -3340,7 +3727,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "87552e0733",
@@ -3355,7 +3744,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "33fc889fb8",
@@ -3370,7 +3761,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "cf3682b821",
@@ -3385,7 +3778,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "de4f304472",
@@ -3400,7 +3795,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     }
@@ -3434,7 +3831,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "23c654819e",
@@ -3451,7 +3850,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b090f362db",
@@ -3459,7 +3860,9 @@
        "text": "Van het kentekenbewijs of zelf gemeten: hoogte {=height_m|2,75} m, breedte {=width_m|2,05} m, lengte {=length_m|5,99} m",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ba0b2ced2d",
@@ -3474,7 +3877,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -3499,7 +3904,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "7bbbea1bda",
@@ -3507,7 +3914,9 @@
        "text": "Vooras {=front_axle_kg:8} kg en achteras {=rear_axle_kg:8} kg, van het kentekenbewijs",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0dba8db8a4",
@@ -3522,7 +3931,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "4ed7287a87",
@@ -3537,7 +3948,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "cd505d3d6b",
@@ -3552,7 +3965,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e805f7188d",
@@ -3567,7 +3982,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "652e4740ac",
@@ -3582,7 +3999,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -3607,7 +4026,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "68f5f5816c",
@@ -3615,7 +4036,9 @@
        "text": "De dieselverwarming stookt uit dezelfde tank als de motor",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "2c36427a96",
@@ -3631,7 +4054,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "935c155049",
@@ -3647,7 +4072,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "3d4f0b34d5",
@@ -3662,7 +4089,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "aa31c85987",
@@ -3670,7 +4099,9 @@
        "text": "Met de dieselverwarming en de compressorkoelkast is gas er alleen voor de kookplaat",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -3696,7 +4127,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "5d23e0b356",
@@ -3717,7 +4150,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "2af4568c5f",
@@ -3732,7 +4167,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -3757,7 +4194,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "7033e9b186",
@@ -3772,7 +4211,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "8425a67415",
@@ -3787,7 +4228,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -3812,7 +4255,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "79c2236bb0",
@@ -3828,7 +4273,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e0cb404e0a",
@@ -3844,7 +4291,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "23eba052bf",
@@ -3852,7 +4301,9 @@
        "text": "Het boekje van de Fiat bij de camper gaat voor; de Fiat-handleiding van 2015 bij Documenten is van een ouder model",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -3877,7 +4328,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -3895,7 +4348,9 @@
        "text": "Pechhulp tel. {=roadside_phone:16}",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0a34ac1d1a",
@@ -3903,7 +4358,679 @@
        "text": "Garantie vanaf {=warranty_start:10}",
        "detail": [],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "where",
+   "kind": "reference",
+   "title": "Waar zit wat?",
+   "lead": "Waar elk onderdeel zit. Tik een onderdeel aan in de 3D-weergave, of zoek het op. Links en rechts zijn gezien in de rijrichting.",
+   "next": null,
+   "sections": [
+    {
+     "id": "09ff2abc5a",
+     "title": "Binnen",
+     "number": 1,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "dddc56d189",
+       "tick": false,
+       "text": "Watertank: rechts achterin, achter twee luiken",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          122,
+          145
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        5.15,
+        1.7,
+        0.75
+       ],
+       "find": [
+        "watertank"
+       ]
+      },
+      {
+       "id": "e654a32de1",
+       "tick": false,
+       "text": "Aftapgreep watertank: op de watertank",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          124
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        4.75,
+        1.8,
+        0.62
+       ],
+       "find": [
+        "draaigreep",
+        "aftapgreep",
+        "watertank leeg"
+       ]
+      },
+      {
+       "id": "2e0ad14219",
+       "tick": false,
+       "text": "Veiligheids-/aftapventiel boiler: in de zitkist achter de bestuurdersstoel",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          109
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        2.8,
+        0.4,
+        0.62
+       ],
+       "find": [
+        "boilerventiel",
+        "aftapventiel"
+       ]
+      },
+      {
+       "id": "0ac3b73e7e",
+       "tick": false,
+       "text": "Gaskast: links achterin",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          145
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        5.45,
+        0.35,
+        0.75
+       ],
+       "find": [
+        "gaskast"
+       ]
+      },
+      {
+       "id": "bb7f2aced6",
+       "tick": false,
+       "text": "Gasflessen en gasregelaar: in de gaskast",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          83,
+          84
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        5.65,
+        0.55,
+        0.92
+       ],
+       "find": [
+        "gasfles",
+        "gasregelaar"
+       ]
+      },
+      {
+       "id": "f13cc4a3f5",
+       "tick": false,
+       "text": "Gasafsluitkranen: links achterin",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          84
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        5.1,
+        0.55,
+        0.88
+       ],
+       "find": [
+        "gasafsluitkra",
+        "gaskraan",
+        "afsluitkraan"
+       ]
+      },
+      {
+       "id": "75ae683a69",
+       "tick": false,
+       "text": "Zekeringenkast 230 V met aardlekschakelaar: in de zitkist achter de bestuurdersstoel",
+       "detail": [
+        "Zit achter de meubeldeur (p. 101)."
+       ],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          101
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        2.7,
+        0.85,
+        0.7
+       ],
+       "find": [
+        "aardlek",
+        "beveiligingsautomaat",
+        "zekeringenkast"
+       ]
+      },
+      {
+       "id": "3ebff016e2",
+       "tick": false,
+       "text": "Koelkast: rechts, voorin het keukenblok bij de schuifdeur",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          15
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        3.05,
+        1.75,
+        0.95
+       ],
+       "find": [
+        "koelkast"
+       ]
+      },
+      {
+       "id": "f29265c478",
+       "tick": false,
+       "text": "Kookplaat en spoelbak: rechts, in het keukenblok achter de koelkast",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          15
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        3.7,
+        1.75,
+        1.42
+       ],
+       "find": [
+        "kookplaat",
+        "kooktoestel",
+        "spoelbak"
+       ]
+      },
+      {
+       "id": "856172ac2c",
+       "tick": false,
+       "text": "Toilet en wasruimte: links, tussen de zitbank en het bed",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          15
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        4.0,
+        0.35,
+        0.95
+       ],
+       "find": [
+        "toilet",
+        "cassette",
+        "wasruimte"
+       ]
+      },
+      {
+       "id": "255615e654",
+       "tick": false,
+       "text": "Slaapdak: boven in het dak; ontgrendelknop in de uitsparing",
+       "detail": [
+        "Twee gordelsloten open, knop 2 seconden in, dan het dak omhoog duwen (p. 76)."
+       ],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          75
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        2.1,
+        1.0,
+        2.62
+       ],
+       "find": [
+        "slaapdak"
+       ]
+      },
+      {
+       "id": "136783b947",
+       "tick": false,
+       "text": "Dakluik: in het slaapdak, met een slinger",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          76
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        3.2,
+        1.0,
+        2.74
+       ],
+       "find": [
+        "dakluik"
+       ]
+      },
+      {
+       "id": "d999765cba",
+       "tick": false,
+       "text": "Schakelaar opstap: rechtsonder bij de schuifdeur",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          35
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        2.05,
+        1.95,
+        0.7
+       ],
+       "find": [
+        "opstap"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f3b915300f",
+     "title": "Buiten",
+     "number": 2,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "5032f18a5e",
+       "tick": false,
+       "text": "Wandschoorsteen verwarming: linkerzijwand",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          112
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        2.9,
+        0.0,
+        0.85
+       ],
+       "find": [
+        "schoorsteen"
+       ]
+      },
+      {
+       "id": "2cbe638692",
+       "tick": false,
+       "text": "Aftapkraan afvalwater: linkerkant, net onder de bodem",
+       "detail": [
+        "Openen met de sleutel op het vierkant, een kwartslag (p. 127)."
+       ],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          127
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        3.9,
+        0.2,
+        0.4
+       ],
+       "find": [
+        "afvalwater"
+       ]
+      },
+      {
+       "id": "9cb5a71b9e",
+       "tick": false,
+       "text": "Elektrische opstap: rechts, bij de schuifdeur",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          35
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        2.4,
+        2.05,
+        0.42
+       ],
+       "find": [
+        "opstap"
+       ]
+      },
+      {
+       "id": "8a0e9e67b5",
+       "tick": false,
+       "text": "Luifel: rechterkant van de camper",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "gegevens",
+         "pages": [
+          14
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        3.3,
+        2.12,
+        2.42
+       ],
+       "find": [
+        "luifel"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "196a0ca095",
+     "title": "Cabine en basisvoertuig",
+     "number": 3,
+     "info": false,
+     "wide": false,
+     "notes": [],
+     "items": [
+      {
+       "id": "5b63c159ca",
+       "tick": false,
+       "text": "Elektroblok: onder de bestuurdersstoel",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          92
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        1.45,
+        0.4,
+        0.65
+       ],
+       "find": [
+        "elektroblok"
+       ]
+      },
+      {
+       "id": "76a3d3801c",
+       "tick": false,
+       "text": "Accu-scheidingsschakelaar: op het elektroblok, onder de bestuurdersstoel",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          89,
+          92
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        1.65,
+        0.25,
+        0.78
+       ],
+       "find": [
+        "scheidingsschakelaar"
+       ]
+      },
+      {
+       "id": "986643bef9",
+       "tick": false,
+       "text": "Laadbooster: onder de bestuurdersstoel, naast het elektroblok",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          90
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        1.3,
+        0.65,
+        0.55
+       ],
+       "find": [
+        "laadbooster",
+        "booster"
+       ]
+      },
+      {
+       "id": "f3738569f8",
+       "tick": false,
+       "text": "Woonaccu: onder de bijrijdersstoel",
+       "detail": [
+        "De zekeringen van deze accu zitten in de console van die stoel (p. 100)."
+       ],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          88
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        1.45,
+        1.65,
+        0.65
+       ],
+       "find": [
+        "woonaccu"
+       ]
+      },
+      {
+       "id": "379088a649",
+       "tick": false,
+       "text": "Startaccu: in de vloer tussen de voorstoelen, onder een afdekking",
+       "detail": [
+        "De zekeringen zitten er vlakbij (p. 100)."
+       ],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          100
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        1.45,
+        1.02,
+        0.55
+       ],
+       "find": [
+        "startaccu"
+       ]
+      },
+      {
+       "id": "04f0716027",
+       "tick": false,
+       "text": "Dieselvulopening: buiten, links voor",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          46
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        1.95,
+        -0.01,
+        1.05
+       ],
+       "find": [
+        "diesel getankt",
+        "dieseltank",
+        "tanken"
+       ]
+      },
+      {
+       "id": "fe699080dd",
+       "tick": false,
+       "text": "AdBlue-vulopening: onder de dieselvulopening, blauwe dop",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "",
+         "pages": [
+          46
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        1.95,
+        -0.01,
+        0.82
+       ],
+       "find": [
+        "adblue"
+       ]
+      },
+      {
+       "id": "b8e5e25442",
+       "tick": false,
+       "text": "Fix&Go bandenreparatieset: voorin in de cabine",
+       "detail": [],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          213
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        1.0,
+        1.55,
+        0.62
+       ],
+       "find": [
+        "bandenreparatie",
+        "fix&go",
+        "reparatieset"
+       ]
+      },
+      {
+       "id": "91c5876184",
+       "tick": false,
+       "text": "Sleepoog: in de gereedschapstas onder de bijrijdersstoel",
+       "detail": [
+        "Geen gereedschapstas? Dan ligt het bij de boordpapieren (fiat p. 239)."
+       ],
+       "refs": [
+        {
+         "cite": "fiat",
+         "pages": [
+          239
+         ]
+        }
+       ],
+       "optional": false,
+       "at": [
+        1.65,
+        1.35,
+        0.52
+       ],
+       "find": [
+        "sleepoog",
+        "slepen"
+       ]
       }
      ]
     }
@@ -3950,7 +5077,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c16f475b4c",
@@ -3965,7 +5094,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "bca9857da5",
@@ -3980,7 +5111,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "480f1848a5",
@@ -3995,7 +5128,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d81d9933f2",
@@ -4013,7 +5148,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "5b74a49b47",
@@ -4028,7 +5165,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "8e994e52c9",
@@ -4043,7 +5182,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c70cb951d2",
@@ -4060,7 +5201,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "42504da6d4",
@@ -4075,7 +5218,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "722368ef65",
@@ -4090,7 +5235,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -4116,7 +5263,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1bdc3c5240",
@@ -4131,7 +5280,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ded8841dcd",
@@ -4146,7 +5297,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "5ac5216f53",
@@ -4161,7 +5314,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f5a4ac572b",
@@ -4176,7 +5331,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b7dfb7ebba",
@@ -4191,7 +5348,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c5f9a351fa",
@@ -4206,7 +5365,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0f0c708465",
@@ -4223,7 +5384,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e6ea2a48a0",
@@ -4238,7 +5401,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "190809ad0b",
@@ -4253,7 +5418,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "bf4599f1ba",
@@ -4268,7 +5435,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -4294,7 +5463,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "96300ec9d7",
@@ -4309,7 +5480,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "69c528973b",
@@ -4325,7 +5498,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c13384c3a1",
@@ -4343,7 +5518,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "eda5029bbd",
@@ -4358,7 +5535,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0d547e6569",
@@ -4374,7 +5553,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f1f0c2e49a",
@@ -4390,7 +5571,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0bf4290a01",
@@ -4405,7 +5588,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "a0d218be21",
@@ -4420,7 +5605,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "21e84e609f",
@@ -4435,7 +5622,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -4460,7 +5649,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0713a6808b",
@@ -4477,7 +5668,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0dbe5818b8",
@@ -4493,7 +5686,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b4787d799b",
@@ -4509,7 +5704,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1c7aa7ddf4",
@@ -4524,7 +5721,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "537c2b02d0",
@@ -4539,7 +5738,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1911b168f3",
@@ -4554,7 +5755,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "755c314928",
@@ -4569,7 +5772,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "a0cd539d34",
@@ -4584,7 +5789,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "adfeaab650",
@@ -4601,7 +5808,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "837f30bcbd",
@@ -4616,7 +5825,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b21370c475",
@@ -4631,7 +5842,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -4688,7 +5901,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "03a7f20b5c",
@@ -4698,7 +5913,9 @@
         "De handleiding noemt hier de gaskraan; die hoort bij de gasverwarming (p. 108)."
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "cc5c45b51b",
@@ -4713,7 +5930,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "a86d0e3a4b",
@@ -4728,7 +5947,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "114e6582ba",
@@ -4743,7 +5964,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "62cbdd1ab3",
@@ -4758,7 +5981,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "fe02064572",
@@ -4773,7 +5998,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f08cc4095a",
@@ -4788,7 +6015,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "92e96441b9",
@@ -4803,7 +6032,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "8bb970f0d6",
@@ -4818,7 +6049,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9121eca126",
@@ -4834,7 +6067,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f4b16bda13",
@@ -4849,7 +6084,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "22097aa0bb",
@@ -4864,7 +6101,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -4902,7 +6141,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "053b4d4238",
@@ -4917,7 +6158,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e3152b557c",
@@ -4932,7 +6175,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "58c5a897e2",
@@ -4947,7 +6192,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ed28489680",
@@ -4962,7 +6209,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "518a8a4bd6",
@@ -4977,7 +6226,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "cfe32ed77b",
@@ -4992,7 +6243,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "8c79959ae1",
@@ -5007,7 +6260,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "50ace88f64",
@@ -5022,7 +6277,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -5059,7 +6316,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "3fb4ee59d2",
@@ -5074,7 +6333,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d0e940091d",
@@ -5089,7 +6350,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d7bf79337d",
@@ -5104,7 +6367,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "264539a217",
@@ -5119,7 +6384,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0fd8c27e36",
@@ -5134,7 +6401,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "15225453a9",
@@ -5150,7 +6419,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d15b215cb7",
@@ -5165,7 +6436,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "72cdd80005",
@@ -5180,7 +6453,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -5217,7 +6492,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "003a12c9c1",
@@ -5232,7 +6509,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "fd66f6ad48",
@@ -5247,7 +6526,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "15b31a24ab",
@@ -5262,7 +6543,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d92fc8072a",
@@ -5279,7 +6562,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ea27861276",
@@ -5294,7 +6579,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "360a1f66c4",
@@ -5310,7 +6597,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "82ee4dbeb4",
@@ -5325,7 +6614,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d7b17b5f76",
@@ -5340,7 +6631,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c5487c4aed",
@@ -5356,7 +6649,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -5382,7 +6677,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "6c71852b23",
@@ -5398,7 +6695,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "410ad453cd",
@@ -5413,7 +6712,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "744261089a",
@@ -5429,7 +6730,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e9fe71797c",
@@ -5444,7 +6747,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e57c9e5d1a",
@@ -5459,7 +6764,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "4adb0ef194",
@@ -5474,7 +6781,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "48d892a750",
@@ -5489,7 +6798,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1adb3ea1c8",
@@ -5505,7 +6816,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -5530,7 +6843,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9bb2d04654",
@@ -5546,7 +6861,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "31bee8db07",
@@ -5561,7 +6878,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c56d020a6c",
@@ -5577,7 +6896,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1e7d48df48",
@@ -5592,7 +6913,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "27939f2bc2",
@@ -5607,7 +6930,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -5632,7 +6957,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "5d0c3ede2a",
@@ -5647,7 +6974,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "95fc9d9b0f",
@@ -5662,7 +6991,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "2873283186",
@@ -5677,7 +7008,9 @@
          ]
         }
        ],
-       "optional": true
+       "optional": true,
+       "at": null,
+       "find": null
       },
       {
        "id": "92e30f6970",
@@ -5693,7 +7026,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "86e10022c7",
@@ -5708,7 +7043,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b1197d35f4",
@@ -5723,7 +7060,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f5606bcf21",
@@ -5738,7 +7077,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "7518b3fcc3",
@@ -5753,7 +7094,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     }
@@ -5799,7 +7142,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0c11a7846c",
@@ -5814,7 +7159,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "216906994a",
@@ -5829,7 +7176,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d160aeff85",
@@ -5844,7 +7193,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "dc1bf2478f",
@@ -5859,7 +7210,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0931a109f9",
@@ -5874,7 +7227,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "5b55bf058e",
@@ -5889,7 +7244,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "a40d9a3b53",
@@ -5904,7 +7261,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "792090a2e1",
@@ -5919,7 +7278,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f65c90037d",
@@ -5936,7 +7297,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e40f164ce0",
@@ -5951,7 +7314,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "189761930e",
@@ -5966,7 +7331,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b5ae9bc910",
@@ -5981,7 +7348,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -6006,7 +7375,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c9f1214aa6",
@@ -6021,7 +7392,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d25c00ecd6",
@@ -6036,7 +7409,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "72e5bfd874",
@@ -6051,7 +7426,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f5fa3abd75",
@@ -6066,7 +7443,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "7758dbb876",
@@ -6082,7 +7461,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -6112,7 +7493,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b6883821b0",
@@ -6127,7 +7510,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "abf9c23b04",
@@ -6142,7 +7527,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b85db133c7",
@@ -6157,7 +7544,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "048bc54d04",
@@ -6172,7 +7561,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "cae0ed44f4",
@@ -6187,7 +7578,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "4a4119bba5",
@@ -6202,7 +7595,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1036a1c836",
@@ -6217,7 +7612,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -6247,7 +7644,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "5ead99331b",
@@ -6262,7 +7661,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d067ac0d9a",
@@ -6277,7 +7678,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "43fceb156b",
@@ -6292,7 +7695,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "13cb7ae754",
@@ -6307,7 +7712,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c283e8b60d",
@@ -6322,7 +7729,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9684aaf09d",
@@ -6337,7 +7746,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0a68f48a73",
@@ -6352,7 +7763,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9713dce635",
@@ -6367,7 +7780,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "172fa99596",
@@ -6382,7 +7797,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "6bf1146515",
@@ -6397,7 +7814,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e7da40fc36",
@@ -6412,7 +7831,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "add9aae1de",
@@ -6427,7 +7848,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "a10f859386",
@@ -6442,7 +7865,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9d87439abb",
@@ -6459,7 +7884,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "59365d9fa3",
@@ -6474,7 +7901,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -6499,7 +7928,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "57dca07fa7",
@@ -6514,7 +7945,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "c504ecd2bc",
@@ -6529,7 +7962,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "7039f31188",
@@ -6544,7 +7979,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "887ffeee70",
@@ -6559,7 +7996,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "18a5137f22",
@@ -6576,7 +8015,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -6601,7 +8042,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f2055a5620",
@@ -6616,7 +8059,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "8c40784c3a",
@@ -6631,7 +8076,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "a5bdff6d31",
@@ -6646,7 +8093,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "5a87a85a50",
@@ -6661,7 +8110,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "4fdb650460",
@@ -6676,7 +8127,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9f06c36429",
@@ -6691,7 +8144,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d6590018fc",
@@ -6708,7 +8163,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -6733,7 +8190,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "61ab9523a4",
@@ -6748,7 +8207,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "321d0e548c",
@@ -6763,7 +8224,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "49c1b90606",
@@ -6778,7 +8241,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     }
@@ -6815,7 +8280,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "43f595798a",
@@ -6830,7 +8297,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "5ae38b4695",
@@ -6846,7 +8315,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0e723b602b",
@@ -6862,7 +8333,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "2826170777",
@@ -6878,7 +8351,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -6898,7 +8373,9 @@
         "Gebrek aan de reminstallatie: meteen naar een geautoriseerde werkplaats (p. 155)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -6921,7 +8398,9 @@
         "Binnenlamp werkt helemaal niet: lamp, stekker of bedrading defect, naar de dealer (p. 155)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b0325aa3e7",
@@ -6932,7 +8411,9 @@
         "Het elektroblok zit onder de linkerstoel (p. 92)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f0e17e4971",
@@ -6943,7 +8424,9 @@
         "Betreed de opstap pas als hij helemaal is uitgeklapt (p. 35)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "eebdf35483",
@@ -6954,7 +8437,9 @@
         "De zekeringenkast zit in de zitkist achter de bestuurdersstoel (p. 101)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "570193c88b",
@@ -6972,7 +8457,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "8b500b4f7d",
@@ -6986,7 +8473,9 @@
         "Laadmodule in het elektroblok defect: naar de dealer (p. 156)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "cd9311a38d",
@@ -6997,7 +8486,9 @@
         "Scheidingsrelais in het elektroblok defect: naar de dealer (p. 156)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "fe98e699bf",
@@ -7020,7 +8511,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ba8b53b95b",
@@ -7032,7 +8525,9 @@
         "Beveiligingsautomaat uitgeslagen of laadmodule in het elektroblok defect: naar de dealer (p. 157)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ff3938be7e",
@@ -7045,7 +8540,9 @@
         "Dan de draaiknop minstens 3 seconden ingedrukt houden (p. 157)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9ecf248e07",
@@ -7057,7 +8554,9 @@
         "Stille verbruikers ontladen de accu (p. 157)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "72bc4644c1",
@@ -7068,7 +8567,9 @@
         "Scheidingsrelais in het elektroblok defect: naar de dealer (p. 157)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e54d94e810",
@@ -7080,7 +8581,9 @@
         "Zelf de fabrieksinstelling van die schakelaar niet veranderen: explosiegevaar (p. 93)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "849e7c223e",
@@ -7092,7 +8595,9 @@
         "Zonneregelaar defect: naar de dealer (p. 158)"
        ],
        "refs": [],
-       "optional": true
+       "optional": true,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7118,7 +8623,9 @@
         "Toestel defect: naar de dealer (p. 158)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7139,7 +8646,9 @@
         "Ontstekingsbeveiliging defect: naar de dealer (p. 159)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0f15d44a34",
@@ -7150,7 +8659,9 @@
         "Zo hoort hij: punt 5 mm boven de brander, hals hooguit 3 mm van de branderkrans (p. 159)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7183,7 +8694,9 @@
         "Tot die tijd: stekker uit het bedieningspaneel; de verwarming werkt dan zonder thermostaat (p. 159)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "83f2a2f7b6",
@@ -7195,7 +8708,9 @@
         "Woonaccu defect: laten laden of vervangen (p. 159)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "30984f8632",
@@ -7208,7 +8723,9 @@
         "Het ventiel zit in de zitkist achter de bestuurdersstoel (p. 126)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "2939e1aefc",
@@ -7218,7 +8735,9 @@
         "Rotor vervuild: de Truma-service raadplegen (p. 159)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "8eafb14c44",
@@ -7246,7 +8765,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7281,7 +8802,9 @@
         "Te weinig ventilatie: ventilatiesleuven vrijhouden, zo nodig naar de dealer (p. 161)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "cf6fa4bc28",
@@ -7293,7 +8816,9 @@
         "Accucapaciteit laag: accu laden (p. 161)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7313,7 +8838,9 @@
         "Lekkage: zoek de plek en klem de waterleidingen opnieuw vast (p. 163)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b61a41d875",
@@ -7331,7 +8858,9 @@
         "Elektroblok defect: naar de dealer (p. 163)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "8c336f251d",
@@ -7341,7 +8870,9 @@
         "Watertank leeg: drinkwater bijvullen (p. 163)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "47d93e1a4d",
@@ -7352,7 +8883,9 @@
         "Meetsonde defect: laten vervangen (p. 163)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b6eaee82e7",
@@ -7363,7 +8896,9 @@
         "Afvalwater alleen lozen op een aangewezen sanitairstation (p. 126)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1637dbefbe",
@@ -7373,7 +8908,9 @@
         "Camper staat niet horizontaal: horizontaal zetten (p. 163)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "8a92e73d00",
@@ -7384,7 +8921,9 @@
         "Douchekop verkalkt: in water met azijn ontkalken (alleen metaal) of de noppen wrijven (p. 163)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "602176c2dd",
@@ -7398,7 +8937,9 @@
         "Hoe: tank reinigen (p. 135), leidingen reinigen (p. 136), ontsmetten (p. 137)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7420,7 +8961,9 @@
         "Scharnieren van opbergkasten: smeren met zuurvrije en harsvrije synthetische olie (p. 164)"
        ],
        "refs": [],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     }
@@ -7455,7 +8998,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d2503d8512",
@@ -7472,7 +9017,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "4e098bde62",
@@ -7489,7 +9036,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "02d742d3bc",
@@ -7504,7 +9053,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "df78e666f0",
@@ -7521,7 +9072,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "6b90a74cf0",
@@ -7537,7 +9090,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "7113c3c94b",
@@ -7554,7 +9109,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "8db78c1ccd",
@@ -7569,7 +9126,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9fca7cbbcb",
@@ -7586,7 +9145,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1604876ae2",
@@ -7602,7 +9163,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7627,7 +9190,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0b84ae467d",
@@ -7644,7 +9209,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b0877efdf4",
@@ -7659,7 +9226,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7686,7 +9255,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7711,7 +9282,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "0ea1fe1a06",
@@ -7728,7 +9301,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "9858e39b81",
@@ -7745,7 +9320,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7770,7 +9347,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7797,7 +9376,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7822,7 +9403,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7859,7 +9442,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "f08f3222ca",
@@ -7874,7 +9459,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7902,7 +9489,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "3c0d17a132",
@@ -7919,7 +9508,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ea70e2462a",
@@ -7934,7 +9525,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "63913a7a7f",
@@ -7952,7 +9545,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -7979,7 +9574,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "2d1a877bbd",
@@ -7997,7 +9594,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "30588c7786",
@@ -8012,7 +9611,9 @@
          ]
         }
        ],
-       "optional": true
+       "optional": true,
+       "at": null,
+       "find": null
       },
       {
        "id": "1ebd23d5c3",
@@ -8027,7 +9628,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "56784fea75",
@@ -8043,7 +9646,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "843ba7bf0d",
@@ -8058,7 +9663,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -8085,7 +9692,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "78c7beb1a1",
@@ -8100,7 +9709,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "286154b0c8",
@@ -8115,7 +9726,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e0e559459a",
@@ -8133,7 +9746,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ded83a3ec9",
@@ -8148,7 +9763,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     }
@@ -8182,7 +9799,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d2a3658509",
@@ -8198,7 +9817,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ddac08ceb1",
@@ -8215,7 +9836,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "8e81737381",
@@ -8232,7 +9855,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -8257,7 +9882,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "d845dee269",
@@ -8272,7 +9899,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "92e8fce838",
@@ -8287,7 +9916,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "53a763a6b6",
@@ -8302,7 +9933,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "b6b657ea99",
@@ -8319,7 +9952,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "ad8b42b962",
@@ -8334,7 +9969,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "e1bc17230e",
@@ -8349,7 +9986,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -8374,7 +10013,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "164846272d",
@@ -8389,7 +10030,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "306bac679f",
@@ -8406,7 +10049,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     },
@@ -8431,7 +10076,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       },
       {
        "id": "1f704397d9",
@@ -8446,7 +10093,9 @@
          ]
         }
        ],
-       "optional": false
+       "optional": false,
+       "at": null,
+       "find": null
       }
      ]
     }
