@@ -50,6 +50,8 @@ One guide per file, `content/guides/NN-<id>.md`: the number sets the order, the 
 | `{p. N}` | Page reference: the printed page number in the manual. `(p. N)` in running text is checked by `refs` too. |
 | `{word p. N}` | Page reference to another document, `word` being its `cite` in `content/resources.json`: `{gegevens p. 12}` is page 12 of the 2027 data sheet. `(gegevens p. 12)` in running text is checked too. |
 | `{optional}` | Marks a line "indien aanwezig". |
+| `{@ x y z}` | Where a part sits in the van, in metres: `x` from the front bumper backwards, `y` from the left side to the right, `z` up from the ground (the floor is at 0.5). A reference guide with such lines shows them as numbered markers in a 3D view of the van. Moving a marker changes neither the line's identity nor its evidence rows. |
+| `{find word\|other words}` | Search words for a line with a position: tapping its marker lists the lines of other guides and the document pages that contain them, each at the start of a word. Without the mark the part's name is used. Like a position, it changes neither identity nor evidence. |
 | `{=name}`, `{=name:N}` | Fill-in field for a fact about the van, `N` characters wide (6 by default). In the app a name is one value shared by every guide and round that uses it; on paper it is a blank. |
 | `{~name}`, `{~name:N}` | Fill-in field that belongs to the round it is typed in, such as a weighing result. |
 | `{=name\|hint}`, `{=name:N\|hint}` | A field with a grey hint while it is empty, such as the data sheet's value. A hint never counts in a sum and does not change a line's identity; on paper it prints faintly in the blank. |

@@ -20,7 +20,7 @@ class ShapeTests(unittest.TestCase):
         self.assertEqual(list(guide), ["id", "kind", "title", "lead", "next", "sections"])
         section = guide["sections"][0]
         self.assertEqual(list(section), ["id", "title", "number", "info", "wide", "notes", "items"])
-        self.assertEqual(list(section["items"][0]), ["id", "tick", "text", "detail", "refs", "optional"])
+        self.assertEqual(list(section["items"][0]), ["id", "tick", "text", "detail", "refs", "optional", "at", "find"])
         self.assertEqual(list(section["notes"][0]), ["text", "refs"])
 
     def test_values(self):

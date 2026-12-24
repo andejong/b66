@@ -7,7 +7,12 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 FILE_NAME = re.compile(r"(\d+)-([a-z0-9-]+)\.md")
-MARKS = re.compile(r"\s*\{(?:(?:[a-z]+ )?p\.\s*\d+|optional)\}")
+MARKS = re.compile(r"\s*\{(?:(?:[a-z]+ )?p\.\s*\d+|optional|@ [^{}]*|find [^{}]*)\}")
+NUMBER = r"-?\d+(?:\.\d+)?"
+AT = re.compile(rf"\{{@ ({NUMBER}) ({NUMBER}) ({NUMBER})\}}")
+AT_ANY = re.compile(r"\{@[^{}]*\}")
+FIND = re.compile(r"\{find ([^{}|]+(?:\|[^{}|]+)*)\}")
+EXTRAS = re.compile(r"\s*\{(?:@|find )[^{}]*\}")
 REF_MARK = re.compile(r"\{(?:([a-z]+) )?p\.\s*(\d+)\}")
 HINT = re.compile(r"(\{[=~][a-z0-9_]+(?::\d+)?)\|[^{}|]*\}")
 SECTION_FLAG = re.compile(r"\s*\{([a-z]+(?: \d+)?)\}")
@@ -34,6 +39,8 @@ class Item:
     detail: list[str] = field(default_factory=list)
     refs: list[tuple[str, int]] = field(default_factory=list)
     optional: bool = False
+    at: tuple[float, float, float] | None = None
+    find: list[str] | None = None
 
 
 @dataclass
@@ -62,6 +69,29 @@ class Guide:
 def split_marks(text: str) -> tuple[str, list[tuple[str, int]], bool]:
     refs = [(cite, int(n)) for cite, n in REF_MARK.findall(text)]
     return MARKS.sub("", text).strip(), refs, "{optional}" in text
+
+
+def position(text: str, number: int) -> tuple[float, float, float] | None:
+    marks = AT_ANY.findall(text)
+    if not marks:
+        return None
+    found = AT.fullmatch(marks[0])
+    if len(marks) > 1 or not found:
+        raise SystemExit(f"line {number}: a position is one mark {{@ x y z}}, three numbers in metres")
+    return tuple(float(value) for value in found.groups())
+
+
+def search_words(text: str, number: int) -> list[str] | None:
+    if "{find" not in text:
+        return None
+    found = FIND.findall(text)
+    if len(found) != 1 or text.count("{find") != 1:
+        raise SystemExit(f"line {number}: search words are one mark {{find word|other words}}")
+    return [word.strip() for word in found[0].split("|")]
+
+
+def without_extras(line: str) -> str:
+    return EXTRAS.sub("", line).strip()
 
 
 def group_refs(refs: list[tuple[str, int]]) -> list[dict]:
@@ -150,7 +180,8 @@ def parse(text: str, guide_id: str) -> Guide:
                 raise SystemExit(f"line {number}: item before the first '## ' section")
             item, refs, optional = split_marks(line[2:])
             section.items.append(Item(unique_id(derive_id(item), item_ids), line[0] == "-", item,
-                                      refs=refs, optional=optional))
+                                      refs=refs, optional=optional, at=position(line, number),
+                                      find=search_words(line, number)))
         elif raw.startswith((" ", "\t")):
             if section is None or not section.items:
                 raise SystemExit(f"line {number}: indented text without an item above it")

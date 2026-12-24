@@ -44,6 +44,25 @@ class ParseTests(unittest.TestCase):
             with self.assertRaises(SystemExit, msg=line):
                 guides.parse(f"# T\n## S\n* {line}\n", "t")
 
+    def test_position_mark(self):
+        guide = guides.parse("# T\n## S\n* Tank {p. 3} {@ 5.1 1.7 0.7}\n* Elsewhere\n", "t")
+        tank, other = guide.sections[0].items
+        self.assertEqual((tank.text, tank.refs, tank.at, other.at), ("Tank", [("", 3)], (5.1, 1.7, 0.7), None))
+        plain = guides.parse("# T\n## S\n* Tank {p. 3}\n", "t").sections[0].items[0]
+        self.assertEqual(tank.id, plain.id)
+        for line in ("* x {@ 1 2}", "* x {@ a b c}", "* x {@ 1 2 3} {@ 4 5 6}"):
+            with self.assertRaises(SystemExit, msg=line):
+                guides.parse(f"# T\n## S\n{line}\n", "t")
+
+    def test_search_words_mark(self):
+        guide = guides.parse("# T\n## S\n* Tank {p. 3} {@ 5 1 0.7} {find watertank|draaigreep}\n* Other\n", "t")
+        tank, other = guide.sections[0].items
+        self.assertEqual((tank.text, tank.find, other.find), ("Tank", ["watertank", "draaigreep"], None))
+        self.assertEqual(tank.id, guides.parse("# T\n## S\n* Tank {p. 3}\n", "t").sections[0].items[0].id)
+        for line in ("* x {find }", "* x {find a} {find b}"):
+            with self.assertRaises(SystemExit, msg=line):
+                guides.parse(f"# T\n## S\n{line}\n", "t")
+
     def test_sections_flags_numbers_columns(self):
         first, info = guides.parse(GUIDE, "departure").sections
         self.assertEqual((first.number, first.column, first.wide, first.info), (1, 0, False, False))

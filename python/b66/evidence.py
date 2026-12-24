@@ -65,7 +65,7 @@ class Texts:
 
 
 def check(guide: Path, evidence: Path, texts: Texts, show: bool) -> int:
-    lines = [line.strip() for line in guide.read_text(encoding="utf-8").splitlines()]
+    lines = [guides_mod.without_extras(line) for line in guide.read_text(encoding="utf-8").splitlines()]
     wanted = {(line, cite, page) for line in lines for cite, page in references(line, texts.cites)}
 
     problems = 0
@@ -117,7 +117,7 @@ def read_additions(path: Path) -> list[tuple[str, str, int, str]]:
 
 def sync(guide_id: str, guide: Path, evidence: Path, additions: list[tuple[str, str, int, str]],
          used: set[int], cites: dict[str, dict]) -> None:
-    lines = [line.strip() for line in guide.read_text(encoding="utf-8").splitlines()]
+    lines = [guides_mod.without_extras(line) for line in guide.read_text(encoding="utf-8").splitlines()]
     wanted = list(dict.fromkeys((line, cite, page) for line in lines for cite, page in references(line, cites)))
 
     rows: dict[tuple[str, str, int], str] = {}

@@ -18,7 +18,8 @@ def guide_data(guide: Guide) -> dict:
             "id": s.id, "title": s.title, "number": s.number, "info": s.info, "wide": s.wide,
             "notes": [{"text": n.text, "refs": guides_mod.group_refs(n.refs)} for n in s.notes],
             "items": [{"id": i.id, "tick": i.tick, "text": i.text, "detail": i.detail,
-                       "refs": guides_mod.group_refs(i.refs), "optional": i.optional} for i in s.items],
+                       "refs": guides_mod.group_refs(i.refs), "optional": i.optional,
+                       "at": list(i.at) if i.at else None, "find": i.find} for i in s.items],
         } for s in guide.sections],
     }
 

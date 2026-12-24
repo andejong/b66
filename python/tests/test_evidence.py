@@ -74,6 +74,13 @@ class EvidenceTests(RepoCase):
         self.assertEqual(code, 0)
         self.assertIn("departure: kept 2, added 0, dropped 1", out)
 
+    def test_position_mark_does_not_change_the_row_key(self):
+        (self.content / "guides" / "01-departure.md").write_text(
+            "# T\n## S\n- First item {p. 17} {@ 1 2 3} {find first}\n  Tires (p. 18).\n", encoding="utf-8")
+        self.evidence("- First item {p. 17}\t17\thoogte staat\nTires (p. 18).\t18\tbanden vervangen\n")
+        code, out = self.cli("refs")
+        self.assertEqual(code, 0, out)
+
     def test_bad_row(self):
         self.evidence("only one cell\n")
         code, out = self.cli("refs")
